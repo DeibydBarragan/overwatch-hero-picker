@@ -12,6 +12,8 @@ import { Guide } from "./components/Guide";
 import { Ranking } from "./components/Ranking";
 import { MatchPanel } from "./components/MatchPanel";
 import { empty, reconcile, useSettings } from "./store/state";
+import { applyScan } from "./engine/applyScan";
+import { scanImage } from "./engine/scanner";
 import { recommend } from "./engine/recommendation";
 import { Favorites } from "./pages/Favorites";
 import { Matchups } from "./pages/Matchups";
@@ -39,6 +41,14 @@ export default function App() {
   function edit(next: Partial<Match>) {
     change(reconcile({ ...m, ...next }, p));
     pick("");
+  }
+  async function scan(file: Blob) {
+    const result = applyScan(await scanImage(file), p, m);
+    set(result.p);
+    change(result.m);
+    pick("");
+    go(0);
+    return result.message;
   }
   const { ranking, alternatives, current } = recommend(
     p,
@@ -88,7 +98,7 @@ export default function App() {
       <main>
         {page === 0 ? (
           <div className={"dashboard " + (p.compact ? "compact" : "")}>
-            <MatchPanel {...{ p, m, update, edit }} />
+            <MatchPanel {...{ p, m, update, edit, scan }} />
             <Ranking
               {...{ ranking, alternatives, active, p, current }}
               charge={m.charge}

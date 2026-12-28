@@ -39,6 +39,15 @@ El navegador guarda en `ow-picker-v1` el rol, formato, listas, orden, principale
 - Abre **Matriz** en Recomendaciones. Cada fila es una opción y cada columna un enemigo identificado. Pulsa un número para conocer el motivo y ver qué cambia al retirar a ese enemigo del cálculo. El último valor de cada fila incluye el efecto del grupo.
 - El icono de monitor del encabezado abre **Segunda pantalla**. Mueve la ventana al segundo monitor y usa el botón de pantalla completa. La ventana recibe en directo los cambios de la pestaña principal, que debe permanecer abierta. Puedes pulsar las celdas allí sin cambiar la selección de la ventana principal. Si el navegador bloquea la apertura, permite ventanas emergentes para el sitio.
 
+## Lectura de capturas
+
+En **Partida**, **Leer captura** acepta una imagen de la tabla de puntuación (Tab) o de la selección de héroe. También puedes pegarla con Ctrl+V o arrastrarla a la página. La aplicación detecta tu héroe y el equipo aliado, y el equipo enemigo si aparece, y rellena la partida. Si hace falta, cambia tu rol y el formato. Los enemigos solo se reemplazan cuando la captura los muestra.
+
+Todo ocurre en el navegador y la imagen no sale del equipo. La primera lectura descarga unos 24 MB (modelo y motor) y tarda unos segundos.
+
+- Una fila sin héroe conocido (silueta con «?»), un retrato apagado con contador de reaparición o un espacio pendiente en la selección se dejan vacíos. Corrígelos a mano.
+- `src/engine/vision.ts` localiza los retratos, `src/engine/recognize.ts` los compara con `public/heroes` usando el modelo MobileNetV2 de `public/models/embed.onnx` (Apache 2.0, sin la capa de clasificación) y el color, y `src/engine/applyScan.ts` pasa el resultado a la partida.
+- Al añadir héroes o cambiar sus retratos, ejecuta `npm run build:refs` para regenerar `public/models/refs.json` y `refs.bin`.
 ## Estructura
 
 - `src/engine` contiene las funciones puras de evaluación, comparación y consejos.

@@ -1,4 +1,5 @@
 import { MasteryControls } from "./MasteryControls";
+import { ScreenImport } from "./ScreenImport";
 import { useState } from "react";
 import {
   Ban,
@@ -33,6 +34,7 @@ type Props = {
   m: Match;
   edit: (v: Partial<Match>) => void;
   update: (v: Partial<Preferences>) => void;
+  scan: (file: Blob) => Promise<string>;
 };
 function MapPicker({ edit }: { edit: Props["edit"] }) {
   const [query, search] = useState(""),
@@ -83,7 +85,7 @@ function MapPicker({ edit }: { edit: Props["edit"] }) {
     </>
   );
 }
-export function MatchPanel({ p, m, edit, update }: Props) {
+export function MatchPanel({ p, m, edit, update, scan }: Props) {
   const [modal, open] = useState<
     "map" | "banned" | "unavailable" | "current" | Slot | null
   >(null);
@@ -211,6 +213,7 @@ export function MatchPanel({ p, m, edit, update }: Props) {
         </Hint>
       </div>
       <div className="match-content">
+        <ScreenImport scan={scan} />
         <div>
           <div className="field-label">Tu rol</div>
           <Roles role={p.role} set={(role) => update({ role })} />
