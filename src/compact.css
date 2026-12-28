@@ -111,7 +111,7 @@
     --room: calc(100dvh - 52px - 22px);
     /* Las medidas crecen con la altura de la pantalla, sin pasarse. */
     --gap: clamp(9px, 2dvh, 20px);
-    --row: clamp(60px, 11dvh, 96px);
+    --row: clamp(56px, 8.4dvh, 80px);
     grid-template-columns:
       minmax(430px, 1.2fr)
       minmax(300px, 1fr)
