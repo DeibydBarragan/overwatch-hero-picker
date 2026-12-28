@@ -1,6 +1,6 @@
 import { MasteryControls } from "./MasteryControls";
 import { ScreenImport } from "./ScreenImport";
-import { useState } from "react";
+import { useState, type ComponentProps } from "react";
 import {
   Ban,
   ChevronDown,
@@ -34,7 +34,7 @@ type Props = {
   m: Match;
   edit: (v: Partial<Match>) => void;
   update: (v: Partial<Preferences>) => void;
-  scan: (file: Blob, auto?: boolean) => Promise<string>;
+  scan: ComponentProps<typeof ScreenImport>["scan"];
 };
 function MapPicker({ edit }: { edit: Props["edit"] }) {
   const [query, search] = useState(""),
@@ -213,134 +213,138 @@ export function MatchPanel({ p, m, edit, update, scan }: Props) {
         </Hint>
       </div>
       <div className="match-content">
-        <ScreenImport scan={scan} />
-        <div>
-          <div className="field-label">Tu rol</div>
-          <Roles role={p.role} set={(role) => update({ role })} />
-        </div>
-        <div>
-          <div className="field-label">Formato</div>
-          <div className="segments formats">
-            {([5, 6] as const).map((f) => (
-              <button
-                key={f}
-                aria-pressed={p.format === f}
-                onClick={() => update({ format: f })}
-              >
-                {f}v{f}
-              </button>
-            ))}
+        <div className="match-col">
+          <ScreenImport scan={scan} />
+          <div>
+            <div className="field-label">Tu rol</div>
+            <Roles role={p.role} set={(role) => update({ role })} />
           </div>
-        </div>
-        <div className="current-player col-span-full">
-          <div className="field-label">Estoy jugando con</div>
-          <button
-            className="player-select"
-            aria-label="Seleccionar héroe actual"
-            onClick={() => open("current")}
-          >
-            {m.current ? (
-              <>
-                <Avatar id={m.current} />
-                {byId[m.current].name}
-              </>
-            ) : (
-              <>
-                <RoleIcon role={p.role} />
-                Elegir héroe
-              </>
-            )}
-            <ChevronDown />
-          </button>
-          {m.current && (
-            <label>
-              Definitiva
-              <input
-                type="range"
-                aria-label="Carga de definitiva"
-                value={m.charge}
-                onChange={(e) => edit({ charge: +e.target.value })}
-              />
-              <b>{m.charge}%</b>
-            </label>
-          )}
-        </div>
-        <MasteryControls p={p} update={update} />
-        <div className="map-group">
-          <div className="field-label">
-            Mapa
-            {a && (
-              <select
-                className="phase"
-                value={m.section}
-                aria-label="Sección del mapa"
-                onChange={(e) => edit({ section: e.target.value })}
-              >
-                <option value="">Todo el mapa</option>
-                {sections(a).map((s) => (
-                  <option key={s}>{s}</option>
-                ))}
-              </select>
-            )}
-          </div>
-          <button className="map" onClick={() => open("map")}>
-            {a ? (
-              <>
-                <img src={"/maps/" + a.id + ".jpg"} alt="" />
-                <strong>{a.name}</strong>
-                <small>
-                  {a.mode}
-                  {a.mode === "Clash" ? " · Fuera de rotación" : ""}
-                </small>
-              </>
-            ) : (
-              <>
-                <MapPin />
-                Mapa desconocido
-              </>
-            )}
-            <ChevronDown />
-          </button>
-          {directional(a) && (
-            <div className="segments sides mt-2">
-              {["Ataque", "Defensa"].map((side, i) => (
+          <div>
+            <div className="field-label">Formato</div>
+            <div className="segments formats">
+              {([5, 6] as const).map((f) => (
                 <button
-                  key={side}
-                  aria-pressed={side === m.side}
-                  onClick={() => edit({ side })}
+                  key={f}
+                  aria-pressed={p.format === f}
+                  onClick={() => update({ format: f })}
                 >
-                  {i ? <Shield /> : <Swords />}
-                  {side}
+                  {f}v{f}
                 </button>
               ))}
             </div>
-          )}
+          </div>
+          <div className="current-player col-span-full">
+            <div className="field-label">Estoy jugando con</div>
+            <button
+              className="player-select"
+              aria-label="Seleccionar héroe actual"
+              onClick={() => open("current")}
+            >
+              {m.current ? (
+                <>
+                  <Avatar id={m.current} />
+                  {byId[m.current].name}
+                </>
+              ) : (
+                <>
+                  <RoleIcon role={p.role} />
+                  Elegir héroe
+                </>
+              )}
+              <ChevronDown />
+            </button>
+            {m.current && (
+              <label>
+                Definitiva
+                <input
+                  type="range"
+                  aria-label="Carga de definitiva"
+                  value={m.charge}
+                  onChange={(e) => edit({ charge: +e.target.value })}
+                />
+                <b>{m.charge}%</b>
+              </label>
+            )}
+          </div>
+          <MasteryControls p={p} update={update} />
         </div>
-        {teamRow("allies")}
-        {teamRow("enemies")}
-        <Button
-          className="col-span-full"
-          disabled={
-            !Object.keys(m.allies).length && !Object.keys(m.enemies).length
-          }
-          onClick={() => edit({ allies: {}, enemies: {} })}
-        >
-          <RotateCcw />
-          Reiniciar equipos
-        </Button>
-        <div className="locks">
-          <button onClick={() => open("banned")}>
-            <Ban />
-            Héroes baneados
-            <Plus />
-          </button>
-          {locks("banned")}
-          <button onClick={() => open("unavailable")}>
-            <UserRoundX />
-            No disponibles
-            <Plus />
-          </button>
-          {locks("unavailable")}
+        <div className="match-col">
+          <div className="map-group">
+            <div className="field-label">
+              Mapa
+              {a && (
+                <select
+                  className="phase"
+                  value={m.section}
+                  aria-label="Sección del mapa"
+                  onChange={(e) => edit({ section: e.target.value })}
+                >
+                  <option value="">Todo el mapa</option>
+                  {sections(a).map((s) => (
+                    <option key={s}>{s}</option>
+                  ))}
+                </select>
+              )}
+            </div>
+            <button className="map" onClick={() => open("map")}>
+              {a ? (
+                <>
+                  <img src={"/maps/" + a.id + ".jpg"} alt="" />
+                  <strong>{a.name}</strong>
+                  <small>
+                    {a.mode}
+                    {a.mode === "Clash" ? " · Fuera de rotación" : ""}
+                  </small>
+                </>
+              ) : (
+                <>
+                  <MapPin />
+                  Mapa desconocido
+                </>
+              )}
+              <ChevronDown />
+            </button>
+            {directional(a) && (
+              <div className="segments sides mt-2">
+                {["Ataque", "Defensa"].map((side, i) => (
+                  <button
+                    key={side}
+                    aria-pressed={side === m.side}
+                    onClick={() => edit({ side })}
+                  >
+                    {i ? <Shield /> : <Swords />}
+                    {side}
+                  </button>
+                ))}
+              </div>
+            )}
+          </div>
+          {teamRow("allies")}
+          {teamRow("enemies")}
+          <Button
+            className="col-span-full"
+            disabled={
+              !Object.keys(m.allies).length && !Object.keys(m.enemies).length
+            }
+            onClick={() => edit({ allies: {}, enemies: {} })}
+          >
+            <RotateCcw />
+            Reiniciar equipos
+          </Button>
+          <div className="locks">
+            <button onClick={() => open("banned")}>
+              <Ban />
+              Héroes baneados
+              <Plus />
+            </button>
+            {locks("banned")}
+            <button onClick={() => open("unavailable")}>
+              <UserRoundX />
+              No disponibles
+              <Plus />
+            </button>
+            {locks("unavailable")}
+          </div>
         </div>
       </div>
       {modal === "current" && (

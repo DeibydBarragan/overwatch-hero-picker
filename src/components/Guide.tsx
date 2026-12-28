@@ -15,7 +15,19 @@ import { tips } from "../engine/tips";
 import { formation } from "../engine/composition";
 import { Avatar, Hint } from "./common";
 import { Button } from "./ui/button";
-export function Guide({ r, p, m }: { r?: Result; p: Preferences; m: Match }) {
+export function Guide({
+  r,
+  p,
+  m,
+  open,
+  toggle,
+}: {
+  r?: Result;
+  p: Preferences;
+  m: Match;
+  open: boolean;
+  toggle: () => void;
+}) {
   const [copied, set] = useState(false);
   const note = r ? tips(r, p, m) : null;
   const blocks = note
@@ -53,37 +65,52 @@ export function Guide({ r, p, m }: { r?: Result; p: Preferences; m: Match }) {
       ]
     : [];
   return (
-    <aside className="panel guide" id="guia">
+    <aside className={"panel guide" + (open ? "" : " closed")} id="guia">
       <div className="heading">
         <h2>
           <BookOpen />
           Guía táctica
         </h2>
-        <Hint text={copied ? "Copiado" : "Copiar consejos"}>
-          <Button
-            variant="ghost"
-            size="icon"
-            aria-label="Copiar consejos"
-            disabled={!r}
-            onClick={async () => {
-              if (!r || !note) return;
-              await copy(
-                [
-                  r.hero.name,
-                  ...blocks.map((b) => b.text),
-                  ...note.details,
-                ].join("\n"),
-              );
-              set(true);
-              setTimeout(() => set(false), 1600);
-            }}
-          >
-            {copied ? <Check /> : <Clipboard />}
-          </Button>
-        </Hint>
+        <div className="guide-actions">
+          <Hint text={copied ? "Copiado" : "Copiar consejos"}>
+            <Button
+              variant="ghost"
+              size="icon"
+              aria-label="Copiar consejos"
+              disabled={!r}
+              onClick={async () => {
+                if (!r || !note) return;
+                await copy(
+                  [
+                    r.hero.name,
+                    ...blocks.map((b) => b.text),
+                    ...note.details,
+                  ].join("\n"),
+                );
+                set(true);
+                setTimeout(() => set(false), 1600);
+              }}
+            >
+              {copied ? <Check /> : <Clipboard />}
+            </Button>
+          </Hint>
+          <Hint text={open ? "Plegar la guía" : "Desplegar la guía"}>
+            <Button
+              variant="ghost"
+              size="icon"
+              className="guide-toggle"
+              aria-label={open ? "Plegar la guía" : "Desplegar la guía"}
+              aria-expanded={open}
+              aria-controls="guia-cuerpo"
+              onClick={toggle}
+            >
+              <ChevronDown />
+            </Button>
+          </Hint>
+        </div>
       </div>
-      {r && note ? (
-        <div key={r.hero.id} className="guide-body">
+      {!open ? null : r && note ? (
+        <div key={r.hero.id} id="guia-cuerpo" className="guide-body">
           <div className="guide-hero">
             <Avatar id={r.hero.id} />
             <h3>{r.hero.name}</h3>

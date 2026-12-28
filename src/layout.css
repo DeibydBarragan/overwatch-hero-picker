@@ -461,16 +461,16 @@ label b {
     gap: 14px;
     padding: 14px;
   }
-  .match-content > .map-group,
+  .match-content .map-group,
   .locks {
     grid-column: 1/-1;
   }
-  .match-content > .ally,
-  .match-content > .enemy {
+  .match-content .ally,
+  .match-content .enemy {
     grid-column: 1/-1;
   }
-  .match-content > .ally,
-  .match-content > .enemy {
+  .match-content .ally,
+  .match-content .enemy {
     padding-top: 0;
     border: 0;
   }
@@ -705,11 +705,11 @@ label b {
   }
 }
 @media (max-width: 390px) {
-  .match-content > .ally,
-  .match-content > .enemy {
+  .match-content .ally,
+  .match-content .enemy {
     grid-column: 1/-1;
   }
-  .match-content > div:first-child svg,
+  .match-content .match-col > div:nth-child(2) svg,
   .compact-toggle > svg {
     display: none;
   }

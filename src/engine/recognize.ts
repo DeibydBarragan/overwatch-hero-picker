@@ -16,6 +16,15 @@ import {
 /** Convierte un tensor de entrada en el vector de la red, ya normalizado. */
 export type Embedder = (input: Float32Array) => Promise<Float32Array>;
 
+/** Avance de una lectura, para mostrarlo en pantalla. */
+export interface Progress {
+  stage: "cargando" | "detectado" | "leyendo" | "listo";
+  layout?: "tabla" | "seleccion";
+  /** Retratos leídos y totales de cada equipo. */
+  allies: [number, number];
+  enemies: [number, number];
+}
+
 export interface RefMeta {
   ids: string[];
   variants: number;
@@ -228,8 +237,22 @@ export async function recognize(
   embed: Embedder,
   roleOf: (id: string) => string | undefined = () => undefined,
   readText?: (image: Img, multiline: boolean) => Promise<string>,
+  onProgress?: (progress: Progress) => void,
 ): Promise<Scan> {
   const found = locate(source);
+  const total = (team: string) =>
+    found.groups.find((g) => g.team === team)?.boxes.length ?? 0;
+  const done = { allies: 0, enemies: 0 };
+  const report = (stage: Progress["stage"]) => {
+    if (found.layout === "ninguno") return;
+    onProgress?.({
+      stage,
+      layout: found.layout,
+      allies: [done.allies, total("allies")],
+      enemies: [done.enemies, total("enemies")],
+    });
+  };
+  report("detectado");
   const scan: Scan = {
     layout: found.layout,
     allies: [],
@@ -247,10 +270,13 @@ export async function recognize(
     ).trim();
   for (const g of found.groups) {
     const all: Float32Array[] = [];
-    for (const [i, box] of g.boxes.entries())
+    for (const [i, box] of g.boxes.entries()) {
       all.push(
         await scoreBox(found.img, box, g.kind, g.roles[i], refs, embed, roleOf),
       );
+      done[g.team]++;
+      report("leyendo");
+    }
     scan[g.team] = assign(
       all,
       g.boxes,
@@ -258,5 +284,6 @@ export async function recognize(
       g.kind === "seleccion" ? THRESHOLD_LINEUP : THRESHOLD,
     );
   }
+  report("listo");
   return scan;
 }

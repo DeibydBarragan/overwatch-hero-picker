@@ -8,3 +8,4 @@ import App from "./App";
 createRoot(document.getElementById("root")!).render(<App />);
 import "./layout.css";
 import "./live.css";
+import "./compact.css";

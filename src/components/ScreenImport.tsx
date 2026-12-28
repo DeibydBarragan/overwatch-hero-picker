@@ -1,5 +1,13 @@
 import { useEffect, useRef, useState } from "react";
-import { Eye, EyeOff, ImageUp, LoaderCircle, Monitor } from "lucide-react";
+import {
+  Check,
+  Eye,
+  EyeOff,
+  ImageUp,
+  LoaderCircle,
+  Monitor,
+} from "lucide-react";
+import type { Progress } from "../engine/recognize";
 import { Button } from "./ui/button";
 
 type Props = {
@@ -7,7 +15,11 @@ type Props = {
    * Lee la captura, actualiza la partida y devuelve un resumen.
    * Con `auto` no cambia nada si la captura no muestra una partida.
    */
-  scan: (file: Blob, auto?: boolean) => Promise<string>;
+  scan: (
+    file: Blob,
+    auto?: boolean,
+    onProgress?: (progress: Progress) => void,
+  ) => Promise<string>;
 };
 
 const WATCH_MS = 2500;
@@ -52,11 +64,70 @@ function frame(video: HTMLVideoElement): Promise<Blob> {
   );
 }
 
+const reason = (error: unknown) =>
+  error instanceof DOMException && error.name === "NotAllowedError"
+    ? "Cancelaste la captura."
+    : "No se pudo capturar la pantalla" +
+      (error instanceof Error && error.message ? ": " + error.message : ".");
+
+function Bar({ label, value }: { label: string; value: [number, number] }) {
+  const [done, total] = value;
+  return (
+    <div className="scan-bar">
+      <span>{label}</span>
+      <div
+        role="progressbar"
+        aria-label={label}
+        aria-valuemin={0}
+        aria-valuemax={total}
+        aria-valuenow={done}
+      >
+        <i style={{ width: (total ? (done / total) * 100 : 0) + "%" }} />
+      </div>
+      <b>
+        {done}/{total}
+      </b>
+    </div>
+  );
+}
+
+function ProgressView({ progress }: { progress: Progress }) {
+  if (progress.stage === "cargando")
+    return (
+      <div className="scan-progress" role="status">
+        <div className="scan-detected">
+          <LoaderCircle className="animate-spin" />
+          Cargando el modelo local
+        </div>
+        <div className="scan-bar">
+          <div role="progressbar" aria-label="Cargando el modelo">
+            <i className="scan-wait" />
+          </div>
+        </div>
+      </div>
+    );
+  return (
+    <div className="scan-progress">
+      <div className="scan-detected">
+        <Check />
+        {progress.layout === "tabla"
+          ? "Tabla detectada"
+          : "Selección de héroe detectada"}
+      </div>
+      <Bar label="Aliados" value={progress.allies} />
+      {progress.enemies[1] > 0 && (
+        <Bar label="Enemigos" value={progress.enemies} />
+      )}
+    </div>
+  );
+}
+
 export function ScreenImport({ scan }: Props) {
   const [busy, setBusy] = useState(false);
   const [watching, setWatching] = useState(false);
   const [message, say] = useState("");
   const [failed, fail] = useState(false);
+  const [progress, setProgress] = useState<Progress | null>(null);
   const input = useRef<HTMLInputElement>(null);
   const latest = useRef(scan);
   latest.current = scan;
@@ -67,12 +138,18 @@ export function ScreenImport({ scan }: Props) {
     if (running.current) return;
     running.current = true;
     if (!auto) {
+      setProgress(null);
       setBusy(true);
       fail(false);
-      say("Leyendo captura. La primera vez tarda unos segundos.");
+      say("");
     }
     try {
-      const text = await latest.current(file, auto);
+      const report = (next: Progress) => {
+        // Al vigilar solo se muestra una tabla o selección completa.
+        if (auto && (next.stage === "cargando" || next.allies[1] < 5)) return;
+        setProgress(next);
+      };
+      const text = await latest.current(file, auto, report);
       if (text || !auto) say(text);
     } catch (error) {
       fail(true);
@@ -110,14 +187,7 @@ export function ScreenImport({ scan }: Props) {
       }
     } catch (error) {
       fail(true);
-      say(
-        error instanceof DOMException && error.name === "NotAllowedError"
-          ? "Cancelaste la captura."
-          : "No se pudo capturar la pantalla" +
-              (error instanceof Error && error.message
-                ? ": " + error.message
-                : "."),
-      );
+      say(reason(error));
     }
   }
 
@@ -139,14 +209,7 @@ export function ScreenImport({ scan }: Props) {
       );
     } catch (error) {
       fail(true);
-      say(
-        error instanceof DOMException && error.name === "NotAllowedError"
-          ? "Cancelaste la captura."
-          : "No se pudo capturar la pantalla" +
-              (error instanceof Error && error.message
-                ? ": " + error.message
-                : "."),
-      );
+      say(reason(error));
     }
   }
 
@@ -183,7 +246,7 @@ export function ScreenImport({ scan }: Props) {
   }, []);
 
   return (
-    <div className="col-span-full">
+    <div className="scan">
       <div className="field-label">Captura de pantalla</div>
       <input
         ref={input}
@@ -197,29 +260,31 @@ export function ScreenImport({ scan }: Props) {
           if (file) void read(file);
         }}
       />
-      <div className="grid grid-cols-2 gap-2">
+      <div className="scan-buttons">
         <Button disabled={busy} onClick={() => input.current?.click()}>
           {busy ? <LoaderCircle className="animate-spin" /> : <ImageUp />}
-          Leer archivo
+          <span className="long">Leer archivo</span>
+          <span className="short">Archivo</span>
         </Button>
         <Button disabled={busy || watching} onClick={() => void capture()}>
           <Monitor />
-          Capturar pantalla
+          <span className="long">Capturar pantalla</span>
+          <span className="short">Capturar</span>
         </Button>
-        <Button
-          className="col-span-2"
-          aria-pressed={watching}
-          onClick={() => void watch()}
-        >
+        <Button aria-pressed={watching} onClick={() => void watch()}>
           {watching ? <EyeOff /> : <Eye />}
-          {watching ? "Dejar de vigilar" : "Vigilar la pantalla"}
+          <span className="long">
+            {watching ? "Dejar de vigilar" : "Vigilar la pantalla"}
+          </span>
+          <span className="short">{watching ? "Parar" : "Vigilar"}</span>
         </Button>
       </div>
-      <p className="mt-2 text-xs text-muted">
+      <p className="scan-hint">
         Elige la ventana del juego. Funciona con el juego en ventana o en
         pantalla completa sin bordes. También puedes pegar con Ctrl+V o
         arrastrar una imagen. Todo se procesa en este equipo.
       </p>
+      {progress && <ProgressView progress={progress} />}
       <div role="status" className={failed ? "text-red-400" : "text-accent"}>
         {message}
       </div>

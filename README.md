@@ -47,6 +47,10 @@ En **Partida**, **Leer captura** acepta una imagen de la tabla de puntuación (T
 
 También lee el mapa y el lado. La selección de héroe muestra ATAQUE o DEFENSA y el nombre del mapa. En la tabla, el mapa está arriba a la derecha y el lado no aparece, así que se conserva el que ya tenías. Si el nombre no se reconoce, se conserva el mapa actual.
 
+Mientras lee, la aplicación indica que detectó la tabla o la selección de héroe y muestra una barra de avance por equipo.
+
+El **modo compacto** reparte la partida en dos columnas para que todo quepa en la pantalla sin desplazarse, incluido el equipo enemigo. La guía táctica se puede plegar con el botón de su cabecera y en modo compacto queda como una tira.
+
 Todo ocurre en el navegador y la imagen no sale del equipo. La primera lectura descarga unos 35 MB (motor, modelo y lector de texto) y tarda unos segundos.
 
 - Una fila sin héroe conocido (silueta con «?»), un retrato apagado con contador de reaparición o un espacio pendiente en la selección se dejan vacíos. Corrígelos a mano.

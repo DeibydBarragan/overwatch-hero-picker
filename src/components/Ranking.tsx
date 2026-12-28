@@ -237,7 +237,9 @@ export function Ranking({
           <p>
             {p.pool[p.role].length
               ? "Revisa los bloqueos y las elecciones aliadas."
-              : "Añade hasta " + poolLimit + " héroes de " +
+              : "Añade hasta " +
+                poolLimit +
+                " héroes de " +
                 roleNames[p.role] +
                 " para recibir recomendaciones."}
           </p>

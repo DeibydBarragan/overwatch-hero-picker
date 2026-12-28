@@ -15,6 +15,7 @@ import { empty, reconcile, useSettings } from "./store/state";
 import { applyScan } from "./engine/applyScan";
 import { matchMap } from "./engine/mapText";
 import { scanImage } from "./engine/scanner";
+import type { Progress } from "./engine/recognize";
 import { recommend } from "./engine/recommendation";
 import { Favorites } from "./pages/Favorites";
 import { Matchups } from "./pages/Matchups";
@@ -32,7 +33,8 @@ export default function App() {
   const { p, set, failed } = useSettings();
   const [page, go] = useState(0),
     [m, change] = useState(empty),
-    [id, pick] = useState("");
+    [id, pick] = useState(""),
+    [guide, openGuide] = useState(true);
   function update(next: Partial<Preferences>) {
     const settings = { ...p, ...next };
     set(settings);
@@ -45,8 +47,12 @@ export default function App() {
   }
   const lastScan = useRef("");
   const pending = useRef("");
-  async function scan(file: Blob, auto = false) {
-    const found = await scanImage(file);
+  async function scan(
+    file: Blob,
+    auto = false,
+    onProgress?: (progress: Progress) => void,
+  ) {
+    const found = await scanImage(file, onProgress);
     if (auto) {
       // Al vigilar la pantalla solo cuenta una tabla o una selección de héroe
       // real. En el juego no se lee nada y la partida queda como está.
@@ -126,7 +132,13 @@ export default function App() {
       )}
       <main>
         {page === 0 ? (
-          <div className={"dashboard " + (p.compact ? "compact" : "")}>
+          <div
+            className={
+              "dashboard " +
+              (p.compact ? "compact " : "") +
+              (guide ? "" : "guide-closed")
+            }
+          >
             <MatchPanel {...{ p, m, update, edit, scan }} />
             <Ranking
               {...{ ranking, alternatives, active, p, current }}
@@ -141,7 +153,12 @@ export default function App() {
               }}
               manage={() => go(1)}
             />
-            <Guide {...{ p, m }} r={active} />
+            <Guide
+              {...{ p, m }}
+              r={active}
+              open={guide}
+              toggle={() => openGuide(!guide)}
+            />
           </div>
         ) : page === 1 ? (
           <Favorites {...{ p, update }} />

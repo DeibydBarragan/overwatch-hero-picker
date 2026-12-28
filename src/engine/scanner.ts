@@ -5,6 +5,7 @@ import {
   parseRefs,
   recognize,
   type Embedder,
+  type Progress,
   type RefData,
   type RefMeta,
   type Scan,
@@ -104,7 +105,20 @@ async function readText(image: Img, multiline: boolean): Promise<string> {
 }
 
 /** Lee una captura y devuelve los héroes que reconoce. */
-export async function scanImage(file: Blob): Promise<Scan> {
+export async function scanImage(
+  file: Blob,
+  onProgress?: (progress: Progress) => void,
+): Promise<Scan> {
+  // La primera vez hay que descargar el modelo.
+  if (!engine)
+    onProgress?.({ stage: "cargando", allies: [0, 0], enemies: [0, 0] });
   const [img, { refs, embed }] = await Promise.all([pixels(file), load()]);
-  return recognize(img, refs, embed, (id) => byId[id]?.role, readText);
+  return recognize(
+    img,
+    refs,
+    embed,
+    (id) => byId[id]?.role,
+    readText,
+    onProgress,
+  );
 }
