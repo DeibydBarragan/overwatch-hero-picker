@@ -10,7 +10,7 @@ type Props = {
   scan: (file: Blob, auto?: boolean) => Promise<string>;
 };
 
-const WATCH_MS = 4000;
+const WATCH_MS = 2500;
 const MAX_WIDTH = 1920;
 
 function imageFrom(items: DataTransferItemList | undefined) {

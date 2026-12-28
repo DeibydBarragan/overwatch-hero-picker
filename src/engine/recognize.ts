@@ -227,7 +227,7 @@ export async function recognize(
   refs: RefData,
   embed: Embedder,
   roleOf: (id: string) => string | undefined = () => undefined,
-  readText?: (image: Img) => Promise<string>,
+  readText?: (image: Img, multiline: boolean) => Promise<string>,
 ): Promise<Scan> {
   const found = locate(source);
   const scan: Scan = {
@@ -240,7 +240,10 @@ export async function recognize(
   };
   if (found.header && readText)
     scan.mapText = (
-      await readText(textImage(found.img, found.header.map))
+      await readText(
+        textImage(found.img, found.header.map, 4, !!found.header.block),
+        !!found.header.block,
+      )
     ).trim();
   for (const g of found.groups) {
     const all: Float32Array[] = [];

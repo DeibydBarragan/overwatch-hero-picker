@@ -76,7 +76,7 @@ function reader(): Promise<Worker> {
   return ocr;
 }
 
-async function readText(image: Img): Promise<string> {
+async function readText(image: Img, multiline: boolean): Promise<string> {
   const canvas = document.createElement("canvas");
   canvas.width = image.width;
   canvas.height = image.height;
@@ -93,6 +93,9 @@ async function readText(image: Img): Promise<string> {
     );
   try {
     const worker = await reader();
+    await worker.setParameters({
+      tessedit_pageseg_mode: (multiline ? "6" : "7") as never,
+    });
     return (await worker.recognize(canvas)).data.text;
   } catch {
     // Sin lector no se lee el mapa, pero los héroes siguen funcionando.

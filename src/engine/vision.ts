@@ -476,12 +476,14 @@ function findLineup(img: Img): Lineup | null {
 const isRed = (r: number, g: number, b: number) =>
   r > 200 && g < 110 && b < 130;
 const isBlue = (r: number, g: number, b: number) =>
-  r < 100 && g > 90 && g < 190 && b > 200;
+  r < 110 && g > 90 && g < 215 && b > 200;
 
 export interface Header {
   side: "" | "Ataque" | "Defensa";
   /** Zona bajo la etiqueta donde el juego escribe el nombre del mapa. */
   map: { x: number; y: number; w: number; h: number };
+  /** Zona de varias líneas: no se encontró la etiqueta de lado. */
+  block?: boolean;
 }
 
 /** Lee la etiqueta ATAQUE (rojo) o DEFENSA (azul) de la esquina superior. */
@@ -544,6 +546,7 @@ export function textImage(
   img: Img,
   rect: { x: number; y: number; w: number; h: number },
   scale = 4,
+  colored = false,
 ): Img {
   const w = Math.max(1, Math.round(rect.w));
   const h = Math.max(1, Math.round(rect.h));
@@ -554,7 +557,9 @@ export function textImage(
       const y = Math.min(img.height - 1, Math.round(rect.y) + j);
       const [r, g, b] = px(img, x, y);
       const lum = 0.3 * r + 0.59 * g + 0.11 * b;
-      const text = lum > 185 && Math.max(r, g, b) - Math.min(r, g, b) < 80;
+      const text =
+        (lum > 185 && Math.max(r, g, b) - Math.min(r, g, b) < 80) ||
+        (colored && (isRed(r, g, b) || isBlue(r, g, b)));
       mask.set(
         [text ? 0 : 255, text ? 0 : 255, text ? 0 : 255, 255],
         (j * w + i) * 4,
@@ -611,7 +616,17 @@ export function locate(source: Img): Layout {
       mine: 0,
       scale: k,
       img,
-      header: findHeader(img),
+      header: findHeader(img) ?? {
+        side: "",
+        // Sin etiqueta de lado, el nombre puede estar en cualquier línea del bloque.
+        map: {
+          x: img.width * 0.02,
+          y: img.height * 0.03,
+          w: img.width * 0.43,
+          h: img.height * 0.3,
+        },
+        block: true,
+      },
     };
   return {
     layout: "ninguno",

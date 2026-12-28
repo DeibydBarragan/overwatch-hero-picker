@@ -13,6 +13,7 @@ import { Ranking } from "./components/Ranking";
 import { MatchPanel } from "./components/MatchPanel";
 import { empty, reconcile, useSettings } from "./store/state";
 import { applyScan } from "./engine/applyScan";
+import { matchMap } from "./engine/mapText";
 import { scanImage } from "./engine/scanner";
 import { recommend } from "./engine/recommendation";
 import { Favorites } from "./pages/Favorites";
@@ -43,24 +44,33 @@ export default function App() {
     pick("");
   }
   const lastScan = useRef("");
+  const pending = useRef("");
   async function scan(file: Blob, auto = false) {
     const found = await scanImage(file);
-    // Al vigilar la pantalla, solo cuenta una partida nueva o distinta.
-    const key = JSON.stringify([
-      found.layout,
-      found.allies.map((s) => s.id),
-      found.enemies.map((s) => s.id),
-      found.side,
-      found.mapText,
-    ]);
-    // Si reiniciaste la partida, la misma pantalla se vuelve a leer.
-    const empty = !m.current && !Object.keys(m.allies).length;
-    if (
-      auto &&
-      (found.layout === "ninguno" || (key === lastScan.current && !empty))
-    )
-      return "";
-    lastScan.current = key;
+    if (auto) {
+      // Al vigilar la pantalla solo cuenta una tabla o una selección de héroe
+      // real. En el juego no se lee nada y la partida queda como está.
+      const known = found.allies.filter((s) => s.id).length;
+      if (found.layout === "ninguno" || found.allies.length < 5 || known < 2) {
+        pending.current = "";
+        return "";
+      }
+      // La misma lectura dos veces seguidas, para no escribir un cuadro a medias.
+      const stable = JSON.stringify([
+        found.layout,
+        found.allies.map((s) => s.id),
+        found.enemies.map((s) => s.id),
+        found.side,
+      ]);
+      const key = stable + matchMap(found.mapText);
+      const empty = !m.current && !Object.keys(m.allies).length;
+      if (key === lastScan.current && !empty) return "";
+      if (stable !== pending.current) {
+        pending.current = stable;
+        return "";
+      }
+      lastScan.current = key;
+    }
     const result = applyScan(found, p, m);
     set(result.p);
     change(result.m);
@@ -68,6 +78,7 @@ export default function App() {
     go(0);
     return result.message;
   }
+  async function unusedScan() {}
   const { ranking, alternatives, current } = recommend(
     p,
     m,
