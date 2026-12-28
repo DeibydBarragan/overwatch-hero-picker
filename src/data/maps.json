@@ -1,0 +1,662 @@
+[
+  {
+    "id": "aatlis",
+    "name": "Aatlis",
+    "mode": "Flashpoint",
+    "source": "https://overfast-api.tekrop.fr/static/maps/aatlis.jpg",
+    "styles": {
+      "Poke": 3,
+      "Brawl": 4,
+      "Dive": 3
+    },
+    "height": 3,
+    "distance": 3,
+    "open": 3,
+    "indoors": 3,
+    "choke": 4,
+    "cover": 3,
+    "flank": 4,
+    "highground": 5,
+    "rotation": 4
+  },
+  {
+    "id": "antarctic-peninsula",
+    "name": "Antarctic Peninsula",
+    "mode": "Control",
+    "source": "https://overfast-api.tekrop.fr/static/maps/antarctic-peninsula.jpg",
+    "styles": {
+      "Poke": 2,
+      "Brawl": 5,
+      "Dive": 3
+    },
+    "height": 2,
+    "distance": 2,
+    "open": 2,
+    "indoors": 5,
+    "choke": 5,
+    "cover": 4,
+    "flank": 4,
+    "highground": 3,
+    "rotation": 3
+  },
+  {
+    "id": "blizzard-world",
+    "name": "Blizzard World",
+    "mode": "Hybrid",
+    "source": "https://overfast-api.tekrop.fr/static/maps/blizzard-world.jpg",
+    "styles": {
+      "Poke": 4,
+      "Brawl": 4,
+      "Dive": 4
+    },
+    "height": 4,
+    "distance": 4,
+    "open": 3,
+    "indoors": 4,
+    "choke": 4,
+    "cover": 4,
+    "flank": 4,
+    "highground": 4,
+    "rotation": 3
+  },
+  {
+    "id": "busan",
+    "name": "Busan",
+    "mode": "Control",
+    "source": "https://overfast-api.tekrop.fr/static/maps/busan.jpg",
+    "styles": {
+      "Poke": 4,
+      "Brawl": 4,
+      "Dive": 4
+    },
+    "height": 3,
+    "distance": 4,
+    "open": 3,
+    "indoors": 3,
+    "choke": 3,
+    "cover": 4,
+    "flank": 4,
+    "highground": 4,
+    "rotation": 4
+  },
+  {
+    "id": "circuit-royal",
+    "name": "Circuit Royal",
+    "mode": "Escort",
+    "source": "https://overfast-api.tekrop.fr/static/maps/circuit-royal.jpg",
+    "styles": {
+      "Poke": 5,
+      "Brawl": 2,
+      "Dive": 3
+    },
+    "height": 4,
+    "distance": 5,
+    "open": 5,
+    "indoors": 2,
+    "choke": 4,
+    "cover": 2,
+    "flank": 2,
+    "highground": 4,
+    "rotation": 2
+  },
+  {
+    "id": "colosseo",
+    "name": "Colosseo",
+    "mode": "Push",
+    "source": "https://overfast-api.tekrop.fr/static/maps/colosseo.jpg",
+    "styles": {
+      "Poke": 4,
+      "Brawl": 3,
+      "Dive": 3
+    },
+    "height": 3,
+    "distance": 4,
+    "open": 4,
+    "indoors": 3,
+    "choke": 4,
+    "cover": 3,
+    "flank": 4,
+    "highground": 3,
+    "rotation": 5
+  },
+  {
+    "id": "dorado",
+    "name": "Dorado",
+    "mode": "Escort",
+    "source": "https://overfast-api.tekrop.fr/static/maps/dorado.jpg",
+    "styles": {
+      "Poke": 4,
+      "Brawl": 2,
+      "Dive": 5
+    },
+    "height": 5,
+    "distance": 4,
+    "open": 4,
+    "indoors": 2,
+    "choke": 3,
+    "cover": 4,
+    "flank": 4,
+    "highground": 5,
+    "rotation": 4
+  },
+  {
+    "id": "eichenwalde",
+    "name": "Eichenwalde",
+    "mode": "Hybrid",
+    "source": "https://overfast-api.tekrop.fr/static/maps/eichenwalde.jpg",
+    "styles": {
+      "Poke": 3,
+      "Brawl": 5,
+      "Dive": 4
+    },
+    "height": 4,
+    "distance": 3,
+    "open": 3,
+    "indoors": 4,
+    "choke": 5,
+    "cover": 4,
+    "flank": 3,
+    "highground": 4,
+    "rotation": 3
+  },
+  {
+    "id": "esperanca",
+    "name": "Esperança",
+    "mode": "Push",
+    "source": "https://overfast-api.tekrop.fr/static/maps/esperanca.jpg",
+    "styles": {
+      "Poke": 4,
+      "Brawl": 3,
+      "Dive": 4
+    },
+    "height": 4,
+    "distance": 4,
+    "open": 3,
+    "indoors": 3,
+    "choke": 3,
+    "cover": 4,
+    "flank": 4,
+    "highground": 4,
+    "rotation": 5
+  },
+  {
+    "id": "grimsvotn",
+    "name": "Grímsvötn",
+    "mode": "Escort",
+    "source": "https://overfast-api.tekrop.fr/static/maps/grimsvotn.jpg",
+    "styles": {
+      "Poke": 4,
+      "Brawl": 3,
+      "Dive": 4
+    },
+    "height": 3,
+    "distance": 4,
+    "open": 4,
+    "indoors": 3,
+    "choke": 3,
+    "cover": 4,
+    "flank": 3,
+    "highground": 4,
+    "rotation": 3
+  },
+  {
+    "id": "hanaoka",
+    "name": "Hanaoka",
+    "mode": "Clash",
+    "source": "https://overfast-api.tekrop.fr/static/maps/hanaoka.jpg",
+    "styles": {
+      "Poke": 3,
+      "Brawl": 4,
+      "Dive": 4
+    },
+    "height": 3,
+    "distance": 3,
+    "open": 3,
+    "indoors": 3,
+    "choke": 4,
+    "cover": 4,
+    "flank": 4,
+    "highground": 4,
+    "rotation": 4
+  },
+  {
+    "id": "havana",
+    "name": "Havana",
+    "mode": "Escort",
+    "source": "https://overfast-api.tekrop.fr/static/maps/havana.jpg",
+    "styles": {
+      "Poke": 5,
+      "Brawl": 2,
+      "Dive": 3
+    },
+    "height": 3,
+    "distance": 5,
+    "open": 5,
+    "indoors": 2,
+    "choke": 3,
+    "cover": 3,
+    "flank": 3,
+    "highground": 3,
+    "rotation": 2
+  },
+  {
+    "id": "hollywood",
+    "name": "Hollywood",
+    "mode": "Hybrid",
+    "source": "https://overfast-api.tekrop.fr/static/maps/hollywood.jpg",
+    "styles": {
+      "Poke": 4,
+      "Brawl": 3,
+      "Dive": 4
+    },
+    "height": 5,
+    "distance": 4,
+    "open": 4,
+    "indoors": 3,
+    "choke": 4,
+    "cover": 4,
+    "flank": 4,
+    "highground": 5,
+    "rotation": 4
+  },
+  {
+    "id": "ilios",
+    "name": "Ilios",
+    "mode": "Control",
+    "source": "https://overfast-api.tekrop.fr/static/maps/ilios.jpg",
+    "styles": {
+      "Poke": 3,
+      "Brawl": 4,
+      "Dive": 4
+    },
+    "height": 3,
+    "distance": 3,
+    "open": 3,
+    "indoors": 3,
+    "choke": 3,
+    "cover": 4,
+    "flank": 4,
+    "highground": 4,
+    "rotation": 4
+  },
+  {
+    "id": "junkertown",
+    "name": "Junkertown",
+    "mode": "Escort",
+    "source": "https://overfast-api.tekrop.fr/static/maps/junkertown.jpg",
+    "styles": {
+      "Poke": 5,
+      "Brawl": 2,
+      "Dive": 4
+    },
+    "height": 4,
+    "distance": 5,
+    "open": 5,
+    "indoors": 2,
+    "choke": 3,
+    "cover": 3,
+    "flank": 3,
+    "highground": 4,
+    "rotation": 3
+  },
+  {
+    "id": "lijiang-tower",
+    "name": "Lijiang Tower",
+    "mode": "Control",
+    "source": "https://overfast-api.tekrop.fr/static/maps/lijiang-tower.jpg",
+    "styles": {
+      "Poke": 2,
+      "Brawl": 5,
+      "Dive": 3
+    },
+    "height": 3,
+    "distance": 2,
+    "open": 2,
+    "indoors": 4,
+    "choke": 5,
+    "cover": 4,
+    "flank": 4,
+    "highground": 4,
+    "rotation": 3
+  },
+  {
+    "id": "kings-row",
+    "name": "King’s Row",
+    "mode": "Hybrid",
+    "source": "https://overfast-api.tekrop.fr/static/maps/kings-row.jpg",
+    "styles": {
+      "Poke": 3,
+      "Brawl": 5,
+      "Dive": 2
+    },
+    "height": 2,
+    "distance": 3,
+    "open": 2,
+    "indoors": 5,
+    "choke": 5,
+    "cover": 4,
+    "flank": 3,
+    "highground": 3,
+    "rotation": 2
+  },
+  {
+    "id": "midtown",
+    "name": "Midtown",
+    "mode": "Hybrid",
+    "source": "https://overfast-api.tekrop.fr/static/maps/midtown.jpg",
+    "styles": {
+      "Poke": 4,
+      "Brawl": 4,
+      "Dive": 3
+    },
+    "height": 3,
+    "distance": 3,
+    "open": 3,
+    "indoors": 4,
+    "choke": 4,
+    "cover": 4,
+    "flank": 3,
+    "highground": 4,
+    "rotation": 3
+  },
+  {
+    "id": "nepal",
+    "name": "Nepal",
+    "mode": "Control",
+    "source": "https://overfast-api.tekrop.fr/static/maps/nepal.jpg",
+    "styles": {
+      "Poke": 3,
+      "Brawl": 5,
+      "Dive": 3
+    },
+    "height": 3,
+    "distance": 2,
+    "open": 3,
+    "indoors": 4,
+    "choke": 4,
+    "cover": 4,
+    "flank": 4,
+    "highground": 3,
+    "rotation": 3
+  },
+  {
+    "id": "neon-junction",
+    "name": "Neon Junction",
+    "mode": "Hybrid",
+    "source": "https://overfast-api.tekrop.fr/static/maps/neon-junction.jpg",
+    "styles": {
+      "Poke": 3,
+      "Brawl": 4,
+      "Dive": 4
+    },
+    "height": 3,
+    "distance": 3,
+    "open": 3,
+    "indoors": 3,
+    "choke": 4,
+    "cover": 4,
+    "flank": 4,
+    "highground": 4,
+    "rotation": 4
+  },
+  {
+    "id": "new-junk-city",
+    "name": "New Junk City",
+    "mode": "Flashpoint",
+    "source": "https://overfast-api.tekrop.fr/static/maps/new-junk-city.jpg",
+    "styles": {
+      "Poke": 3,
+      "Brawl": 4,
+      "Dive": 4
+    },
+    "height": 3,
+    "distance": 3,
+    "open": 3,
+    "indoors": 3,
+    "choke": 3,
+    "cover": 4,
+    "flank": 5,
+    "highground": 4,
+    "rotation": 5
+  },
+  {
+    "id": "new-queen-street",
+    "name": "New Queen Street",
+    "mode": "Push",
+    "source": "https://overfast-api.tekrop.fr/static/maps/new-queen-street.jpg",
+    "styles": {
+      "Poke": 3,
+      "Brawl": 4,
+      "Dive": 4
+    },
+    "height": 3,
+    "distance": 3,
+    "open": 3,
+    "indoors": 3,
+    "choke": 3,
+    "cover": 4,
+    "flank": 4,
+    "highground": 4,
+    "rotation": 5
+  },
+  {
+    "id": "numbani",
+    "name": "Numbani",
+    "mode": "Hybrid",
+    "source": "https://overfast-api.tekrop.fr/static/maps/numbani.jpg",
+    "styles": {
+      "Poke": 4,
+      "Brawl": 2,
+      "Dive": 5
+    },
+    "height": 5,
+    "distance": 4,
+    "open": 4,
+    "indoors": 3,
+    "choke": 3,
+    "cover": 4,
+    "flank": 4,
+    "highground": 5,
+    "rotation": 4
+  },
+  {
+    "id": "oasis",
+    "name": "Oasis",
+    "mode": "Control",
+    "source": "https://overfast-api.tekrop.fr/static/maps/oasis.jpg",
+    "styles": {
+      "Poke": 3,
+      "Brawl": 4,
+      "Dive": 4
+    },
+    "height": 4,
+    "distance": 3,
+    "open": 4,
+    "indoors": 3,
+    "choke": 3,
+    "cover": 4,
+    "flank": 4,
+    "highground": 4,
+    "rotation": 4
+  },
+  {
+    "id": "paraiso",
+    "name": "Paraíso",
+    "mode": "Hybrid",
+    "source": "https://overfast-api.tekrop.fr/static/maps/paraiso.jpg",
+    "styles": {
+      "Poke": 4,
+      "Brawl": 3,
+      "Dive": 5
+    },
+    "height": 5,
+    "distance": 4,
+    "open": 4,
+    "indoors": 3,
+    "choke": 4,
+    "cover": 4,
+    "flank": 4,
+    "highground": 5,
+    "rotation": 4
+  },
+  {
+    "id": "rialto",
+    "name": "Rialto",
+    "mode": "Escort",
+    "source": "https://overfast-api.tekrop.fr/static/maps/rialto.jpg",
+    "styles": {
+      "Poke": 5,
+      "Brawl": 3,
+      "Dive": 4
+    },
+    "height": 4,
+    "distance": 4,
+    "open": 4,
+    "indoors": 2,
+    "choke": 4,
+    "cover": 3,
+    "flank": 3,
+    "highground": 4,
+    "rotation": 3
+  },
+  {
+    "id": "route-66",
+    "name": "Route 66",
+    "mode": "Escort",
+    "source": "https://overfast-api.tekrop.fr/static/maps/route-66.jpg",
+    "styles": {
+      "Poke": 4,
+      "Brawl": 3,
+      "Dive": 4
+    },
+    "height": 4,
+    "distance": 4,
+    "open": 4,
+    "indoors": 3,
+    "choke": 3,
+    "cover": 4,
+    "flank": 4,
+    "highground": 4,
+    "rotation": 3
+  },
+  {
+    "id": "runasapi",
+    "name": "Runasapi",
+    "mode": "Push",
+    "source": "https://overfast-api.tekrop.fr/static/maps/runasapi.jpg",
+    "styles": {
+      "Poke": 3,
+      "Brawl": 4,
+      "Dive": 4
+    },
+    "height": 4,
+    "distance": 3,
+    "open": 3,
+    "indoors": 3,
+    "choke": 3,
+    "cover": 4,
+    "flank": 4,
+    "highground": 4,
+    "rotation": 5
+  },
+  {
+    "id": "samoa",
+    "name": "Samoa",
+    "mode": "Control",
+    "source": "https://overfast-api.tekrop.fr/static/maps/samoa.jpg",
+    "styles": {
+      "Poke": 3,
+      "Brawl": 4,
+      "Dive": 4
+    },
+    "height": 3,
+    "distance": 3,
+    "open": 3,
+    "indoors": 3,
+    "choke": 3,
+    "cover": 4,
+    "flank": 4,
+    "highground": 4,
+    "rotation": 4
+  },
+  {
+    "id": "shambali-monastery",
+    "name": "Shambali Monastery",
+    "mode": "Escort",
+    "source": "https://overfast-api.tekrop.fr/static/maps/shambali-monastery.jpg",
+    "styles": {
+      "Poke": 4,
+      "Brawl": 4,
+      "Dive": 3
+    },
+    "height": 4,
+    "distance": 4,
+    "open": 4,
+    "indoors": 4,
+    "choke": 4,
+    "cover": 4,
+    "flank": 3,
+    "highground": 4,
+    "rotation": 3
+  },
+  {
+    "id": "suravasa",
+    "name": "Suravasa",
+    "mode": "Flashpoint",
+    "source": "https://overfast-api.tekrop.fr/static/maps/suravasa.jpg",
+    "styles": {
+      "Poke": 2,
+      "Brawl": 5,
+      "Dive": 4
+    },
+    "height": 3,
+    "distance": 2,
+    "open": 3,
+    "indoors": 4,
+    "choke": 4,
+    "cover": 4,
+    "flank": 5,
+    "highground": 4,
+    "rotation": 5
+  },
+  {
+    "id": "throne-of-anubis",
+    "name": "Throne of Anubis",
+    "mode": "Clash",
+    "source": "https://overfast-api.tekrop.fr/static/maps/throne-of-anubis.jpg",
+    "styles": {
+      "Poke": 3,
+      "Brawl": 5,
+      "Dive": 3
+    },
+    "height": 3,
+    "distance": 3,
+    "open": 3,
+    "indoors": 4,
+    "choke": 5,
+    "cover": 4,
+    "flank": 4,
+    "highground": 4,
+    "rotation": 3
+  },
+  {
+    "id": "watchpoint-gibraltar",
+    "name": "Watchpoint: Gibraltar",
+    "mode": "Escort",
+    "source": "https://overfast-api.tekrop.fr/static/maps/watchpoint-gibraltar.jpg",
+    "styles": {
+      "Poke": 4,
+      "Brawl": 2,
+      "Dive": 5
+    },
+    "height": 5,
+    "distance": 5,
+    "open": 5,
+    "indoors": 2,
+    "choke": 3,
+    "cover": 4,
+    "flank": 4,
+    "highground": 5,
+    "rotation": 4
+  }
+]

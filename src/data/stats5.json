@@ -1,0 +1,5276 @@
+{
+  "date": "2026-12-15",
+  "format": 5,
+  "maps": {
+    "aatlis": {
+      "source": "https://overwatch.blizzard.com/en-us/rates/?input=PC&map=aatlis&region=Americas&role=All&rq=1&tier=All",
+      "values": {
+        "ana": {
+          "win": 45.5
+        },
+        "anran": {
+          "win": 50
+        },
+        "ashe": {
+          "win": 47.3
+        },
+        "baptiste": {
+          "win": 48.1
+        },
+        "bastion": {
+          "win": 43.5
+        },
+        "brigitte": {
+          "win": 56.8
+        },
+        "cassidy": {
+          "win": 47.6
+        },
+        "dmon": {
+          "win": 53.8
+        },
+        "dva": {
+          "win": 44.7
+        },
+        "doctrine": {
+          "win": 48.2
+        },
+        "domina": {
+          "win": 50.2
+        },
+        "doomfist": {
+          "win": 52.1
+        },
+        "echo": {
+          "win": 47.3
+        },
+        "emre": {
+          "win": 44.2
+        },
+        "freja": {
+          "win": 44.5
+        },
+        "genji": {
+          "win": 55.5
+        },
+        "hanzo": {
+          "win": 47.2
+        },
+        "hazard": {
+          "win": 47.7
+        },
+        "hudson": {
+          "win": 50.7
+        },
+        "illari": {
+          "win": 53.7
+        },
+        "jetpack-cat": {
+          "win": 45.4
+        },
+        "junker-queen": {
+          "win": 57.7
+        },
+        "junkrat": {
+          "win": 53.3
+        },
+        "juno": {
+          "win": 50.2
+        },
+        "kiriko": {
+          "win": 46.4
+        },
+        "lifeweaver": {
+          "win": 50.1
+        },
+        "lucio": {
+          "win": 53.7
+        },
+        "mauga": {
+          "win": 47.3
+        },
+        "mei": {
+          "win": 47
+        },
+        "mercy": {
+          "win": 51.6
+        },
+        "mizuki": {
+          "win": 50.3
+        },
+        "moira": {
+          "win": 49.5
+        },
+        "orisa": {
+          "win": 42.5
+        },
+        "pharah": {
+          "win": 50.2
+        },
+        "ramattra": {
+          "win": 49.2
+        },
+        "reaper": {
+          "win": 49.8
+        },
+        "reinhardt": {
+          "win": 53.8
+        },
+        "roadhog": {
+          "win": 49.4
+        },
+        "shion": {
+          "win": 54
+        },
+        "sierra": {
+          "win": 48.3
+        },
+        "sigma": {
+          "win": 44.8
+        },
+        "sojourn": {
+          "win": 43
+        },
+        "soldier-76": {
+          "win": 46.8
+        },
+        "sombra": {
+          "win": 53.9
+        },
+        "symmetra": {
+          "win": 51.4
+        },
+        "torbjorn": {
+          "win": 56.4
+        },
+        "tracer": {
+          "win": 55.2
+        },
+        "vendetta": {
+          "win": 54.3
+        },
+        "venture": {
+          "win": 54.2
+        },
+        "widowmaker": {
+          "win": 45.8
+        },
+        "winston": {
+          "win": 52.7
+        },
+        "wrecking-ball": {
+          "win": 50.2
+        },
+        "wuyang": {
+          "win": 49.3
+        },
+        "zarya": {
+          "win": 46
+        },
+        "zenyatta": {
+          "win": 53.3
+        }
+      }
+    },
+    "antarctic-peninsula": {
+      "source": "https://overwatch.blizzard.com/en-us/rates/?input=PC&map=antarctic-peninsula&region=Americas&role=All&rq=1&tier=All",
+      "values": {
+        "ana": {
+          "win": 44.5
+        },
+        "anran": {
+          "win": 51.6
+        },
+        "ashe": {
+          "win": 49.9
+        },
+        "baptiste": {
+          "win": 50.1
+        },
+        "bastion": {
+          "win": 47.4
+        },
+        "brigitte": {
+          "win": 52.5
+        },
+        "cassidy": {
+          "win": 48.1
+        },
+        "dmon": {
+          "win": 50.1
+        },
+        "dva": {
+          "win": 45.5
+        },
+        "doctrine": {
+          "win": 46.1
+        },
+        "domina": {
+          "win": 53.3
+        },
+        "doomfist": {
+          "win": 52.1
+        },
+        "echo": {
+          "win": 48.6
+        },
+        "emre": {
+          "win": 44.2
+        },
+        "freja": {
+          "win": 46.5
+        },
+        "genji": {
+          "win": 51.5
+        },
+        "hanzo": {
+          "win": 50.8
+        },
+        "hazard": {
+          "win": 45
+        },
+        "hudson": {
+          "win": 49.6
+        },
+        "illari": {
+          "win": 52.6
+        },
+        "jetpack-cat": {
+          "win": 45.8
+        },
+        "junker-queen": {
+          "win": 55.5
+        },
+        "junkrat": {
+          "win": 50.2
+        },
+        "juno": {
+          "win": 50.9
+        },
+        "kiriko": {
+          "win": 47.1
+        },
+        "lifeweaver": {
+          "win": 49.3
+        },
+        "lucio": {
+          "win": 53.5
+        },
+        "mauga": {
+          "win": 46.9
+        },
+        "mei": {
+          "win": 53.1
+        },
+        "mercy": {
+          "win": 49.9
+        },
+        "mizuki": {
+          "win": 53
+        },
+        "moira": {
+          "win": 52.7
+        },
+        "orisa": {
+          "win": 46.9
+        },
+        "pharah": {
+          "win": 50.3
+        },
+        "ramattra": {
+          "win": 48.2
+        },
+        "reaper": {
+          "win": 51
+        },
+        "reinhardt": {
+          "win": 54
+        },
+        "roadhog": {
+          "win": 49.9
+        },
+        "shion": {
+          "win": 52.7
+        },
+        "sierra": {
+          "win": 49.6
+        },
+        "sigma": {
+          "win": 48.6
+        },
+        "sojourn": {
+          "win": 44.3
+        },
+        "soldier-76": {
+          "win": 49.5
+        },
+        "sombra": {
+          "win": 48.8
+        },
+        "symmetra": {
+          "win": 56.4
+        },
+        "torbjorn": {
+          "win": 55.4
+        },
+        "tracer": {
+          "win": 50.7
+        },
+        "vendetta": {
+          "win": 51.8
+        },
+        "venture": {
+          "win": 50.5
+        },
+        "widowmaker": {
+          "win": 43
+        },
+        "winston": {
+          "win": 49.7
+        },
+        "wrecking-ball": {
+          "win": 44.4
+        },
+        "wuyang": {
+          "win": 53.1
+        },
+        "zarya": {
+          "win": 49.3
+        },
+        "zenyatta": {
+          "win": 54.6
+        }
+      }
+    },
+    "blizzard-world": {
+      "source": "https://overwatch.blizzard.com/en-us/rates/?input=PC&map=blizzard-world&region=Americas&role=All&rq=1&tier=All",
+      "values": {
+        "ana": {
+          "win": 45.5
+        },
+        "anran": {
+          "win": 51.3
+        },
+        "ashe": {
+          "win": 49.1
+        },
+        "baptiste": {
+          "win": 45.3
+        },
+        "bastion": {
+          "win": 41.9
+        },
+        "brigitte": {
+          "win": 49.9
+        },
+        "cassidy": {
+          "win": 45.5
+        },
+        "dmon": {
+          "win": 47.4
+        },
+        "dva": {
+          "win": 43.8
+        },
+        "doctrine": {
+          "win": 47.9
+        },
+        "domina": {
+          "win": 51
+        },
+        "doomfist": {
+          "win": 51.5
+        },
+        "echo": {
+          "win": 48.3
+        },
+        "emre": {
+          "win": 45.6
+        },
+        "freja": {
+          "win": 47.9
+        },
+        "genji": {
+          "win": 53.3
+        },
+        "hanzo": {
+          "win": 48.8
+        },
+        "hazard": {
+          "win": 45.4
+        },
+        "hudson": {
+          "win": 50.4
+        },
+        "illari": {
+          "win": 48.7
+        },
+        "jetpack-cat": {
+          "win": 47.3
+        },
+        "junker-queen": {
+          "win": 52.6
+        },
+        "junkrat": {
+          "win": 49.2
+        },
+        "juno": {
+          "win": 51.3
+        },
+        "kiriko": {
+          "win": 45.9
+        },
+        "lifeweaver": {
+          "win": 47.8
+        },
+        "lucio": {
+          "win": 48
+        },
+        "mauga": {
+          "win": 43.5
+        },
+        "mei": {
+          "win": 49
+        },
+        "mercy": {
+          "win": 49.7
+        },
+        "mizuki": {
+          "win": 50
+        },
+        "moira": {
+          "win": 48.7
+        },
+        "orisa": {
+          "win": 44.3
+        },
+        "pharah": {
+          "win": 50.1
+        },
+        "ramattra": {
+          "win": 48
+        },
+        "reaper": {
+          "win": 48.7
+        },
+        "reinhardt": {
+          "win": 52.6
+        },
+        "roadhog": {
+          "win": 46.7
+        },
+        "shion": {
+          "win": 50.8
+        },
+        "sierra": {
+          "win": 48.6
+        },
+        "sigma": {
+          "win": 48.4
+        },
+        "sojourn": {
+          "win": 43.6
+        },
+        "soldier-76": {
+          "win": 46.1
+        },
+        "sombra": {
+          "win": 49.6
+        },
+        "symmetra": {
+          "win": 46.9
+        },
+        "torbjorn": {
+          "win": 50
+        },
+        "tracer": {
+          "win": 50.5
+        },
+        "vendetta": {
+          "win": 52.6
+        },
+        "venture": {
+          "win": 50.3
+        },
+        "widowmaker": {
+          "win": 49.6
+        },
+        "winston": {
+          "win": 50.3
+        },
+        "wrecking-ball": {
+          "win": 49.8
+        },
+        "wuyang": {
+          "win": 50.4
+        },
+        "zarya": {
+          "win": 46.4
+        },
+        "zenyatta": {
+          "win": 51.7
+        }
+      }
+    },
+    "busan": {
+      "source": "https://overwatch.blizzard.com/en-us/rates/?input=PC&map=busan&region=Americas&role=All&rq=1&tier=All",
+      "values": {
+        "ana": {
+          "win": 46.1
+        },
+        "anran": {
+          "win": 51.4
+        },
+        "ashe": {
+          "win": 49.2
+        },
+        "baptiste": {
+          "win": 47.2
+        },
+        "bastion": {
+          "win": 48.9
+        },
+        "brigitte": {
+          "win": 53.9
+        },
+        "cassidy": {
+          "win": 48.8
+        },
+        "dmon": {
+          "win": 52.3
+        },
+        "dva": {
+          "win": 47.2
+        },
+        "doctrine": {
+          "win": 49
+        },
+        "domina": {
+          "win": 51.7
+        },
+        "doomfist": {
+          "win": 47.7
+        },
+        "echo": {
+          "win": 48.2
+        },
+        "emre": {
+          "win": 48.7
+        },
+        "freja": {
+          "win": 47.4
+        },
+        "genji": {
+          "win": 52.3
+        },
+        "hanzo": {
+          "win": 50.9
+        },
+        "hazard": {
+          "win": 44.5
+        },
+        "hudson": {
+          "win": 48.4
+        },
+        "illari": {
+          "win": 50.2
+        },
+        "jetpack-cat": {
+          "win": 50.6
+        },
+        "junker-queen": {
+          "win": 56
+        },
+        "junkrat": {
+          "win": 49.1
+        },
+        "juno": {
+          "win": 50.7
+        },
+        "kiriko": {
+          "win": 46.8
+        },
+        "lifeweaver": {
+          "win": 50
+        },
+        "lucio": {
+          "win": 50.2
+        },
+        "mauga": {
+          "win": 48.4
+        },
+        "mei": {
+          "win": 53.3
+        },
+        "mercy": {
+          "win": 50.6
+        },
+        "mizuki": {
+          "win": 50.2
+        },
+        "moira": {
+          "win": 51.4
+        },
+        "orisa": {
+          "win": 44.5
+        },
+        "pharah": {
+          "win": 51
+        },
+        "ramattra": {
+          "win": 50
+        },
+        "reaper": {
+          "win": 49.1
+        },
+        "reinhardt": {
+          "win": 54
+        },
+        "roadhog": {
+          "win": 49.7
+        },
+        "shion": {
+          "win": 51.8
+        },
+        "sierra": {
+          "win": 50.4
+        },
+        "sigma": {
+          "win": 48
+        },
+        "sojourn": {
+          "win": 44.7
+        },
+        "soldier-76": {
+          "win": 49.8
+        },
+        "sombra": {
+          "win": 51.5
+        },
+        "symmetra": {
+          "win": 52.5
+        },
+        "torbjorn": {
+          "win": 54.8
+        },
+        "tracer": {
+          "win": 50.7
+        },
+        "vendetta": {
+          "win": 51.5
+        },
+        "venture": {
+          "win": 51
+        },
+        "widowmaker": {
+          "win": 51.5
+        },
+        "winston": {
+          "win": 51.6
+        },
+        "wrecking-ball": {
+          "win": 49.6
+        },
+        "wuyang": {
+          "win": 50.4
+        },
+        "zarya": {
+          "win": 50.6
+        },
+        "zenyatta": {
+          "win": 55.2
+        }
+      }
+    },
+    "circuit-royal": {
+      "source": "https://overwatch.blizzard.com/en-us/rates/?input=PC&map=circuit-royal&region=Americas&role=All&rq=1&tier=All",
+      "values": {
+        "ana": {
+          "win": 48.8
+        },
+        "anran": {
+          "win": 49.7
+        },
+        "ashe": {
+          "win": 54.1
+        },
+        "baptiste": {
+          "win": 45.4
+        },
+        "bastion": {
+          "win": 45.5
+        },
+        "brigitte": {
+          "win": 46.5
+        },
+        "cassidy": {
+          "win": 46.4
+        },
+        "dmon": {
+          "win": 46.5
+        },
+        "dva": {
+          "win": 41.7
+        },
+        "doctrine": {
+          "win": 48.3
+        },
+        "domina": {
+          "win": 56.3
+        },
+        "doomfist": {
+          "win": 52.4
+        },
+        "echo": {
+          "win": 51.1
+        },
+        "emre": {
+          "win": 47.8
+        },
+        "freja": {
+          "win": 48.1
+        },
+        "genji": {
+          "win": 53.8
+        },
+        "hanzo": {
+          "win": 52.2
+        },
+        "hazard": {
+          "win": 45
+        },
+        "hudson": {
+          "win": 50.4
+        },
+        "illari": {
+          "win": 48.8
+        },
+        "jetpack-cat": {
+          "win": 46.3
+        },
+        "junker-queen": {
+          "win": 52.4
+        },
+        "junkrat": {
+          "win": 50.5
+        },
+        "juno": {
+          "win": 54.3
+        },
+        "kiriko": {
+          "win": 46.8
+        },
+        "lifeweaver": {
+          "win": 49.6
+        },
+        "lucio": {
+          "win": 45.8
+        },
+        "mauga": {
+          "win": 45.4
+        },
+        "mei": {
+          "win": 50.7
+        },
+        "mercy": {
+          "win": 51.3
+        },
+        "mizuki": {
+          "win": 50.6
+        },
+        "moira": {
+          "win": 49.4
+        },
+        "orisa": {
+          "win": 47.2
+        },
+        "pharah": {
+          "win": 48.5
+        },
+        "ramattra": {
+          "win": 49.6
+        },
+        "reaper": {
+          "win": 48.7
+        },
+        "reinhardt": {
+          "win": 55.6
+        },
+        "roadhog": {
+          "win": 44.4
+        },
+        "shion": {
+          "win": 50.7
+        },
+        "sierra": {
+          "win": 51.1
+        },
+        "sigma": {
+          "win": 53.7
+        },
+        "sojourn": {
+          "win": 45.5
+        },
+        "soldier-76": {
+          "win": 47.4
+        },
+        "sombra": {
+          "win": 49.3
+        },
+        "symmetra": {
+          "win": 49.9
+        },
+        "torbjorn": {
+          "win": 53.9
+        },
+        "tracer": {
+          "win": 47.5
+        },
+        "vendetta": {
+          "win": 47.8
+        },
+        "venture": {
+          "win": 55.3
+        },
+        "widowmaker": {
+          "win": 55
+        },
+        "winston": {
+          "win": 46.5
+        },
+        "wrecking-ball": {
+          "win": 48
+        },
+        "wuyang": {
+          "win": 52.6
+        },
+        "zarya": {
+          "win": 46
+        },
+        "zenyatta": {
+          "win": 57.3
+        }
+      }
+    },
+    "colosseo": {
+      "source": "https://overwatch.blizzard.com/en-us/rates/?input=PC&map=colosseo&region=Americas&role=All&rq=1&tier=All",
+      "values": {
+        "ana": {
+          "win": 45.8
+        },
+        "anran": {
+          "win": 51.3
+        },
+        "ashe": {
+          "win": 49
+        },
+        "baptiste": {
+          "win": 44.9
+        },
+        "bastion": {
+          "win": 40.7
+        },
+        "brigitte": {
+          "win": 55.8
+        },
+        "cassidy": {
+          "win": 44
+        },
+        "dmon": {
+          "win": 54.6
+        },
+        "dva": {
+          "win": 44
+        },
+        "doctrine": {
+          "win": 46.1
+        },
+        "domina": {
+          "win": 47.5
+        },
+        "doomfist": {
+          "win": 54.1
+        },
+        "echo": {
+          "win": 48.7
+        },
+        "emre": {
+          "win": 49.1
+        },
+        "freja": {
+          "win": 48.9
+        },
+        "genji": {
+          "win": 55.4
+        },
+        "hanzo": {
+          "win": 49.5
+        },
+        "hazard": {
+          "win": 44.1
+        },
+        "hudson": {
+          "win": 52.6
+        },
+        "illari": {
+          "win": 49.6
+        },
+        "jetpack-cat": {
+          "win": 50.8
+        },
+        "junker-queen": {
+          "win": 55.5
+        },
+        "junkrat": {
+          "win": 51.2
+        },
+        "juno": {
+          "win": 50.9
+        },
+        "kiriko": {
+          "win": 47.2
+        },
+        "lifeweaver": {
+          "win": 49
+        },
+        "lucio": {
+          "win": 52.7
+        },
+        "mauga": {
+          "win": 44.4
+        },
+        "mei": {
+          "win": 50.1
+        },
+        "mercy": {
+          "win": 50.8
+        },
+        "mizuki": {
+          "win": 50.7
+        },
+        "moira": {
+          "win": 50.6
+        },
+        "orisa": {
+          "win": 43.9
+        },
+        "pharah": {
+          "win": 51.3
+        },
+        "ramattra": {
+          "win": 47.2
+        },
+        "reaper": {
+          "win": 48.7
+        },
+        "reinhardt": {
+          "win": 58.3
+        },
+        "roadhog": {
+          "win": 46.6
+        },
+        "shion": {
+          "win": 53.3
+        },
+        "sierra": {
+          "win": 49.9
+        },
+        "sigma": {
+          "win": 44.6
+        },
+        "sojourn": {
+          "win": 43.6
+        },
+        "soldier-76": {
+          "win": 48
+        },
+        "sombra": {
+          "win": 52.9
+        },
+        "symmetra": {
+          "win": 53.4
+        },
+        "torbjorn": {
+          "win": 53.8
+        },
+        "tracer": {
+          "win": 54.7
+        },
+        "vendetta": {
+          "win": 53.3
+        },
+        "venture": {
+          "win": 53.6
+        },
+        "widowmaker": {
+          "win": 49.1
+        },
+        "winston": {
+          "win": 54
+        },
+        "wrecking-ball": {
+          "win": 53.7
+        },
+        "wuyang": {
+          "win": 52.5
+        },
+        "zarya": {
+          "win": 45.7
+        },
+        "zenyatta": {
+          "win": 55.3
+        }
+      }
+    },
+    "dorado": {
+      "source": "https://overwatch.blizzard.com/en-us/rates/?input=PC&map=dorado&region=Americas&role=All&rq=1&tier=All",
+      "values": {
+        "ana": {
+          "win": 47.2
+        },
+        "anran": {
+          "win": 49.9
+        },
+        "ashe": {
+          "win": 51.8
+        },
+        "baptiste": {
+          "win": 46.5
+        },
+        "bastion": {
+          "win": 43.5
+        },
+        "brigitte": {
+          "win": 50.5
+        },
+        "cassidy": {
+          "win": 47.5
+        },
+        "dmon": {
+          "win": 52.6
+        },
+        "dva": {
+          "win": 46.7
+        },
+        "doctrine": {
+          "win": 51.1
+        },
+        "domina": {
+          "win": 49.4
+        },
+        "doomfist": {
+          "win": 55.5
+        },
+        "echo": {
+          "win": 50.7
+        },
+        "emre": {
+          "win": 48.6
+        },
+        "freja": {
+          "win": 50.3
+        },
+        "genji": {
+          "win": 56.9
+        },
+        "hanzo": {
+          "win": 52.2
+        },
+        "hazard": {
+          "win": 48.4
+        },
+        "hudson": {
+          "win": 52.4
+        },
+        "illari": {
+          "win": 48.7
+        },
+        "jetpack-cat": {
+          "win": 49.3
+        },
+        "junker-queen": {
+          "win": 52
+        },
+        "junkrat": {
+          "win": 49.5
+        },
+        "juno": {
+          "win": 50.1
+        },
+        "kiriko": {
+          "win": 46.2
+        },
+        "lifeweaver": {
+          "win": 50.4
+        },
+        "lucio": {
+          "win": 49.5
+        },
+        "mauga": {
+          "win": 45.3
+        },
+        "mei": {
+          "win": 48.6
+        },
+        "mercy": {
+          "win": 51
+        },
+        "mizuki": {
+          "win": 51.6
+        },
+        "moira": {
+          "win": 50.3
+        },
+        "orisa": {
+          "win": 44.9
+        },
+        "pharah": {
+          "win": 52
+        },
+        "ramattra": {
+          "win": 49.4
+        },
+        "reaper": {
+          "win": 50
+        },
+        "reinhardt": {
+          "win": 54.7
+        },
+        "roadhog": {
+          "win": 47.8
+        },
+        "shion": {
+          "win": 52.3
+        },
+        "sierra": {
+          "win": 50.6
+        },
+        "sigma": {
+          "win": 49.4
+        },
+        "sojourn": {
+          "win": 44.5
+        },
+        "soldier-76": {
+          "win": 46.7
+        },
+        "sombra": {
+          "win": 52.6
+        },
+        "symmetra": {
+          "win": 46.6
+        },
+        "torbjorn": {
+          "win": 52.2
+        },
+        "tracer": {
+          "win": 47.9
+        },
+        "vendetta": {
+          "win": 51.1
+        },
+        "venture": {
+          "win": 51.3
+        },
+        "widowmaker": {
+          "win": 52.3
+        },
+        "winston": {
+          "win": 54.4
+        },
+        "wrecking-ball": {
+          "win": 51.5
+        },
+        "wuyang": {
+          "win": 52.7
+        },
+        "zarya": {
+          "win": 45.6
+        },
+        "zenyatta": {
+          "win": 56.2
+        }
+      }
+    },
+    "eichenwalde": {
+      "source": "https://overwatch.blizzard.com/en-us/rates/?input=PC&map=eichenwalde&region=Americas&role=All&rq=1&tier=All",
+      "values": {
+        "ana": {
+          "win": 47.7
+        },
+        "anran": {
+          "win": 47.7
+        },
+        "ashe": {
+          "win": 48.9
+        },
+        "baptiste": {
+          "win": 43
+        },
+        "bastion": {
+          "win": 43.6
+        },
+        "brigitte": {
+          "win": 51.7
+        },
+        "cassidy": {
+          "win": 43.8
+        },
+        "dmon": {
+          "win": 44.5
+        },
+        "dva": {
+          "win": 44.3
+        },
+        "doctrine": {
+          "win": 46.6
+        },
+        "domina": {
+          "win": 49.9
+        },
+        "doomfist": {
+          "win": 52.6
+        },
+        "echo": {
+          "win": 52.9
+        },
+        "emre": {
+          "win": 43.8
+        },
+        "freja": {
+          "win": 45.2
+        },
+        "genji": {
+          "win": 52.4
+        },
+        "hanzo": {
+          "win": 49.7
+        },
+        "hazard": {
+          "win": 44.8
+        },
+        "hudson": {
+          "win": 49.8
+        },
+        "illari": {
+          "win": 49
+        },
+        "jetpack-cat": {
+          "win": 50.5
+        },
+        "junker-queen": {
+          "win": 52.3
+        },
+        "junkrat": {
+          "win": 52.7
+        },
+        "juno": {
+          "win": 50.7
+        },
+        "kiriko": {
+          "win": 45.2
+        },
+        "lifeweaver": {
+          "win": 46.8
+        },
+        "lucio": {
+          "win": 48.2
+        },
+        "mauga": {
+          "win": 43.6
+        },
+        "mei": {
+          "win": 50.2
+        },
+        "mercy": {
+          "win": 50.1
+        },
+        "mizuki": {
+          "win": 51.7
+        },
+        "moira": {
+          "win": 48.4
+        },
+        "orisa": {
+          "win": 44.2
+        },
+        "pharah": {
+          "win": 52.5
+        },
+        "ramattra": {
+          "win": 47.1
+        },
+        "reaper": {
+          "win": 47.2
+        },
+        "reinhardt": {
+          "win": 55.3
+        },
+        "roadhog": {
+          "win": 48.4
+        },
+        "shion": {
+          "win": 50.1
+        },
+        "sierra": {
+          "win": 49
+        },
+        "sigma": {
+          "win": 47.1
+        },
+        "sojourn": {
+          "win": 43
+        },
+        "soldier-76": {
+          "win": 44.8
+        },
+        "sombra": {
+          "win": 48.4
+        },
+        "symmetra": {
+          "win": 48.6
+        },
+        "torbjorn": {
+          "win": 51.5
+        },
+        "tracer": {
+          "win": 50.1
+        },
+        "vendetta": {
+          "win": 50.6
+        },
+        "venture": {
+          "win": 49.1
+        },
+        "widowmaker": {
+          "win": 49.7
+        },
+        "winston": {
+          "win": 47.4
+        },
+        "wrecking-ball": {
+          "win": 50.8
+        },
+        "wuyang": {
+          "win": 52.7
+        },
+        "zarya": {
+          "win": 46.8
+        },
+        "zenyatta": {
+          "win": 51
+        }
+      }
+    },
+    "esperanca": {
+      "source": "https://overwatch.blizzard.com/en-us/rates/?input=PC&map=esperanca&region=Americas&role=All&rq=1&tier=All",
+      "values": {
+        "ana": {
+          "win": 45.6
+        },
+        "anran": {
+          "win": 52.3
+        },
+        "ashe": {
+          "win": 48.1
+        },
+        "baptiste": {
+          "win": 47.6
+        },
+        "bastion": {
+          "win": 44
+        },
+        "brigitte": {
+          "win": 51.8
+        },
+        "cassidy": {
+          "win": 45.6
+        },
+        "dmon": {
+          "win": 48.7
+        },
+        "dva": {
+          "win": 45.9
+        },
+        "doctrine": {
+          "win": 48.2
+        },
+        "domina": {
+          "win": 50.9
+        },
+        "doomfist": {
+          "win": 55.4
+        },
+        "echo": {
+          "win": 51.8
+        },
+        "emre": {
+          "win": 50.2
+        },
+        "freja": {
+          "win": 49.2
+        },
+        "genji": {
+          "win": 54.1
+        },
+        "hanzo": {
+          "win": 48.9
+        },
+        "hazard": {
+          "win": 46.6
+        },
+        "hudson": {
+          "win": 49.5
+        },
+        "illari": {
+          "win": 48.7
+        },
+        "jetpack-cat": {
+          "win": 44.8
+        },
+        "junker-queen": {
+          "win": 56.6
+        },
+        "junkrat": {
+          "win": 50.6
+        },
+        "juno": {
+          "win": 50.7
+        },
+        "kiriko": {
+          "win": 48.9
+        },
+        "lifeweaver": {
+          "win": 48.9
+        },
+        "lucio": {
+          "win": 51.3
+        },
+        "mauga": {
+          "win": 47
+        },
+        "mei": {
+          "win": 52.8
+        },
+        "mercy": {
+          "win": 52.1
+        },
+        "mizuki": {
+          "win": 50.7
+        },
+        "moira": {
+          "win": 51.2
+        },
+        "orisa": {
+          "win": 45.3
+        },
+        "pharah": {
+          "win": 48
+        },
+        "ramattra": {
+          "win": 45.8
+        },
+        "reaper": {
+          "win": 50.7
+        },
+        "reinhardt": {
+          "win": 56
+        },
+        "roadhog": {
+          "win": 45.4
+        },
+        "shion": {
+          "win": 52.9
+        },
+        "sierra": {
+          "win": 50.7
+        },
+        "sigma": {
+          "win": 45.5
+        },
+        "sojourn": {
+          "win": 43.6
+        },
+        "soldier-76": {
+          "win": 49.8
+        },
+        "sombra": {
+          "win": 52.7
+        },
+        "symmetra": {
+          "win": 49.9
+        },
+        "torbjorn": {
+          "win": 53.4
+        },
+        "tracer": {
+          "win": 53.5
+        },
+        "vendetta": {
+          "win": 51.9
+        },
+        "venture": {
+          "win": 54.9
+        },
+        "widowmaker": {
+          "win": 45.9
+        },
+        "winston": {
+          "win": 52.7
+        },
+        "wrecking-ball": {
+          "win": 49.8
+        },
+        "wuyang": {
+          "win": 51.1
+        },
+        "zarya": {
+          "win": 46.9
+        },
+        "zenyatta": {
+          "win": 53.1
+        }
+      }
+    },
+    "grimsvotn": {
+      "source": "https://overwatch.blizzard.com/en-us/rates/?input=PC&map=grimsvotn&region=Americas&role=All&rq=1&tier=All",
+      "values": {
+        "ana": {
+          "win": 46.6
+        },
+        "anran": {
+          "win": 50.3
+        },
+        "ashe": {
+          "win": 51.1
+        },
+        "baptiste": {
+          "win": 46.8
+        },
+        "bastion": {
+          "win": 44.4
+        },
+        "brigitte": {
+          "win": 53.8
+        },
+        "cassidy": {
+          "win": 47.5
+        },
+        "dmon": {
+          "win": 44
+        },
+        "dva": {
+          "win": 43.2
+        },
+        "doctrine": {
+          "win": 47.5
+        },
+        "domina": {
+          "win": 51.9
+        },
+        "doomfist": {
+          "win": 55
+        },
+        "echo": {
+          "win": 47.7
+        },
+        "emre": {
+          "win": 48.3
+        },
+        "freja": {
+          "win": 47.8
+        },
+        "genji": {
+          "win": 54.8
+        },
+        "hanzo": {
+          "win": 51.8
+        },
+        "hazard": {
+          "win": 50.7
+        },
+        "hudson": {
+          "win": 52.2
+        },
+        "illari": {
+          "win": 46.6
+        },
+        "jetpack-cat": {
+          "win": 48.7
+        },
+        "junker-queen": {
+          "win": 54.9
+        },
+        "junkrat": {
+          "win": 52.7
+        },
+        "juno": {
+          "win": 51.7
+        },
+        "kiriko": {
+          "win": 47.7
+        },
+        "lifeweaver": {
+          "win": 51.2
+        },
+        "lucio": {
+          "win": 50.5
+        },
+        "mauga": {
+          "win": 42.5
+        },
+        "mei": {
+          "win": 49.1
+        },
+        "mercy": {
+          "win": 53.2
+        },
+        "mizuki": {
+          "win": 52.9
+        },
+        "moira": {
+          "win": 47.7
+        },
+        "orisa": {
+          "win": 44.5
+        },
+        "pharah": {
+          "win": 51.8
+        },
+        "ramattra": {
+          "win": 47.9
+        },
+        "reaper": {
+          "win": 48.8
+        },
+        "reinhardt": {
+          "win": 58.5
+        },
+        "roadhog": {
+          "win": 50.3
+        },
+        "shion": {
+          "win": 53
+        },
+        "sierra": {
+          "win": 51.3
+        },
+        "sigma": {
+          "win": 49.3
+        },
+        "sojourn": {
+          "win": 45.6
+        },
+        "soldier-76": {
+          "win": 46.7
+        },
+        "sombra": {
+          "win": 49
+        },
+        "symmetra": {
+          "win": 44.1
+        },
+        "torbjorn": {
+          "win": 52.5
+        },
+        "tracer": {
+          "win": 49.7
+        },
+        "vendetta": {
+          "win": 55.4
+        },
+        "venture": {
+          "win": 49.1
+        },
+        "widowmaker": {
+          "win": 51.8
+        },
+        "winston": {
+          "win": 44.4
+        },
+        "wrecking-ball": {
+          "win": 51.6
+        },
+        "wuyang": {
+          "win": 51.4
+        },
+        "zarya": {
+          "win": 50
+        },
+        "zenyatta": {
+          "win": 55.9
+        }
+      }
+    },
+    "havana": {
+      "source": "https://overwatch.blizzard.com/en-us/rates/?input=PC&map=havana&region=Americas&role=All&rq=1&tier=All",
+      "values": {
+        "ana": {
+          "win": 47.5
+        },
+        "anran": {
+          "win": 49.5
+        },
+        "ashe": {
+          "win": 51.1
+        },
+        "baptiste": {
+          "win": 46.9
+        },
+        "bastion": {
+          "win": 43.1
+        },
+        "brigitte": {
+          "win": 46.1
+        },
+        "cassidy": {
+          "win": 47.7
+        },
+        "dmon": {
+          "win": 49.1
+        },
+        "dva": {
+          "win": 45.5
+        },
+        "doctrine": {
+          "win": 52.1
+        },
+        "domina": {
+          "win": 55.2
+        },
+        "doomfist": {
+          "win": 53.3
+        },
+        "echo": {
+          "win": 46.9
+        },
+        "emre": {
+          "win": 49.4
+        },
+        "freja": {
+          "win": 47.4
+        },
+        "genji": {
+          "win": 54.2
+        },
+        "hanzo": {
+          "win": 52.6
+        },
+        "hazard": {
+          "win": 42.5
+        },
+        "hudson": {
+          "win": 52.9
+        },
+        "illari": {
+          "win": 48.8
+        },
+        "jetpack-cat": {
+          "win": 45.8
+        },
+        "junker-queen": {
+          "win": 53.5
+        },
+        "junkrat": {
+          "win": 51.3
+        },
+        "juno": {
+          "win": 49.9
+        },
+        "kiriko": {
+          "win": 48.3
+        },
+        "lifeweaver": {
+          "win": 51.9
+        },
+        "lucio": {
+          "win": 46.5
+        },
+        "mauga": {
+          "win": 47.2
+        },
+        "mei": {
+          "win": 51.5
+        },
+        "mercy": {
+          "win": 51.7
+        },
+        "mizuki": {
+          "win": 50
+        },
+        "moira": {
+          "win": 49.4
+        },
+        "orisa": {
+          "win": 46.9
+        },
+        "pharah": {
+          "win": 48.7
+        },
+        "ramattra": {
+          "win": 49.5
+        },
+        "reaper": {
+          "win": 47.8
+        },
+        "reinhardt": {
+          "win": 54.5
+        },
+        "roadhog": {
+          "win": 46.4
+        },
+        "shion": {
+          "win": 51.1
+        },
+        "sierra": {
+          "win": 50.5
+        },
+        "sigma": {
+          "win": 50.8
+        },
+        "sojourn": {
+          "win": 44.2
+        },
+        "soldier-76": {
+          "win": 48.7
+        },
+        "sombra": {
+          "win": 49.6
+        },
+        "symmetra": {
+          "win": 48.4
+        },
+        "torbjorn": {
+          "win": 53.5
+        },
+        "tracer": {
+          "win": 50.1
+        },
+        "vendetta": {
+          "win": 49.9
+        },
+        "venture": {
+          "win": 54.5
+        },
+        "widowmaker": {
+          "win": 52.9
+        },
+        "winston": {
+          "win": 48.9
+        },
+        "wrecking-ball": {
+          "win": 45.5
+        },
+        "wuyang": {
+          "win": 51.5
+        },
+        "zarya": {
+          "win": 48.5
+        },
+        "zenyatta": {
+          "win": 56.8
+        }
+      }
+    },
+    "hollywood": {
+      "source": "https://overwatch.blizzard.com/en-us/rates/?input=PC&map=hollywood&region=Americas&role=All&rq=1&tier=All",
+      "values": {
+        "ana": {
+          "win": 46.1
+        },
+        "anran": {
+          "win": 50.3
+        },
+        "ashe": {
+          "win": 50.3
+        },
+        "baptiste": {
+          "win": 43.7
+        },
+        "bastion": {
+          "win": 41.8
+        },
+        "brigitte": {
+          "win": 50.9
+        },
+        "cassidy": {
+          "win": 45.1
+        },
+        "dmon": {
+          "win": 50
+        },
+        "dva": {
+          "win": 44.3
+        },
+        "doctrine": {
+          "win": 45.3
+        },
+        "domina": {
+          "win": 51.9
+        },
+        "doomfist": {
+          "win": 51.9
+        },
+        "echo": {
+          "win": 49.2
+        },
+        "emre": {
+          "win": 45.4
+        },
+        "freja": {
+          "win": 43.8
+        },
+        "genji": {
+          "win": 53.1
+        },
+        "hanzo": {
+          "win": 48.8
+        },
+        "hazard": {
+          "win": 46.9
+        },
+        "hudson": {
+          "win": 50.1
+        },
+        "illari": {
+          "win": 47.6
+        },
+        "jetpack-cat": {
+          "win": 49.1
+        },
+        "junker-queen": {
+          "win": 52.5
+        },
+        "junkrat": {
+          "win": 49.8
+        },
+        "juno": {
+          "win": 50.4
+        },
+        "kiriko": {
+          "win": 45.1
+        },
+        "lifeweaver": {
+          "win": 45.7
+        },
+        "lucio": {
+          "win": 51
+        },
+        "mauga": {
+          "win": 45.9
+        },
+        "mei": {
+          "win": 47.8
+        },
+        "mercy": {
+          "win": 49.6
+        },
+        "mizuki": {
+          "win": 49
+        },
+        "moira": {
+          "win": 48.5
+        },
+        "orisa": {
+          "win": 43.5
+        },
+        "pharah": {
+          "win": 48.8
+        },
+        "ramattra": {
+          "win": 44.9
+        },
+        "reaper": {
+          "win": 48.4
+        },
+        "reinhardt": {
+          "win": 52.5
+        },
+        "roadhog": {
+          "win": 45.4
+        },
+        "shion": {
+          "win": 48
+        },
+        "sierra": {
+          "win": 48.9
+        },
+        "sigma": {
+          "win": 47.8
+        },
+        "sojourn": {
+          "win": 42.7
+        },
+        "soldier-76": {
+          "win": 44.4
+        },
+        "sombra": {
+          "win": 48.5
+        },
+        "symmetra": {
+          "win": 46.7
+        },
+        "torbjorn": {
+          "win": 49.9
+        },
+        "tracer": {
+          "win": 49.5
+        },
+        "vendetta": {
+          "win": 51.6
+        },
+        "venture": {
+          "win": 52.7
+        },
+        "widowmaker": {
+          "win": 49.9
+        },
+        "winston": {
+          "win": 49.7
+        },
+        "wrecking-ball": {
+          "win": 45.7
+        },
+        "wuyang": {
+          "win": 48.2
+        },
+        "zarya": {
+          "win": 47.1
+        },
+        "zenyatta": {
+          "win": 53.3
+        }
+      }
+    },
+    "ilios": {
+      "source": "https://overwatch.blizzard.com/en-us/rates/?input=PC&map=ilios&region=Americas&role=All&rq=1&tier=All",
+      "values": {
+        "ana": {
+          "win": 45.3
+        },
+        "anran": {
+          "win": 52
+        },
+        "ashe": {
+          "win": 45.6
+        },
+        "baptiste": {
+          "win": 44.6
+        },
+        "bastion": {
+          "win": 45.3
+        },
+        "brigitte": {
+          "win": 54
+        },
+        "cassidy": {
+          "win": 46
+        },
+        "dmon": {
+          "win": 52.1
+        },
+        "dva": {
+          "win": 45.7
+        },
+        "doctrine": {
+          "win": 46.2
+        },
+        "domina": {
+          "win": 54
+        },
+        "doomfist": {
+          "win": 50.8
+        },
+        "echo": {
+          "win": 51.1
+        },
+        "emre": {
+          "win": 47.2
+        },
+        "freja": {
+          "win": 47.9
+        },
+        "genji": {
+          "win": 52.6
+        },
+        "hanzo": {
+          "win": 49
+        },
+        "hazard": {
+          "win": 47.7
+        },
+        "hudson": {
+          "win": 49.2
+        },
+        "illari": {
+          "win": 50.7
+        },
+        "jetpack-cat": {
+          "win": 49.7
+        },
+        "junker-queen": {
+          "win": 56.2
+        },
+        "junkrat": {
+          "win": 55.2
+        },
+        "juno": {
+          "win": 50.6
+        },
+        "kiriko": {
+          "win": 46.8
+        },
+        "lifeweaver": {
+          "win": 49.2
+        },
+        "lucio": {
+          "win": 55.9
+        },
+        "mauga": {
+          "win": 46
+        },
+        "mei": {
+          "win": 48.9
+        },
+        "mercy": {
+          "win": 51
+        },
+        "mizuki": {
+          "win": 50.8
+        },
+        "moira": {
+          "win": 50.9
+        },
+        "orisa": {
+          "win": 45.6
+        },
+        "pharah": {
+          "win": 57.9
+        },
+        "ramattra": {
+          "win": 47.4
+        },
+        "reaper": {
+          "win": 51.8
+        },
+        "reinhardt": {
+          "win": 54.4
+        },
+        "roadhog": {
+          "win": 50.1
+        },
+        "shion": {
+          "win": 51.2
+        },
+        "sierra": {
+          "win": 48.9
+        },
+        "sigma": {
+          "win": 46.8
+        },
+        "sojourn": {
+          "win": 43.9
+        },
+        "soldier-76": {
+          "win": 45.8
+        },
+        "sombra": {
+          "win": 51.2
+        },
+        "symmetra": {
+          "win": 53.3
+        },
+        "torbjorn": {
+          "win": 52.4
+        },
+        "tracer": {
+          "win": 50.7
+        },
+        "vendetta": {
+          "win": 55.4
+        },
+        "venture": {
+          "win": 55.4
+        },
+        "widowmaker": {
+          "win": 47.1
+        },
+        "winston": {
+          "win": 53
+        },
+        "wrecking-ball": {
+          "win": 46.9
+        },
+        "wuyang": {
+          "win": 49.4
+        },
+        "zarya": {
+          "win": 46.8
+        },
+        "zenyatta": {
+          "win": 52.9
+        }
+      }
+    },
+    "junkertown": {
+      "source": "https://overwatch.blizzard.com/en-us/rates/?input=PC&map=junkertown&region=Americas&role=All&rq=1&tier=All",
+      "values": {
+        "ana": {
+          "win": 48.2
+        },
+        "anran": {
+          "win": 52.5
+        },
+        "ashe": {
+          "win": 51.5
+        },
+        "baptiste": {
+          "win": 46.3
+        },
+        "bastion": {
+          "win": 42.3
+        },
+        "brigitte": {
+          "win": 50.9
+        },
+        "cassidy": {
+          "win": 49.1
+        },
+        "dmon": {
+          "win": 50.5
+        },
+        "dva": {
+          "win": 46.7
+        },
+        "doctrine": {
+          "win": 49.3
+        },
+        "domina": {
+          "win": 52.8
+        },
+        "doomfist": {
+          "win": 52
+        },
+        "echo": {
+          "win": 49.2
+        },
+        "emre": {
+          "win": 46.1
+        },
+        "freja": {
+          "win": 49.7
+        },
+        "genji": {
+          "win": 53.6
+        },
+        "hanzo": {
+          "win": 49
+        },
+        "hazard": {
+          "win": 47.6
+        },
+        "hudson": {
+          "win": 53.3
+        },
+        "illari": {
+          "win": 53.1
+        },
+        "jetpack-cat": {
+          "win": 48.2
+        },
+        "junker-queen": {
+          "win": 53.4
+        },
+        "junkrat": {
+          "win": 49.7
+        },
+        "juno": {
+          "win": 52.1
+        },
+        "kiriko": {
+          "win": 47.5
+        },
+        "lifeweaver": {
+          "win": 50.2
+        },
+        "lucio": {
+          "win": 48.1
+        },
+        "mauga": {
+          "win": 44.8
+        },
+        "mei": {
+          "win": 50.5
+        },
+        "mercy": {
+          "win": 50.9
+        },
+        "mizuki": {
+          "win": 49.5
+        },
+        "moira": {
+          "win": 49.4
+        },
+        "orisa": {
+          "win": 45.8
+        },
+        "pharah": {
+          "win": 49.6
+        },
+        "ramattra": {
+          "win": 48.1
+        },
+        "reaper": {
+          "win": 47.9
+        },
+        "reinhardt": {
+          "win": 56.7
+        },
+        "roadhog": {
+          "win": 48.5
+        },
+        "shion": {
+          "win": 52.7
+        },
+        "sierra": {
+          "win": 51.5
+        },
+        "sigma": {
+          "win": 49.7
+        },
+        "sojourn": {
+          "win": 43.8
+        },
+        "soldier-76": {
+          "win": 48.6
+        },
+        "sombra": {
+          "win": 53.8
+        },
+        "symmetra": {
+          "win": 46
+        },
+        "torbjorn": {
+          "win": 52.9
+        },
+        "tracer": {
+          "win": 50.9
+        },
+        "vendetta": {
+          "win": 53.7
+        },
+        "venture": {
+          "win": 49.8
+        },
+        "widowmaker": {
+          "win": 52.7
+        },
+        "winston": {
+          "win": 51
+        },
+        "wrecking-ball": {
+          "win": 53
+        },
+        "wuyang": {
+          "win": 50.4
+        },
+        "zarya": {
+          "win": 46.2
+        },
+        "zenyatta": {
+          "win": 54
+        }
+      }
+    },
+    "lijiang-tower": {
+      "source": "https://overwatch.blizzard.com/en-us/rates/?input=PC&map=lijiang-tower&region=Americas&role=All&rq=1&tier=All",
+      "values": {
+        "ana": {
+          "win": 44.1
+        },
+        "anran": {
+          "win": 51.2
+        },
+        "ashe": {
+          "win": 45.2
+        },
+        "baptiste": {
+          "win": 45.9
+        },
+        "bastion": {
+          "win": 44.6
+        },
+        "brigitte": {
+          "win": 55.3
+        },
+        "cassidy": {
+          "win": 46.3
+        },
+        "dmon": {
+          "win": 50.6
+        },
+        "dva": {
+          "win": 43.2
+        },
+        "doctrine": {
+          "win": 45.9
+        },
+        "domina": {
+          "win": 53.6
+        },
+        "doomfist": {
+          "win": 50.5
+        },
+        "echo": {
+          "win": 49.5
+        },
+        "emre": {
+          "win": 46.5
+        },
+        "freja": {
+          "win": 45.3
+        },
+        "genji": {
+          "win": 53.7
+        },
+        "hanzo": {
+          "win": 50.6
+        },
+        "hazard": {
+          "win": 45.8
+        },
+        "hudson": {
+          "win": 49
+        },
+        "illari": {
+          "win": 48.9
+        },
+        "jetpack-cat": {
+          "win": 52.6
+        },
+        "junker-queen": {
+          "win": 56.2
+        },
+        "junkrat": {
+          "win": 52.8
+        },
+        "juno": {
+          "win": 50
+        },
+        "kiriko": {
+          "win": 47.7
+        },
+        "lifeweaver": {
+          "win": 48.7
+        },
+        "lucio": {
+          "win": 54.4
+        },
+        "mauga": {
+          "win": 47.5
+        },
+        "mei": {
+          "win": 51.8
+        },
+        "mercy": {
+          "win": 48.7
+        },
+        "mizuki": {
+          "win": 53.1
+        },
+        "moira": {
+          "win": 51.9
+        },
+        "orisa": {
+          "win": 45.9
+        },
+        "pharah": {
+          "win": 56.6
+        },
+        "ramattra": {
+          "win": 48.7
+        },
+        "reaper": {
+          "win": 51.4
+        },
+        "reinhardt": {
+          "win": 57.3
+        },
+        "roadhog": {
+          "win": 47
+        },
+        "shion": {
+          "win": 51
+        },
+        "sierra": {
+          "win": 51
+        },
+        "sigma": {
+          "win": 47.7
+        },
+        "sojourn": {
+          "win": 45.3
+        },
+        "soldier-76": {
+          "win": 47.2
+        },
+        "sombra": {
+          "win": 51.7
+        },
+        "symmetra": {
+          "win": 56
+        },
+        "torbjorn": {
+          "win": 54.1
+        },
+        "tracer": {
+          "win": 49.6
+        },
+        "vendetta": {
+          "win": 54.3
+        },
+        "venture": {
+          "win": 50.8
+        },
+        "widowmaker": {
+          "win": 44.4
+        },
+        "winston": {
+          "win": 51.7
+        },
+        "wrecking-ball": {
+          "win": 48.3
+        },
+        "wuyang": {
+          "win": 49.1
+        },
+        "zarya": {
+          "win": 44.4
+        },
+        "zenyatta": {
+          "win": 53.4
+        }
+      }
+    },
+    "kings-row": {
+      "source": "https://overwatch.blizzard.com/en-us/rates/?input=PC&map=kings-row&region=Americas&role=All&rq=1&tier=All",
+      "values": {
+        "ana": {
+          "win": 48.1
+        },
+        "anran": {
+          "win": 49.3
+        },
+        "ashe": {
+          "win": 49.8
+        },
+        "baptiste": {
+          "win": 44
+        },
+        "bastion": {
+          "win": 44.2
+        },
+        "brigitte": {
+          "win": 50.6
+        },
+        "cassidy": {
+          "win": 44.4
+        },
+        "dmon": {
+          "win": 45.7
+        },
+        "dva": {
+          "win": 42.9
+        },
+        "doctrine": {
+          "win": 46.9
+        },
+        "domina": {
+          "win": 52.3
+        },
+        "doomfist": {
+          "win": 54
+        },
+        "echo": {
+          "win": 48
+        },
+        "emre": {
+          "win": 45.5
+        },
+        "freja": {
+          "win": 47.8
+        },
+        "genji": {
+          "win": 51.9
+        },
+        "hanzo": {
+          "win": 51.2
+        },
+        "hazard": {
+          "win": 44.4
+        },
+        "hudson": {
+          "win": 51.1
+        },
+        "illari": {
+          "win": 50
+        },
+        "jetpack-cat": {
+          "win": 48.2
+        },
+        "junker-queen": {
+          "win": 53.9
+        },
+        "junkrat": {
+          "win": 51.3
+        },
+        "juno": {
+          "win": 49.4
+        },
+        "kiriko": {
+          "win": 48.1
+        },
+        "lifeweaver": {
+          "win": 47.5
+        },
+        "lucio": {
+          "win": 47.3
+        },
+        "mauga": {
+          "win": 44.6
+        },
+        "mei": {
+          "win": 50.8
+        },
+        "mercy": {
+          "win": 49.7
+        },
+        "mizuki": {
+          "win": 51.2
+        },
+        "moira": {
+          "win": 47.8
+        },
+        "orisa": {
+          "win": 42.2
+        },
+        "pharah": {
+          "win": 52.4
+        },
+        "ramattra": {
+          "win": 46.6
+        },
+        "reaper": {
+          "win": 48
+        },
+        "reinhardt": {
+          "win": 56.2
+        },
+        "roadhog": {
+          "win": 47.2
+        },
+        "shion": {
+          "win": 50
+        },
+        "sierra": {
+          "win": 48.8
+        },
+        "sigma": {
+          "win": 48.1
+        },
+        "sojourn": {
+          "win": 43.8
+        },
+        "soldier-76": {
+          "win": 44.7
+        },
+        "sombra": {
+          "win": 46.8
+        },
+        "symmetra": {
+          "win": 48.1
+        },
+        "torbjorn": {
+          "win": 50.7
+        },
+        "tracer": {
+          "win": 48.7
+        },
+        "vendetta": {
+          "win": 52.4
+        },
+        "venture": {
+          "win": 52.2
+        },
+        "widowmaker": {
+          "win": 53.8
+        },
+        "winston": {
+          "win": 48.1
+        },
+        "wrecking-ball": {
+          "win": 48.2
+        },
+        "wuyang": {
+          "win": 51.6
+        },
+        "zarya": {
+          "win": 49.2
+        },
+        "zenyatta": {
+          "win": 55
+        }
+      }
+    },
+    "midtown": {
+      "source": "https://overwatch.blizzard.com/en-us/rates/?input=PC&map=midtown&region=Americas&role=All&rq=1&tier=All",
+      "values": {
+        "ana": {
+          "win": 47.5
+        },
+        "anran": {
+          "win": 51.2
+        },
+        "ashe": {
+          "win": 49.9
+        },
+        "baptiste": {
+          "win": 41.9
+        },
+        "bastion": {
+          "win": 42.6
+        },
+        "brigitte": {
+          "win": 50.6
+        },
+        "cassidy": {
+          "win": 46.6
+        },
+        "dmon": {
+          "win": 47.6
+        },
+        "dva": {
+          "win": 44.9
+        },
+        "doctrine": {
+          "win": 47
+        },
+        "domina": {
+          "win": 52
+        },
+        "doomfist": {
+          "win": 53.1
+        },
+        "echo": {
+          "win": 48.3
+        },
+        "emre": {
+          "win": 43.1
+        },
+        "freja": {
+          "win": 50
+        },
+        "genji": {
+          "win": 52.9
+        },
+        "hanzo": {
+          "win": 49
+        },
+        "hazard": {
+          "win": 44.1
+        },
+        "hudson": {
+          "win": 50.1
+        },
+        "illari": {
+          "win": 51.4
+        },
+        "jetpack-cat": {
+          "win": 44.3
+        },
+        "junker-queen": {
+          "win": 55.9
+        },
+        "junkrat": {
+          "win": 48.1
+        },
+        "juno": {
+          "win": 51.2
+        },
+        "kiriko": {
+          "win": 45.5
+        },
+        "lifeweaver": {
+          "win": 48.1
+        },
+        "lucio": {
+          "win": 50.5
+        },
+        "mauga": {
+          "win": 41.9
+        },
+        "mei": {
+          "win": 48
+        },
+        "mercy": {
+          "win": 48.8
+        },
+        "mizuki": {
+          "win": 51.4
+        },
+        "moira": {
+          "win": 47.3
+        },
+        "orisa": {
+          "win": 42.9
+        },
+        "pharah": {
+          "win": 50
+        },
+        "ramattra": {
+          "win": 47.2
+        },
+        "reaper": {
+          "win": 50.7
+        },
+        "reinhardt": {
+          "win": 53.6
+        },
+        "roadhog": {
+          "win": 45.3
+        },
+        "shion": {
+          "win": 52.9
+        },
+        "sierra": {
+          "win": 48.9
+        },
+        "sigma": {
+          "win": 49.9
+        },
+        "sojourn": {
+          "win": 44.4
+        },
+        "soldier-76": {
+          "win": 47.2
+        },
+        "sombra": {
+          "win": 52.3
+        },
+        "symmetra": {
+          "win": 48.3
+        },
+        "torbjorn": {
+          "win": 51.1
+        },
+        "tracer": {
+          "win": 49.6
+        },
+        "vendetta": {
+          "win": 51.4
+        },
+        "venture": {
+          "win": 51.8
+        },
+        "widowmaker": {
+          "win": 49.8
+        },
+        "winston": {
+          "win": 48.3
+        },
+        "wrecking-ball": {
+          "win": 47.3
+        },
+        "wuyang": {
+          "win": 50.7
+        },
+        "zarya": {
+          "win": 49.6
+        },
+        "zenyatta": {
+          "win": 54.3
+        }
+      }
+    },
+    "nepal": {
+      "source": "https://overwatch.blizzard.com/en-us/rates/?input=PC&map=nepal&region=Americas&role=All&rq=1&tier=All",
+      "values": {
+        "ana": {
+          "win": 45.5
+        },
+        "anran": {
+          "win": 49.2
+        },
+        "ashe": {
+          "win": 47.6
+        },
+        "baptiste": {
+          "win": 48.4
+        },
+        "bastion": {
+          "win": 44.7
+        },
+        "brigitte": {
+          "win": 54.8
+        },
+        "cassidy": {
+          "win": 47.7
+        },
+        "dmon": {
+          "win": 51.6
+        },
+        "dva": {
+          "win": 45.9
+        },
+        "doctrine": {
+          "win": 46.8
+        },
+        "domina": {
+          "win": 52.1
+        },
+        "doomfist": {
+          "win": 50.2
+        },
+        "echo": {
+          "win": 49.2
+        },
+        "emre": {
+          "win": 46.2
+        },
+        "freja": {
+          "win": 46.8
+        },
+        "genji": {
+          "win": 52.5
+        },
+        "hanzo": {
+          "win": 50.1
+        },
+        "hazard": {
+          "win": 46.9
+        },
+        "hudson": {
+          "win": 48.4
+        },
+        "illari": {
+          "win": 48.7
+        },
+        "jetpack-cat": {
+          "win": 50.4
+        },
+        "junker-queen": {
+          "win": 55.4
+        },
+        "junkrat": {
+          "win": 53.8
+        },
+        "juno": {
+          "win": 50.6
+        },
+        "kiriko": {
+          "win": 47.5
+        },
+        "lifeweaver": {
+          "win": 46.6
+        },
+        "lucio": {
+          "win": 52.9
+        },
+        "mauga": {
+          "win": 46.3
+        },
+        "mei": {
+          "win": 52.2
+        },
+        "mercy": {
+          "win": 50.2
+        },
+        "mizuki": {
+          "win": 52.3
+        },
+        "moira": {
+          "win": 52
+        },
+        "orisa": {
+          "win": 47.4
+        },
+        "pharah": {
+          "win": 54.8
+        },
+        "ramattra": {
+          "win": 48.1
+        },
+        "reaper": {
+          "win": 51.7
+        },
+        "reinhardt": {
+          "win": 56.1
+        },
+        "roadhog": {
+          "win": 49.4
+        },
+        "shion": {
+          "win": 50.6
+        },
+        "sierra": {
+          "win": 49.9
+        },
+        "sigma": {
+          "win": 48.3
+        },
+        "sojourn": {
+          "win": 45.1
+        },
+        "soldier-76": {
+          "win": 48.7
+        },
+        "sombra": {
+          "win": 50.2
+        },
+        "symmetra": {
+          "win": 53.9
+        },
+        "torbjorn": {
+          "win": 55.7
+        },
+        "tracer": {
+          "win": 50.4
+        },
+        "vendetta": {
+          "win": 54
+        },
+        "venture": {
+          "win": 52.2
+        },
+        "widowmaker": {
+          "win": 44.1
+        },
+        "winston": {
+          "win": 49.9
+        },
+        "wrecking-ball": {
+          "win": 43.7
+        },
+        "wuyang": {
+          "win": 51.2
+        },
+        "zarya": {
+          "win": 46.4
+        },
+        "zenyatta": {
+          "win": 53.8
+        }
+      }
+    },
+    "neon-junction": {
+      "source": "https://overwatch.blizzard.com/en-us/rates/?input=PC&map=neon-junction&region=Americas&role=All&rq=1&tier=All",
+      "values": {
+        "ana": {
+          "win": 48.2
+        },
+        "anran": {
+          "win": 50.2
+        },
+        "ashe": {
+          "win": 50.5
+        },
+        "baptiste": {
+          "win": 44.7
+        },
+        "bastion": {
+          "win": 44.2
+        },
+        "brigitte": {
+          "win": 52.9
+        },
+        "cassidy": {
+          "win": 44.7
+        },
+        "dmon": {
+          "win": 42.7
+        },
+        "dva": {
+          "win": 41.1
+        },
+        "doctrine": {
+          "win": 49.6
+        },
+        "domina": {
+          "win": 53.2
+        },
+        "doomfist": {
+          "win": 53.8
+        },
+        "echo": {
+          "win": 45.8
+        },
+        "emre": {
+          "win": 46.7
+        },
+        "freja": {
+          "win": 48.1
+        },
+        "genji": {
+          "win": 52.5
+        },
+        "hanzo": {
+          "win": 52.5
+        },
+        "hazard": {
+          "win": 47.7
+        },
+        "hudson": {
+          "win": 49.4
+        },
+        "illari": {
+          "win": 50.3
+        },
+        "jetpack-cat": {
+          "win": 46.1
+        },
+        "junker-queen": {
+          "win": 54.4
+        },
+        "junkrat": {
+          "win": 50.6
+        },
+        "juno": {
+          "win": 50.4
+        },
+        "kiriko": {
+          "win": 45.3
+        },
+        "lifeweaver": {
+          "win": 48.3
+        },
+        "lucio": {
+          "win": 49
+        },
+        "mauga": {
+          "win": 43.7
+        },
+        "mei": {
+          "win": 51.4
+        },
+        "mercy": {
+          "win": 49.8
+        },
+        "mizuki": {
+          "win": 50.6
+        },
+        "moira": {
+          "win": 48.3
+        },
+        "orisa": {
+          "win": 42.4
+        },
+        "pharah": {
+          "win": 46.2
+        },
+        "ramattra": {
+          "win": 49.7
+        },
+        "reaper": {
+          "win": 48.2
+        },
+        "reinhardt": {
+          "win": 54.9
+        },
+        "roadhog": {
+          "win": 48.2
+        },
+        "shion": {
+          "win": 53.2
+        },
+        "sierra": {
+          "win": 50.4
+        },
+        "sigma": {
+          "win": 48.5
+        },
+        "sojourn": {
+          "win": 44.3
+        },
+        "soldier-76": {
+          "win": 46.8
+        },
+        "sombra": {
+          "win": 51
+        },
+        "symmetra": {
+          "win": 48.7
+        },
+        "torbjorn": {
+          "win": 53.2
+        },
+        "tracer": {
+          "win": 50.3
+        },
+        "vendetta": {
+          "win": 52.6
+        },
+        "venture": {
+          "win": 49.8
+        },
+        "widowmaker": {
+          "win": 51.6
+        },
+        "winston": {
+          "win": 47.3
+        },
+        "wrecking-ball": {
+          "win": 49.7
+        },
+        "wuyang": {
+          "win": 51
+        },
+        "zarya": {
+          "win": 50.5
+        },
+        "zenyatta": {
+          "win": 55
+        }
+      }
+    },
+    "new-junk-city": {
+      "source": "https://overwatch.blizzard.com/en-us/rates/?input=PC&map=new-junk-city&region=Americas&role=All&rq=1&tier=All",
+      "values": {
+        "ana": {
+          "win": 44.9
+        },
+        "anran": {
+          "win": 52.8
+        },
+        "ashe": {
+          "win": 51.4
+        },
+        "baptiste": {
+          "win": 45.8
+        },
+        "bastion": {
+          "win": 44.7
+        },
+        "brigitte": {
+          "win": 54.5
+        },
+        "cassidy": {
+          "win": 45
+        },
+        "dmon": {
+          "win": 55.4
+        },
+        "dva": {
+          "win": 44.6
+        },
+        "doctrine": {
+          "win": 46.2
+        },
+        "domina": {
+          "win": 48.3
+        },
+        "doomfist": {
+          "win": 50.8
+        },
+        "echo": {
+          "win": 47.8
+        },
+        "emre": {
+          "win": 53.3
+        },
+        "freja": {
+          "win": 45.2
+        },
+        "genji": {
+          "win": 52.8
+        },
+        "hanzo": {
+          "win": 50
+        },
+        "hazard": {
+          "win": 43.7
+        },
+        "hudson": {
+          "win": 50.1
+        },
+        "illari": {
+          "win": 45.5
+        },
+        "jetpack-cat": {
+          "win": 47.6
+        },
+        "junker-queen": {
+          "win": 59.1
+        },
+        "junkrat": {
+          "win": 50.3
+        },
+        "juno": {
+          "win": 50
+        },
+        "kiriko": {
+          "win": 47.2
+        },
+        "lifeweaver": {
+          "win": 51.2
+        },
+        "lucio": {
+          "win": 51.1
+        },
+        "mauga": {
+          "win": 50.2
+        },
+        "mei": {
+          "win": 47.9
+        },
+        "mercy": {
+          "win": 52
+        },
+        "mizuki": {
+          "win": 52.9
+        },
+        "moira": {
+          "win": 50.2
+        },
+        "orisa": {
+          "win": 43.5
+        },
+        "pharah": {
+          "win": 52.1
+        },
+        "ramattra": {
+          "win": 49.7
+        },
+        "reaper": {
+          "win": 51.8
+        },
+        "reinhardt": {
+          "win": 54
+        },
+        "roadhog": {
+          "win": 46.1
+        },
+        "shion": {
+          "win": 53.6
+        },
+        "sierra": {
+          "win": 48.3
+        },
+        "sigma": {
+          "win": 43.1
+        },
+        "sojourn": {
+          "win": 47.4
+        },
+        "soldier-76": {
+          "win": 49.1
+        },
+        "sombra": {
+          "win": 55
+        },
+        "symmetra": {
+          "win": 49.7
+        },
+        "torbjorn": {
+          "win": 52.8
+        },
+        "tracer": {
+          "win": 52.5
+        },
+        "vendetta": {
+          "win": 52.2
+        },
+        "venture": {
+          "win": 52
+        },
+        "widowmaker": {
+          "win": 46.5
+        },
+        "winston": {
+          "win": 52.9
+        },
+        "wrecking-ball": {
+          "win": 54.3
+        },
+        "wuyang": {
+          "win": 52.3
+        },
+        "zarya": {
+          "win": 45
+        },
+        "zenyatta": {
+          "win": 51.2
+        }
+      }
+    },
+    "new-queen-street": {
+      "source": "https://overwatch.blizzard.com/en-us/rates/?input=PC&map=new-queen-street&region=Americas&role=All&rq=1&tier=All",
+      "values": {
+        "ana": {
+          "win": 45
+        },
+        "anran": {
+          "win": 51.3
+        },
+        "ashe": {
+          "win": 49.7
+        },
+        "baptiste": {
+          "win": 45.3
+        },
+        "bastion": {
+          "win": 41.9
+        },
+        "brigitte": {
+          "win": 52.4
+        },
+        "cassidy": {
+          "win": 47.2
+        },
+        "dmon": {
+          "win": 49.4
+        },
+        "dva": {
+          "win": 45.3
+        },
+        "doctrine": {
+          "win": 48.7
+        },
+        "domina": {
+          "win": 48.6
+        },
+        "doomfist": {
+          "win": 53
+        },
+        "echo": {
+          "win": 51.2
+        },
+        "emre": {
+          "win": 48.1
+        },
+        "freja": {
+          "win": 43.9
+        },
+        "genji": {
+          "win": 54.9
+        },
+        "hanzo": {
+          "win": 47.8
+        },
+        "hazard": {
+          "win": 44.5
+        },
+        "hudson": {
+          "win": 49.2
+        },
+        "illari": {
+          "win": 48.6
+        },
+        "jetpack-cat": {
+          "win": 46.7
+        },
+        "junker-queen": {
+          "win": 56.4
+        },
+        "junkrat": {
+          "win": 51.2
+        },
+        "juno": {
+          "win": 50.7
+        },
+        "kiriko": {
+          "win": 48.2
+        },
+        "lifeweaver": {
+          "win": 49
+        },
+        "lucio": {
+          "win": 54.2
+        },
+        "mauga": {
+          "win": 48.8
+        },
+        "mei": {
+          "win": 49.7
+        },
+        "mercy": {
+          "win": 51.4
+        },
+        "mizuki": {
+          "win": 51.9
+        },
+        "moira": {
+          "win": 50.4
+        },
+        "orisa": {
+          "win": 43.7
+        },
+        "pharah": {
+          "win": 50.5
+        },
+        "ramattra": {
+          "win": 52.3
+        },
+        "reaper": {
+          "win": 53
+        },
+        "reinhardt": {
+          "win": 56.6
+        },
+        "roadhog": {
+          "win": 49.2
+        },
+        "shion": {
+          "win": 52.5
+        },
+        "sierra": {
+          "win": 51
+        },
+        "sigma": {
+          "win": 46.6
+        },
+        "sojourn": {
+          "win": 43.9
+        },
+        "soldier-76": {
+          "win": 51.9
+        },
+        "sombra": {
+          "win": 52.2
+        },
+        "symmetra": {
+          "win": 49.8
+        },
+        "torbjorn": {
+          "win": 54.3
+        },
+        "tracer": {
+          "win": 52.5
+        },
+        "vendetta": {
+          "win": 52.9
+        },
+        "venture": {
+          "win": 48.3
+        },
+        "widowmaker": {
+          "win": 46.4
+        },
+        "winston": {
+          "win": 51.2
+        },
+        "wrecking-ball": {
+          "win": 46.3
+        },
+        "wuyang": {
+          "win": 52.5
+        },
+        "zarya": {
+          "win": 43.2
+        },
+        "zenyatta": {
+          "win": 54.5
+        }
+      }
+    },
+    "numbani": {
+      "source": "https://overwatch.blizzard.com/en-us/rates/?input=PC&map=numbani&region=Americas&role=All&rq=1&tier=All",
+      "values": {
+        "ana": {
+          "win": 46.4
+        },
+        "anran": {
+          "win": 47.6
+        },
+        "ashe": {
+          "win": 49.2
+        },
+        "baptiste": {
+          "win": 46.2
+        },
+        "bastion": {
+          "win": 43
+        },
+        "brigitte": {
+          "win": 50.3
+        },
+        "cassidy": {
+          "win": 43.5
+        },
+        "dmon": {
+          "win": 48.9
+        },
+        "dva": {
+          "win": 45.8
+        },
+        "doctrine": {
+          "win": 47.5
+        },
+        "domina": {
+          "win": 52.4
+        },
+        "doomfist": {
+          "win": 51.7
+        },
+        "echo": {
+          "win": 49
+        },
+        "emre": {
+          "win": 43.2
+        },
+        "freja": {
+          "win": 49.5
+        },
+        "genji": {
+          "win": 52.9
+        },
+        "hanzo": {
+          "win": 48.9
+        },
+        "hazard": {
+          "win": 43.5
+        },
+        "hudson": {
+          "win": 50.2
+        },
+        "illari": {
+          "win": 47.3
+        },
+        "jetpack-cat": {
+          "win": 42.3
+        },
+        "junker-queen": {
+          "win": 53.1
+        },
+        "junkrat": {
+          "win": 48.3
+        },
+        "juno": {
+          "win": 50.8
+        },
+        "kiriko": {
+          "win": 45.3
+        },
+        "lifeweaver": {
+          "win": 46.8
+        },
+        "lucio": {
+          "win": 51.2
+        },
+        "mauga": {
+          "win": 43.8
+        },
+        "mei": {
+          "win": 48.9
+        },
+        "mercy": {
+          "win": 48.9
+        },
+        "mizuki": {
+          "win": 47.9
+        },
+        "moira": {
+          "win": 46.7
+        },
+        "orisa": {
+          "win": 44.2
+        },
+        "pharah": {
+          "win": 48.7
+        },
+        "ramattra": {
+          "win": 45.6
+        },
+        "reaper": {
+          "win": 47.4
+        },
+        "reinhardt": {
+          "win": 51.5
+        },
+        "roadhog": {
+          "win": 46.1
+        },
+        "shion": {
+          "win": 51.8
+        },
+        "sierra": {
+          "win": 51.9
+        },
+        "sigma": {
+          "win": 48.6
+        },
+        "sojourn": {
+          "win": 41.5
+        },
+        "soldier-76": {
+          "win": 46.2
+        },
+        "sombra": {
+          "win": 51.1
+        },
+        "symmetra": {
+          "win": 45.5
+        },
+        "torbjorn": {
+          "win": 50.4
+        },
+        "tracer": {
+          "win": 49.1
+        },
+        "vendetta": {
+          "win": 50.9
+        },
+        "venture": {
+          "win": 45.2
+        },
+        "widowmaker": {
+          "win": 48.4
+        },
+        "winston": {
+          "win": 49.9
+        },
+        "wrecking-ball": {
+          "win": 50.7
+        },
+        "wuyang": {
+          "win": 50.7
+        },
+        "zarya": {
+          "win": 45.9
+        },
+        "zenyatta": {
+          "win": 54.3
+        }
+      }
+    },
+    "oasis": {
+      "source": "https://overwatch.blizzard.com/en-us/rates/?input=PC&map=oasis&region=Americas&role=All&rq=1&tier=All",
+      "values": {
+        "ana": {
+          "win": 45.7
+        },
+        "anran": {
+          "win": 50.4
+        },
+        "ashe": {
+          "win": 49.4
+        },
+        "baptiste": {
+          "win": 47.1
+        },
+        "bastion": {
+          "win": 45.9
+        },
+        "brigitte": {
+          "win": 53.8
+        },
+        "cassidy": {
+          "win": 48
+        },
+        "dmon": {
+          "win": 49.2
+        },
+        "dva": {
+          "win": 45.9
+        },
+        "doctrine": {
+          "win": 47.3
+        },
+        "domina": {
+          "win": 54
+        },
+        "doomfist": {
+          "win": 50.6
+        },
+        "echo": {
+          "win": 46.5
+        },
+        "emre": {
+          "win": 46.8
+        },
+        "freja": {
+          "win": 43.7
+        },
+        "genji": {
+          "win": 53.8
+        },
+        "hanzo": {
+          "win": 49
+        },
+        "hazard": {
+          "win": 44.6
+        },
+        "hudson": {
+          "win": 50.3
+        },
+        "illari": {
+          "win": 49
+        },
+        "jetpack-cat": {
+          "win": 51
+        },
+        "junker-queen": {
+          "win": 57.1
+        },
+        "junkrat": {
+          "win": 51.8
+        },
+        "juno": {
+          "win": 50.4
+        },
+        "kiriko": {
+          "win": 47.4
+        },
+        "lifeweaver": {
+          "win": 46.9
+        },
+        "lucio": {
+          "win": 51
+        },
+        "mauga": {
+          "win": 48.2
+        },
+        "mei": {
+          "win": 50.5
+        },
+        "mercy": {
+          "win": 51.3
+        },
+        "mizuki": {
+          "win": 52.2
+        },
+        "moira": {
+          "win": 52.5
+        },
+        "orisa": {
+          "win": 46.3
+        },
+        "pharah": {
+          "win": 54.2
+        },
+        "ramattra": {
+          "win": 49.9
+        },
+        "reaper": {
+          "win": 50.5
+        },
+        "reinhardt": {
+          "win": 53.2
+        },
+        "roadhog": {
+          "win": 49.3
+        },
+        "shion": {
+          "win": 52.1
+        },
+        "sierra": {
+          "win": 50.7
+        },
+        "sigma": {
+          "win": 49.4
+        },
+        "sojourn": {
+          "win": 44.9
+        },
+        "soldier-76": {
+          "win": 48.1
+        },
+        "sombra": {
+          "win": 51.2
+        },
+        "symmetra": {
+          "win": 52.8
+        },
+        "torbjorn": {
+          "win": 55.2
+        },
+        "tracer": {
+          "win": 51.2
+        },
+        "vendetta": {
+          "win": 51.9
+        },
+        "venture": {
+          "win": 53.5
+        },
+        "widowmaker": {
+          "win": 43.1
+        },
+        "winston": {
+          "win": 51.8
+        },
+        "wrecking-ball": {
+          "win": 44.3
+        },
+        "wuyang": {
+          "win": 49.3
+        },
+        "zarya": {
+          "win": 46.4
+        },
+        "zenyatta": {
+          "win": 53.8
+        }
+      }
+    },
+    "paraiso": {
+      "source": "https://overwatch.blizzard.com/en-us/rates/?input=PC&map=paraiso&region=Americas&role=All&rq=1&tier=All",
+      "values": {
+        "ana": {
+          "win": 46.8
+        },
+        "anran": {
+          "win": 50.4
+        },
+        "ashe": {
+          "win": 49.7
+        },
+        "baptiste": {
+          "win": 46.5
+        },
+        "bastion": {
+          "win": 42
+        },
+        "brigitte": {
+          "win": 49
+        },
+        "cassidy": {
+          "win": 45.4
+        },
+        "dmon": {
+          "win": 49.2
+        },
+        "dva": {
+          "win": 46.4
+        },
+        "doctrine": {
+          "win": 47
+        },
+        "domina": {
+          "win": 50.7
+        },
+        "doomfist": {
+          "win": 51.8
+        },
+        "echo": {
+          "win": 49.3
+        },
+        "emre": {
+          "win": 46.8
+        },
+        "freja": {
+          "win": 48.5
+        },
+        "genji": {
+          "win": 52
+        },
+        "hanzo": {
+          "win": 48.1
+        },
+        "hazard": {
+          "win": 47.9
+        },
+        "hudson": {
+          "win": 50.9
+        },
+        "illari": {
+          "win": 47.2
+        },
+        "jetpack-cat": {
+          "win": 49.2
+        },
+        "junker-queen": {
+          "win": 52.4
+        },
+        "junkrat": {
+          "win": 49.2
+        },
+        "juno": {
+          "win": 48.2
+        },
+        "kiriko": {
+          "win": 45.8
+        },
+        "lifeweaver": {
+          "win": 48.3
+        },
+        "lucio": {
+          "win": 49.9
+        },
+        "mauga": {
+          "win": 43.6
+        },
+        "mei": {
+          "win": 48.1
+        },
+        "mercy": {
+          "win": 49.6
+        },
+        "mizuki": {
+          "win": 50
+        },
+        "moira": {
+          "win": 48
+        },
+        "orisa": {
+          "win": 44.3
+        },
+        "pharah": {
+          "win": 49.3
+        },
+        "ramattra": {
+          "win": 46.8
+        },
+        "reaper": {
+          "win": 46.9
+        },
+        "reinhardt": {
+          "win": 51.4
+        },
+        "roadhog": {
+          "win": 47.3
+        },
+        "shion": {
+          "win": 49.6
+        },
+        "sierra": {
+          "win": 48.4
+        },
+        "sigma": {
+          "win": 47.9
+        },
+        "sojourn": {
+          "win": 42.4
+        },
+        "soldier-76": {
+          "win": 49
+        },
+        "sombra": {
+          "win": 49.6
+        },
+        "symmetra": {
+          "win": 46.4
+        },
+        "torbjorn": {
+          "win": 49.7
+        },
+        "tracer": {
+          "win": 50.3
+        },
+        "vendetta": {
+          "win": 51.8
+        },
+        "venture": {
+          "win": 48.7
+        },
+        "widowmaker": {
+          "win": 47.9
+        },
+        "winston": {
+          "win": 50
+        },
+        "wrecking-ball": {
+          "win": 48.4
+        },
+        "wuyang": {
+          "win": 52.6
+        },
+        "zarya": {
+          "win": 46.9
+        },
+        "zenyatta": {
+          "win": 52.5
+        }
+      }
+    },
+    "rialto": {
+      "source": "https://overwatch.blizzard.com/en-us/rates/?input=PC&map=rialto&region=Americas&role=All&rq=1&tier=All",
+      "values": {
+        "ana": {
+          "win": 48.8
+        },
+        "anran": {
+          "win": 52.1
+        },
+        "ashe": {
+          "win": 51.4
+        },
+        "baptiste": {
+          "win": 48
+        },
+        "bastion": {
+          "win": 45.1
+        },
+        "brigitte": {
+          "win": 50.8
+        },
+        "cassidy": {
+          "win": 46.3
+        },
+        "dmon": {
+          "win": 46.8
+        },
+        "dva": {
+          "win": 46.4
+        },
+        "doctrine": {
+          "win": 47.2
+        },
+        "domina": {
+          "win": 54.8
+        },
+        "doomfist": {
+          "win": 54
+        },
+        "echo": {
+          "win": 50
+        },
+        "emre": {
+          "win": 45.9
+        },
+        "freja": {
+          "win": 45.9
+        },
+        "genji": {
+          "win": 54.9
+        },
+        "hanzo": {
+          "win": 51.7
+        },
+        "hazard": {
+          "win": 45.9
+        },
+        "hudson": {
+          "win": 50.3
+        },
+        "illari": {
+          "win": 50.2
+        },
+        "jetpack-cat": {
+          "win": 48
+        },
+        "junker-queen": {
+          "win": 54.1
+        },
+        "junkrat": {
+          "win": 51.4
+        },
+        "juno": {
+          "win": 51.4
+        },
+        "kiriko": {
+          "win": 47
+        },
+        "lifeweaver": {
+          "win": 49
+        },
+        "lucio": {
+          "win": 52.2
+        },
+        "mauga": {
+          "win": 43.5
+        },
+        "mei": {
+          "win": 51.4
+        },
+        "mercy": {
+          "win": 50.8
+        },
+        "mizuki": {
+          "win": 51.7
+        },
+        "moira": {
+          "win": 50.3
+        },
+        "orisa": {
+          "win": 45.2
+        },
+        "pharah": {
+          "win": 53
+        },
+        "ramattra": {
+          "win": 48.9
+        },
+        "reaper": {
+          "win": 48.3
+        },
+        "reinhardt": {
+          "win": 54.5
+        },
+        "roadhog": {
+          "win": 51
+        },
+        "shion": {
+          "win": 52.3
+        },
+        "sierra": {
+          "win": 50
+        },
+        "sigma": {
+          "win": 49.8
+        },
+        "sojourn": {
+          "win": 45.2
+        },
+        "soldier-76": {
+          "win": 46.6
+        },
+        "sombra": {
+          "win": 50.8
+        },
+        "symmetra": {
+          "win": 45.9
+        },
+        "torbjorn": {
+          "win": 54.2
+        },
+        "tracer": {
+          "win": 52.2
+        },
+        "vendetta": {
+          "win": 52.5
+        },
+        "venture": {
+          "win": 57
+        },
+        "widowmaker": {
+          "win": 52
+        },
+        "winston": {
+          "win": 49.5
+        },
+        "wrecking-ball": {
+          "win": 51.3
+        },
+        "wuyang": {
+          "win": 52.9
+        },
+        "zarya": {
+          "win": 48.1
+        },
+        "zenyatta": {
+          "win": 53.9
+        }
+      }
+    },
+    "route-66": {
+      "source": "https://overwatch.blizzard.com/en-us/rates/?input=PC&map=route-66&region=Americas&role=All&rq=1&tier=All",
+      "values": {
+        "ana": {
+          "win": 47.8
+        },
+        "anran": {
+          "win": 51.2
+        },
+        "ashe": {
+          "win": 49
+        },
+        "baptiste": {
+          "win": 48.4
+        },
+        "bastion": {
+          "win": 43.5
+        },
+        "brigitte": {
+          "win": 52
+        },
+        "cassidy": {
+          "win": 45.6
+        },
+        "dmon": {
+          "win": 50.7
+        },
+        "dva": {
+          "win": 47
+        },
+        "doctrine": {
+          "win": 48.2
+        },
+        "domina": {
+          "win": 54.6
+        },
+        "doomfist": {
+          "win": 52.1
+        },
+        "echo": {
+          "win": 49.7
+        },
+        "emre": {
+          "win": 47.4
+        },
+        "freja": {
+          "win": 48.7
+        },
+        "genji": {
+          "win": 55.8
+        },
+        "hanzo": {
+          "win": 51.5
+        },
+        "hazard": {
+          "win": 46.9
+        },
+        "hudson": {
+          "win": 52.4
+        },
+        "illari": {
+          "win": 51.9
+        },
+        "jetpack-cat": {
+          "win": 48.9
+        },
+        "junker-queen": {
+          "win": 55.1
+        },
+        "junkrat": {
+          "win": 50.5
+        },
+        "juno": {
+          "win": 51.7
+        },
+        "kiriko": {
+          "win": 47.3
+        },
+        "lifeweaver": {
+          "win": 49.9
+        },
+        "lucio": {
+          "win": 49.7
+        },
+        "mauga": {
+          "win": 44.7
+        },
+        "mei": {
+          "win": 49.3
+        },
+        "mercy": {
+          "win": 52.5
+        },
+        "mizuki": {
+          "win": 51.7
+        },
+        "moira": {
+          "win": 48.2
+        },
+        "orisa": {
+          "win": 45.6
+        },
+        "pharah": {
+          "win": 48.8
+        },
+        "ramattra": {
+          "win": 47.5
+        },
+        "reaper": {
+          "win": 48
+        },
+        "reinhardt": {
+          "win": 53.6
+        },
+        "roadhog": {
+          "win": 48.9
+        },
+        "shion": {
+          "win": 54.2
+        },
+        "sierra": {
+          "win": 52.2
+        },
+        "sigma": {
+          "win": 50.7
+        },
+        "sojourn": {
+          "win": 44.8
+        },
+        "soldier-76": {
+          "win": 48
+        },
+        "sombra": {
+          "win": 51.1
+        },
+        "symmetra": {
+          "win": 48.9
+        },
+        "torbjorn": {
+          "win": 52.2
+        },
+        "tracer": {
+          "win": 53.3
+        },
+        "vendetta": {
+          "win": 53.7
+        },
+        "venture": {
+          "win": 52
+        },
+        "widowmaker": {
+          "win": 52.5
+        },
+        "winston": {
+          "win": 50.6
+        },
+        "wrecking-ball": {
+          "win": 53.9
+        },
+        "wuyang": {
+          "win": 52.3
+        },
+        "zarya": {
+          "win": 48
+        },
+        "zenyatta": {
+          "win": 53.9
+        }
+      }
+    },
+    "runasapi": {
+      "source": "https://overwatch.blizzard.com/en-us/rates/?input=PC&map=runasapi&region=Americas&role=All&rq=1&tier=All",
+      "values": {
+        "ana": {
+          "win": 44.7
+        },
+        "anran": {
+          "win": 51.2
+        },
+        "ashe": {
+          "win": 49.5
+        },
+        "baptiste": {
+          "win": 48.3
+        },
+        "bastion": {
+          "win": 43.2
+        },
+        "brigitte": {
+          "win": 53
+        },
+        "cassidy": {
+          "win": 48.2
+        },
+        "dmon": {
+          "win": 50.1
+        },
+        "dva": {
+          "win": 48.7
+        },
+        "doctrine": {
+          "win": 47.7
+        },
+        "domina": {
+          "win": 49.8
+        },
+        "doomfist": {
+          "win": 51.7
+        },
+        "echo": {
+          "win": 51.1
+        },
+        "emre": {
+          "win": 48.9
+        },
+        "freja": {
+          "win": 43
+        },
+        "genji": {
+          "win": 52.3
+        },
+        "hanzo": {
+          "win": 49.1
+        },
+        "hazard": {
+          "win": 46.1
+        },
+        "hudson": {
+          "win": 50.5
+        },
+        "illari": {
+          "win": 50.1
+        },
+        "jetpack-cat": {
+          "win": 45.4
+        },
+        "junker-queen": {
+          "win": 57.6
+        },
+        "junkrat": {
+          "win": 52
+        },
+        "juno": {
+          "win": 52.1
+        },
+        "kiriko": {
+          "win": 47.8
+        },
+        "lifeweaver": {
+          "win": 49.8
+        },
+        "lucio": {
+          "win": 53.5
+        },
+        "mauga": {
+          "win": 46.9
+        },
+        "mei": {
+          "win": 50.7
+        },
+        "mercy": {
+          "win": 49.9
+        },
+        "mizuki": {
+          "win": 50.4
+        },
+        "moira": {
+          "win": 49.6
+        },
+        "orisa": {
+          "win": 43.4
+        },
+        "pharah": {
+          "win": 49.9
+        },
+        "ramattra": {
+          "win": 44.6
+        },
+        "reaper": {
+          "win": 49.8
+        },
+        "reinhardt": {
+          "win": 57.9
+        },
+        "roadhog": {
+          "win": 47.7
+        },
+        "shion": {
+          "win": 54.2
+        },
+        "sierra": {
+          "win": 49.4
+        },
+        "sigma": {
+          "win": 47
+        },
+        "sojourn": {
+          "win": 45.8
+        },
+        "soldier-76": {
+          "win": 50.8
+        },
+        "sombra": {
+          "win": 54
+        },
+        "symmetra": {
+          "win": 50.9
+        },
+        "torbjorn": {
+          "win": 50.8
+        },
+        "tracer": {
+          "win": 52
+        },
+        "vendetta": {
+          "win": 54.3
+        },
+        "venture": {
+          "win": 50.8
+        },
+        "widowmaker": {
+          "win": 45.6
+        },
+        "winston": {
+          "win": 53.6
+        },
+        "wrecking-ball": {
+          "win": 48.6
+        },
+        "wuyang": {
+          "win": 54.7
+        },
+        "zarya": {
+          "win": 44.8
+        },
+        "zenyatta": {
+          "win": 54.8
+        }
+      }
+    },
+    "samoa": {
+      "source": "https://overwatch.blizzard.com/en-us/rates/?input=PC&map=samoa&region=Americas&role=All&rq=1&tier=All",
+      "values": {
+        "ana": {
+          "win": 46.2
+        },
+        "anran": {
+          "win": 52.4
+        },
+        "ashe": {
+          "win": 46.3
+        },
+        "baptiste": {
+          "win": 46.8
+        },
+        "bastion": {
+          "win": 46.3
+        },
+        "brigitte": {
+          "win": 53.3
+        },
+        "cassidy": {
+          "win": 48.1
+        },
+        "dmon": {
+          "win": 50.5
+        },
+        "dva": {
+          "win": 44.2
+        },
+        "doctrine": {
+          "win": 46.4
+        },
+        "domina": {
+          "win": 50.5
+        },
+        "doomfist": {
+          "win": 51.4
+        },
+        "echo": {
+          "win": 48.5
+        },
+        "emre": {
+          "win": 47.6
+        },
+        "freja": {
+          "win": 45.4
+        },
+        "genji": {
+          "win": 54.1
+        },
+        "hanzo": {
+          "win": 49.3
+        },
+        "hazard": {
+          "win": 44.2
+        },
+        "hudson": {
+          "win": 49.3
+        },
+        "illari": {
+          "win": 52.6
+        },
+        "jetpack-cat": {
+          "win": 49.8
+        },
+        "junker-queen": {
+          "win": 58.6
+        },
+        "junkrat": {
+          "win": 52.6
+        },
+        "juno": {
+          "win": 51.6
+        },
+        "kiriko": {
+          "win": 47.5
+        },
+        "lifeweaver": {
+          "win": 49.3
+        },
+        "lucio": {
+          "win": 51.1
+        },
+        "mauga": {
+          "win": 48.9
+        },
+        "mei": {
+          "win": 50.4
+        },
+        "mercy": {
+          "win": 49.6
+        },
+        "mizuki": {
+          "win": 52.5
+        },
+        "moira": {
+          "win": 51.5
+        },
+        "orisa": {
+          "win": 44.6
+        },
+        "pharah": {
+          "win": 52.1
+        },
+        "ramattra": {
+          "win": 48.3
+        },
+        "reaper": {
+          "win": 51.6
+        },
+        "reinhardt": {
+          "win": 55.5
+        },
+        "roadhog": {
+          "win": 48.7
+        },
+        "shion": {
+          "win": 51.7
+        },
+        "sierra": {
+          "win": 50.2
+        },
+        "sigma": {
+          "win": 48.4
+        },
+        "sojourn": {
+          "win": 45.8
+        },
+        "soldier-76": {
+          "win": 47
+        },
+        "sombra": {
+          "win": 50.7
+        },
+        "symmetra": {
+          "win": 56.4
+        },
+        "torbjorn": {
+          "win": 55.8
+        },
+        "tracer": {
+          "win": 50.9
+        },
+        "vendetta": {
+          "win": 51.1
+        },
+        "venture": {
+          "win": 53.1
+        },
+        "widowmaker": {
+          "win": 45.4
+        },
+        "winston": {
+          "win": 50.8
+        },
+        "wrecking-ball": {
+          "win": 45.8
+        },
+        "wuyang": {
+          "win": 49.1
+        },
+        "zarya": {
+          "win": 47.5
+        },
+        "zenyatta": {
+          "win": 54.1
+        }
+      }
+    },
+    "shambali-monastery": {
+      "source": "https://overwatch.blizzard.com/en-us/rates/?input=PC&map=shambali-monastery&region=Americas&role=All&rq=1&tier=All",
+      "values": {
+        "ana": {
+          "win": 48.9
+        },
+        "anran": {
+          "win": 51.3
+        },
+        "ashe": {
+          "win": 48.6
+        },
+        "baptiste": {
+          "win": 44.7
+        },
+        "bastion": {
+          "win": 45.5
+        },
+        "brigitte": {
+          "win": 53
+        },
+        "cassidy": {
+          "win": 48.2
+        },
+        "dmon": {
+          "win": 52.9
+        },
+        "dva": {
+          "win": 42.5
+        },
+        "doctrine": {
+          "win": 48.8
+        },
+        "domina": {
+          "win": 55
+        },
+        "doomfist": {
+          "win": 53.9
+        },
+        "echo": {
+          "win": 50
+        },
+        "emre": {
+          "win": 45.7
+        },
+        "freja": {
+          "win": 50.3
+        },
+        "genji": {
+          "win": 54.2
+        },
+        "hanzo": {
+          "win": 50.9
+        },
+        "hazard": {
+          "win": 47.7
+        },
+        "hudson": {
+          "win": 52.7
+        },
+        "illari": {
+          "win": 48
+        },
+        "jetpack-cat": {
+          "win": 48.2
+        },
+        "junker-queen": {
+          "win": 52.7
+        },
+        "junkrat": {
+          "win": 53.3
+        },
+        "juno": {
+          "win": 50.3
+        },
+        "kiriko": {
+          "win": 48.2
+        },
+        "lifeweaver": {
+          "win": 49
+        },
+        "lucio": {
+          "win": 49.6
+        },
+        "mauga": {
+          "win": 42.6
+        },
+        "mei": {
+          "win": 51.1
+        },
+        "mercy": {
+          "win": 51.5
+        },
+        "mizuki": {
+          "win": 51.7
+        },
+        "moira": {
+          "win": 48.9
+        },
+        "orisa": {
+          "win": 45.2
+        },
+        "pharah": {
+          "win": 50.7
+        },
+        "ramattra": {
+          "win": 50.4
+        },
+        "reaper": {
+          "win": 48.4
+        },
+        "reinhardt": {
+          "win": 57.1
+        },
+        "roadhog": {
+          "win": 48
+        },
+        "shion": {
+          "win": 52.1
+        },
+        "sierra": {
+          "win": 50.2
+        },
+        "sigma": {
+          "win": 49.9
+        },
+        "sojourn": {
+          "win": 45.2
+        },
+        "soldier-76": {
+          "win": 46.6
+        },
+        "sombra": {
+          "win": 51.4
+        },
+        "symmetra": {
+          "win": 49.6
+        },
+        "torbjorn": {
+          "win": 52.4
+        },
+        "tracer": {
+          "win": 49.2
+        },
+        "vendetta": {
+          "win": 53.6
+        },
+        "venture": {
+          "win": 50.8
+        },
+        "widowmaker": {
+          "win": 48.6
+        },
+        "winston": {
+          "win": 47.9
+        },
+        "wrecking-ball": {
+          "win": 47.5
+        },
+        "wuyang": {
+          "win": 55.9
+        },
+        "zarya": {
+          "win": 44.5
+        },
+        "zenyatta": {
+          "win": 54.2
+        }
+      }
+    },
+    "suravasa": {
+      "source": "https://overwatch.blizzard.com/en-us/rates/?input=PC&map=suravasa&region=Americas&role=All&rq=1&tier=All",
+      "values": {
+        "ana": {
+          "win": 43.9
+        },
+        "anran": {
+          "win": 50.5
+        },
+        "ashe": {
+          "win": 49.9
+        },
+        "baptiste": {
+          "win": 46.3
+        },
+        "bastion": {
+          "win": 43.2
+        },
+        "brigitte": {
+          "win": 55.3
+        },
+        "cassidy": {
+          "win": 46
+        },
+        "dmon": {
+          "win": 49.7
+        },
+        "dva": {
+          "win": 45.5
+        },
+        "doctrine": {
+          "win": 47.6
+        },
+        "domina": {
+          "win": 54.4
+        },
+        "doomfist": {
+          "win": 56.1
+        },
+        "echo": {
+          "win": 49.8
+        },
+        "emre": {
+          "win": 45.1
+        },
+        "freja": {
+          "win": 47.3
+        },
+        "genji": {
+          "win": 54.7
+        },
+        "hanzo": {
+          "win": 48.3
+        },
+        "hazard": {
+          "win": 46.3
+        },
+        "hudson": {
+          "win": 49.1
+        },
+        "illari": {
+          "win": 52
+        },
+        "jetpack-cat": {
+          "win": 49.2
+        },
+        "junker-queen": {
+          "win": 56.6
+        },
+        "junkrat": {
+          "win": 53.5
+        },
+        "juno": {
+          "win": 49.7
+        },
+        "kiriko": {
+          "win": 47.4
+        },
+        "lifeweaver": {
+          "win": 48.9
+        },
+        "lucio": {
+          "win": 53.9
+        },
+        "mauga": {
+          "win": 49.4
+        },
+        "mei": {
+          "win": 52.4
+        },
+        "mercy": {
+          "win": 51.5
+        },
+        "mizuki": {
+          "win": 50.8
+        },
+        "moira": {
+          "win": 50.1
+        },
+        "orisa": {
+          "win": 41.8
+        },
+        "pharah": {
+          "win": 54.2
+        },
+        "ramattra": {
+          "win": 47.3
+        },
+        "reaper": {
+          "win": 50.4
+        },
+        "reinhardt": {
+          "win": 56
+        },
+        "roadhog": {
+          "win": 44
+        },
+        "shion": {
+          "win": 52.6
+        },
+        "sierra": {
+          "win": 49.8
+        },
+        "sigma": {
+          "win": 44
+        },
+        "sojourn": {
+          "win": 43.9
+        },
+        "soldier-76": {
+          "win": 48.6
+        },
+        "sombra": {
+          "win": 53
+        },
+        "symmetra": {
+          "win": 50.9
+        },
+        "torbjorn": {
+          "win": 54.9
+        },
+        "tracer": {
+          "win": 50.7
+        },
+        "vendetta": {
+          "win": 57
+        },
+        "venture": {
+          "win": 48.1
+        },
+        "widowmaker": {
+          "win": 45.8
+        },
+        "winston": {
+          "win": 53.7
+        },
+        "wrecking-ball": {
+          "win": 50.2
+        },
+        "wuyang": {
+          "win": 52.7
+        },
+        "zarya": {
+          "win": 45.9
+        },
+        "zenyatta": {
+          "win": 55
+        }
+      }
+    },
+    "watchpoint-gibraltar": {
+      "source": "https://overwatch.blizzard.com/en-us/rates/?input=PC&map=watchpoint-gibraltar&region=Americas&role=All&rq=1&tier=All",
+      "values": {
+        "ana": {
+          "win": 48.7
+        },
+        "anran": {
+          "win": 50.2
+        },
+        "ashe": {
+          "win": 49.7
+        },
+        "baptiste": {
+          "win": 45.4
+        },
+        "bastion": {
+          "win": 42.4
+        },
+        "brigitte": {
+          "win": 50.8
+        },
+        "cassidy": {
+          "win": 46.5
+        },
+        "dmon": {
+          "win": 51.3
+        },
+        "dva": {
+          "win": 47.8
+        },
+        "doctrine": {
+          "win": 48.9
+        },
+        "domina": {
+          "win": 50.1
+        },
+        "doomfist": {
+          "win": 54.9
+        },
+        "echo": {
+          "win": 50.9
+        },
+        "emre": {
+          "win": 46
+        },
+        "freja": {
+          "win": 49.7
+        },
+        "genji": {
+          "win": 54.6
+        },
+        "hanzo": {
+          "win": 49.9
+        },
+        "hazard": {
+          "win": 45.1
+        },
+        "hudson": {
+          "win": 52
+        },
+        "illari": {
+          "win": 48.6
+        },
+        "jetpack-cat": {
+          "win": 48
+        },
+        "junker-queen": {
+          "win": 52.8
+        },
+        "junkrat": {
+          "win": 51.7
+        },
+        "juno": {
+          "win": 51.8
+        },
+        "kiriko": {
+          "win": 47.5
+        },
+        "lifeweaver": {
+          "win": 50.9
+        },
+        "lucio": {
+          "win": 49.1
+        },
+        "mauga": {
+          "win": 47.8
+        },
+        "mei": {
+          "win": 52.9
+        },
+        "mercy": {
+          "win": 50.9
+        },
+        "mizuki": {
+          "win": 52.2
+        },
+        "moira": {
+          "win": 49.1
+        },
+        "orisa": {
+          "win": 45.9
+        },
+        "pharah": {
+          "win": 52.2
+        },
+        "ramattra": {
+          "win": 47.9
+        },
+        "reaper": {
+          "win": 50.1
+        },
+        "reinhardt": {
+          "win": 55
+        },
+        "roadhog": {
+          "win": 47.6
+        },
+        "shion": {
+          "win": 52.3
+        },
+        "sierra": {
+          "win": 51.4
+        },
+        "sigma": {
+          "win": 49.7
+        },
+        "sojourn": {
+          "win": 43.8
+        },
+        "soldier-76": {
+          "win": 49.4
+        },
+        "sombra": {
+          "win": 52
+        },
+        "symmetra": {
+          "win": 51.5
+        },
+        "torbjorn": {
+          "win": 49.4
+        },
+        "tracer": {
+          "win": 48.2
+        },
+        "vendetta": {
+          "win": 52.1
+        },
+        "venture": {
+          "win": 47.1
+        },
+        "widowmaker": {
+          "win": 54.2
+        },
+        "winston": {
+          "win": 53.8
+        },
+        "wrecking-ball": {
+          "win": 50.3
+        },
+        "wuyang": {
+          "win": 51.7
+        },
+        "zarya": {
+          "win": 46.1
+        },
+        "zenyatta": {
+          "win": 53.7
+        }
+      }
+    }
+  }
+}

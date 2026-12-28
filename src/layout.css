@@ -1,0 +1,756 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: #060912c7;
+  backdrop-filter: blur(5px);
+  z-index: 10;
+}
+.modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: min(680px, 94vw);
+  z-index: 11;
+  max-height: 90dvh;
+  display: flex;
+  flex-direction: column;
+  animation: reveal 0.16s;
+}
+.modalbody {
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: 20px;
+}
+.tip {
+  background: #303d52;
+  box-shadow: 0 4px 14px #080f1d66;
+  color: white;
+  font-size: 12px;
+  padding: 7px 11px;
+  max-width: 230px;
+  z-index: 20;
+  border-radius: 6px;
+}
+.search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  min-width: 0;
+  color: var(--muted);
+}
+.search input {
+  width: 100%;
+  outline: none;
+  min-width: 0;
+  color: white;
+}
+.search:focus-within {
+  outline: 2px solid #72caff;
+}
+.search svg {
+  width: 18px;
+}
+.gallery,
+.map-grid {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(auto-fill, minmax(90px, 1fr));
+}
+.map-grid {
+  grid-template-columns: repeat(auto-fill, minmax(min(177px, 100%), 1fr));
+}
+.group-list {
+  margin-top: 20px;
+}
+.group-list h3 {
+  margin-bottom: 12px;
+  color: #ced6e5;
+}
+.gallery button {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid #3c475e;
+  background: #232d40;
+  border-radius: 7px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 12px;
+  font-weight: 600;
+  padding-bottom: 7px;
+}
+.gallery .avatar {
+  aspect-ratio: 1;
+  height: auto;
+  margin-bottom: 6px;
+  background: linear-gradient(135deg, #3b4961, #27334a);
+}
+.gallery svg {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  background: var(--orange);
+  color: black;
+  border-radius: 50%;
+  padding: 2px;
+}
+.gallery button:hover,
+.gallery [aria-pressed="true"],
+.map-grid button:hover {
+  border-color: var(--orange);
+  color: var(--orange);
+}
+.compare {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  text-align: center;
+  gap: 12px;
+  margin: 15px 0;
+}
+.compare img {
+  height: 80px;
+  width: 80px;
+  margin: 0 auto 12px;
+  border-radius: 9px;
+  background: #2c3a51;
+}
+.compare p {
+  font-size: 13px;
+  margin-top: 12px;
+}
+.comparison {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 8%;
+  border-block-start: 1px solid var(--line);
+}
+.comparison b {
+  font-size: 20px;
+}
+.empty {
+  min-height: 310px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 17px;
+  flex-direction: column;
+  padding: 24px;
+  text-align: center;
+}
+.empty > svg {
+  width: 42px;
+  height: 42px;
+  color: var(--orange);
+}
+.secondary {
+  display: grid;
+  grid-template-columns: minmax(390px, 1fr) minmax(0, 1.55fr);
+  max-width: 1280px;
+  margin: auto;
+  gap: 22px;
+  align-items: start;
+}
+.secondary > .panel {
+  padding: 24px;
+}
+.secondary h2,
+.secondary p,
+.secondary .segments {
+  margin-bottom: 18px;
+}
+.secondary p {
+  font-size: 14px;
+}
+.secondary .form {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 16px;
+}
+.secondary .form > * {
+  margin: 0;
+}
+.form h3,
+.form h4 {
+  color: var(--orange);
+  margin-top: 7px !important;
+}
+.form a svg {
+  display: inline;
+}
+.favorite {
+  border-top: 1px solid var(--line);
+  padding: 16px 0 8px;
+}
+.favorite-grip {
+  display: grid;
+  place-items: center;
+  flex: 0 0 24px;
+  height: 38px;
+  color: var(--muted);
+  user-select: none;
+  cursor: grab;
+}
+.favorite-grip:hover { color: var(--orange); }
+.favorite-grip:active { cursor: grabbing; }
+.favorite-grip svg, .favorite img { pointer-events: none; }
+.favorite img {
+  width: 40px;
+  height: 40px;
+  background: #303d53;
+  border-radius: 6px;
+  margin: 0 10px;
+}
+.favorite label,
+.form label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  color: #c8d2e6;
+}
+.favorite label {
+  font-size: 13px;
+  margin-top: 12px;
+}
+label input[type="range"] {
+  flex: 1;
+  min-width: 0;
+  accent-color: var(--orange);
+}
+label b {
+  width: 35px;
+  text-align: right;
+}
+.form .toggle {
+  justify-content: space-between;
+}
+.pair-group h3 {
+  color: var(--orange);
+  margin: 25px 0 10px;
+}
+.pair-group button {
+  display: flex;
+  align-items: center;
+  text-align: left;
+  border-top: 1px solid var(--line);
+  padding: 12px 4px;
+  gap: 15px;
+  width: 100%;
+}
+.pair-group img {
+  width: 56px;
+  height: 56px;
+  border-radius: 6px;
+  background: #334057;
+}
+.pair-group span {
+  flex: 1;
+  font-size: 13px;
+  color: #c7d2e4;
+}
+.pair-group strong,
+.pair-group small {
+  display: block;
+}
+.pair-group strong {
+  color: #fff;
+  font-size: 15px;
+}
+.pair-group small {
+  color: #a5b2c7;
+  margin-top: 3px;
+}
+.pair-group b {
+  color: #65dfba;
+  font-size: 21px;
+}
+.matchups .guide-hero {
+  background: #222d40;
+  border-radius: 7px;
+  padding: 14px;
+}
+.compact .match-content {
+  gap: 10px;
+  padding: 11px 15px;
+}
+.compact .map {
+  height: 65px;
+  padding: 6px 10px;
+}
+.compact .team-slot > button:first-child {
+  height: 37px;
+}
+.compact .ally,
+.compact .enemy {
+  padding-top: 8px;
+}
+.compact .featured {
+  min-height: 138px;
+  aspect-ratio: auto;
+  padding: 10px 20px;
+}
+.compact .ribbon,
+.compact .guide-hero,
+.compact .footnote,
+.compact .runner-name span {
+  display: none;
+}
+.compact .top-score,
+.compact .display-name {
+  margin: 5px 0;
+}
+.compact .rating,
+.compact .display-name {
+  font-size: 32px;
+}
+.compact .metrics,
+.compact .guide section {
+  padding-block: 10px;
+}
+.compact .guide p {
+  font-size: 12px;
+}
+.compact .runner > button {
+  height: 50px;
+}
+.compact .runner-img {
+  width: 58px;
+}
+.compact .runner-name h3 {
+  font-size: 21px;
+}
+.compact .heading {
+  min-height: 45px;
+}
+@media (max-width: 1240px) {
+  .nav-shell,
+  main,
+  footer {
+    width: 96%;
+  }
+  nav {
+    gap: 14px;
+  }
+  nav button {
+    font-size: 13px;
+  }
+  .dashboard {
+    grid-template-columns: minmax(258px, 1fr) minmax(420px, 1.75fr) minmax(
+        260px,
+        1.04fr
+      );
+    gap: 14px;
+  }
+  .match-content {
+    padding: 15px 13px;
+  }
+  .segments button {
+    font-size: 12px;
+    gap: 4px;
+  }
+  .guide-body {
+    padding: 0 15px;
+  }
+  .heading {
+    padding-inline: 14px;
+  }
+  .guide section p {
+    font-size: 13px;
+  }
+  .guide section {
+    padding: 14px 0;
+  }
+  .metrics {
+    padding: 16px 3%;
+    gap: 3%;
+  }
+  .metrics span {
+    font-size: 11.5px;
+  }
+  .metrics span svg {
+    width: 13px;
+  }
+  .runner > button {
+    height: 70px;
+  }
+  .runner-img {
+    width: 72px;
+  }
+  .ranking h2 {
+    font-size: 24px;
+  }
+  .guide-hero h3 {
+    font-size: 20px;
+  }
+}
+@media (max-width: 1100px) {
+  .compact-toggle .toggle {
+    font-size: 12px;
+  }
+  .logo {
+    font-size: 24px;
+    gap: 6px;
+  }
+  .logo img {
+    width: 34px;
+  }
+  .nav-shell {
+    gap: 6px;
+  }
+  nav {
+    gap: 12px;
+  }
+  .metrics span svg {
+    display: none;
+  }
+}
+@media (max-width: 1049px) {
+  .nav-shell,
+  main,
+  footer {
+    width: 94%;
+  }
+  .nav-shell {
+    flex-wrap: wrap;
+    height: auto;
+    padding-top: 14px;
+  }
+  nav {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+    height: 50px;
+  }
+  .dashboard {
+    grid-template-columns: minmax(258px, 1fr) minmax(410px, 1.8fr);
+  }
+  .guide {
+    grid-column: 2;
+  }
+  .match {
+    grid-row: span 2;
+  }
+  .secondary {
+    grid-template-columns: 1fr 1.25fr;
+  }
+  .secondary > .panel {
+    padding: 16px;
+  }
+  .favorite button {
+    width: 27px;
+  }
+  .favorite img {
+    margin: 0 4px;
+  }
+}
+@media (max-width: 780px) {
+  .dashboard,
+  .secondary {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+  .guide {
+    grid-column: auto;
+  }
+  .match-content {
+    grid-template-columns: 1.5fr 1fr;
+    gap: 14px;
+    padding: 14px;
+  }
+  .match-content > .map-group,
+  .locks {
+    grid-column: 1/-1;
+  }
+  .match-content > .ally,
+  .match-content > .enemy {
+    grid-column: 1/-1;
+  }
+  .match-content > .ally,
+  .match-content > .enemy {
+    padding-top: 0;
+    border: 0;
+  }
+  .team-slot > button:first-child {
+    height: 45px;
+  }
+  .slots .avatar {
+    object-position: center 36%;
+  }
+  .locks {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 20px;
+    padding-top: 3px;
+  }
+  .locks > button:nth-of-type(2) {
+    grid-area: 1/2;
+  }
+  .map {
+    height: 84px;
+    padding: 9px 13px;
+  }
+  .heading {
+    min-height: 48px;
+  }
+  .match .heading {
+    min-height: 44px;
+  }
+  .field-label {
+    margin-bottom: 5px;
+  }
+  .secondary > .panel {
+    padding: 16px;
+  }
+  .favorite button {
+    width: 32px;
+  }
+  .metrics span svg {
+    display: block;
+  }
+  nav button {
+    font-size: 12px;
+    gap: 6px;
+  }
+  .guide section p {
+    font-size: 14px;
+  }
+  .guide-body {
+    padding: 0 20px;
+  }
+  .guide {
+    scroll-margin: 10px;
+  }
+  .display-name {
+    font-size: 54px;
+  }
+  .display-name.long {
+    font-size: 34px;
+  }
+  .runner-name span {
+    font-size: 11px;
+  }
+}
+@media (max-width: 570px) {
+  nav {
+    gap: 4px;
+    height: 59px;
+  }
+  nav button {
+    flex-direction: column;
+    justify-content: center;
+    gap: 4px;
+    font-size: 11px;
+    padding: 0;
+  }
+  nav button svg {
+    width: 17px;
+  }
+  .logo {
+    font-size: 21px;
+  }
+  .logo img {
+    width: 30px;
+  }
+  .compact-toggle .toggle {
+    font-size: 11px;
+    gap: 6px;
+  }
+  .match-content {
+    gap: 11px;
+    grid-template-columns: minmax(0, 1fr) 90px;
+    padding: 10px;
+  }
+  .segments {
+    gap: 2px;
+    padding: 3px;
+  }
+  .segments button {
+    font-size: 11px;
+    min-height: 32px;
+  }
+  .segments svg {
+    width: 13px;
+  }
+  .slots {
+    gap: 5px;
+  }
+  .team-slot > button:first-child {
+    height: 42px;
+  }
+  .locks > button {
+    font-size: 11px;
+    gap: 5px;
+    padding-bottom: 4px;
+  }
+  .locks > button svg {
+    width: 14px;
+  }
+  .field-label {
+    font-size: 12px;
+  }
+  .compare-label,
+  .metrics span svg,
+  .runner-name i,
+  .runner-name span {
+    display: none;
+  }
+  .ranking h2 {
+    font-size: 23px;
+  }
+  .featured {
+    min-height: 188px;
+    padding: 14px;
+  }
+  .display-name {
+    font-size: clamp(33px, 10.2vw, 49px);
+  }
+  .display-name.long {
+    font-size: 7.1vw;
+  }
+  .ribbon {
+    font-size: 12px;
+  }
+  .top-score {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 3px;
+    font-size: 12px;
+    margin-top: 11px;
+  }
+  .top-score .rating {
+    font-size: 38px;
+  }
+  .playstyle {
+    font-size: 12px;
+  }
+  .runner > button {
+    height: 62px;
+    padding: 0 2.8%;
+    gap: 3%;
+  }
+  .runner-img {
+    width: 60px;
+  }
+  .runner-name h3 {
+    font-size: 20px;
+  }
+  .rating {
+    font-size: 28px;
+  }
+  .rating small {
+    font-size: 13px;
+  }
+  .runner em {
+    font-size: 18px;
+  }
+  .metrics {
+    padding: 13px 3%;
+    gap: 3%;
+  }
+  .metrics span {
+    flex-direction: column-reverse;
+    gap: 2px;
+    font-size: 11px;
+  }
+  .metrics b {
+    margin: auto;
+  }
+  .winner summary {
+    padding: 10px 4%;
+  }
+  .modalbody {
+    padding: 12px;
+  }
+  .modalbody select {
+    max-width: 46%;
+    font-size: 12px;
+  }
+  .modalbody .compare select {
+    max-width: 100%;
+  }
+  .gallery {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .map-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .map-grid .map {
+    padding: 7px;
+  }
+  .map-grid .map strong {
+    font-size: 18px;
+  }
+  .secondary .segments button {
+    font-size: 11px;
+  }
+  .secondary .segments svg {
+    display: none;
+  }
+  .favorite strong {
+    font-size: 12px;
+  }
+  .favorite img {
+    width: 32px;
+    height: 32px;
+  }
+  .favorite button {
+    width: 27px;
+  }
+  main {
+    padding-top: 14px;
+  }
+}
+@media (max-width: 390px) {
+  .match-content > .ally,
+  .match-content > .enemy {
+    grid-column: 1/-1;
+  }
+  .match-content > div:first-child svg,
+  .compact-toggle > svg {
+    display: none;
+  }
+  .locks {
+    column-gap: 9px;
+  }
+  .logo {
+    font-size: 18px;
+  }
+  nav button {
+    font-size: 10px;
+  }
+  .match-content {
+    grid-template-columns: 1fr 82px;
+  }
+  .team-slot > button:first-child {
+    height: 38px;
+  }
+  .runner-img {
+    width: 50px;
+  }
+  .runner-name h3 {
+    font-size: 17px;
+  }
+  .locks > button {
+    font-size: 10px;
+  }
+  .favorite button {
+    width: 22px;
+  }
+  .guide-hero h3 {
+    font-size: 19px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *:before,
+  *:after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+

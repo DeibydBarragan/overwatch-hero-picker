@@ -1,0 +1,615 @@
+{
+  "hudson": {
+    "abilities": [
+      "Vigilancia",
+      "Interrogador",
+      "Impermeable",
+      "Golpiza",
+      "Paseo elevado",
+      "Apagón"
+    ],
+    "reserve": "Impermeable",
+    "ultimate": "Apagón"
+  },
+  "ana": {
+    "abilities": [
+      "Rifle biótico",
+      "Dardo tranquilizante",
+      "Granada biótica",
+      "Nanopotenciamiento"
+    ],
+    "reserve": "Dardo tranquilizante",
+    "ultimate": "Nanopotenciamiento"
+  },
+  "anran": {
+    "abilities": [
+      "Abanicos de zhuque",
+      "Avivar las llamas",
+      "Danza abrasadora",
+      "Carga infernal",
+      "Ascenso bermellón",
+      "Resurrección bermellón",
+      "Ignición"
+    ],
+    "reserve": "Danza abrasadora",
+    "ultimate": "Ascenso bermellón"
+  },
+  "ashe": {
+    "abilities": [
+      "Viper",
+      "Escopeta de dos cañones",
+      "Dinamita",
+      "B.O.B."
+    ],
+    "reserve": "Escopeta de dos cañones",
+    "ultimate": "B.O.B."
+  },
+  "baptiste": {
+    "abilities": [
+      "Disparador biótico",
+      "Energía regeneradora",
+      "Campo de inmortalidad",
+      "Matriz de amplificación",
+      "Exobotas"
+    ],
+    "reserve": "Campo de inmortalidad",
+    "ultimate": "Matriz de amplificación"
+  },
+  "bastion": {
+    "abilities": [
+      "Configuración: asalto",
+      "Configuración: reconocimiento",
+      "Granada táctica A-36",
+      "Reconfiguración",
+      "Configuración: tanque"
+    ],
+    "reserve": "Reconfiguración",
+    "ultimate": "Configuración: tanque"
+  },
+  "brigitte": {
+    "abilities": [
+      "Mangual propulsado",
+      "Kit de reparación",
+      "Azote de mangual",
+      "Escudo barrera",
+      "Azote de escudo",
+      "Motivación",
+      "Inspiración"
+    ],
+    "reserve": "Azote de mangual",
+    "ultimate": "Motivación"
+  },
+  "cassidy": {
+    "abilities": [
+      "Pacificador",
+      "Voltereta de combate",
+      "Granada aturdidora",
+      "Tiro certero"
+    ],
+    "reserve": "Granada aturdidora",
+    "ultimate": "Tiro certero"
+  },
+  "dmon": {
+    "abilities": [
+      "Sable de plasma",
+      "Repetidor de fusión portátil",
+      "Barrera de energía",
+      "Golpe de arremetida",
+      "Cañón automático de fusión",
+      "Propulsores",
+      "¡Eyección!",
+      "Rompelímites",
+      "Llamar armadura robótica"
+    ],
+    "reserve": "Barrera de energía",
+    "ultimate": "Rompelímites"
+  },
+  "dva": {
+    "abilities": [
+      "Cañones de fusión",
+      "Pistola de luz",
+      "Propulsores",
+      "Matriz de defensa",
+      "Micromisiles",
+      "Autodestrucción",
+      "Llamar armadura robótica",
+      "¡Eyección!"
+    ],
+    "reserve": "Matriz de defensa",
+    "ultimate": "Autodestrucción"
+  },
+  "doctrine": {
+    "abilities": [
+      "Cetro eterno",
+      "Infusión",
+      "Drones revitalizantes",
+      "Impulso oculto",
+      "Liberación"
+    ],
+    "reserve": "Impulso oculto",
+    "ultimate": "Liberación"
+  },
+  "domina": {
+    "abilities": [
+      "Magnum de fotones",
+      "Matriz de barreras",
+      "Repulsores sónicos",
+      "Carga de cristal",
+      "Panóptico"
+    ],
+    "reserve": "Repulsores sónicos",
+    "ultimate": "Panóptico"
+  },
+  "doomfist": {
+    "abilities": [
+      "Cañón de mano",
+      "Puño cohete",
+      "Embate sísmico",
+      "Bloqueo de poder",
+      "Golpe de meteoro"
+    ],
+    "reserve": "Bloqueo de poder",
+    "ultimate": "Golpe de meteoro"
+  },
+  "echo": {
+    "abilities": [
+      "Triple disparo",
+      "Bombas pegajosas",
+      "Vuelo",
+      "Rayo de concentración",
+      "Copia",
+      "Planeo"
+    ],
+    "reserve": "Vuelo",
+    "ultimate": "Copia"
+  },
+  "emre": {
+    "abilities": [
+      "Rifle de ráfaga sintético",
+      "Cibergranada",
+      "Protocolo de control automático",
+      "Signos vitales alterados"
+    ],
+    "reserve": "Cibergranada",
+    "ultimate": "Protocolo de control automático"
+  },
+  "freja": {
+    "abilities": [
+      "Boleadora",
+      "Aceleración",
+      "Apuntar",
+      "Corriente"
+    ],
+    "reserve": "Aceleración",
+    "ultimate": "Boleadora"
+  },
+  "genji": {
+    "abilities": [
+      "Shuriken",
+      "Desviar",
+      "Golpe ágil",
+      "Hoja dragón",
+      "Ciberagilidad"
+    ],
+    "reserve": "Desviar",
+    "ultimate": "Hoja dragón"
+  },
+  "hanzo": {
+    "abilities": [
+      "Arco de tormenta",
+      "Tormenta de flechas",
+      "Flecha sónica",
+      "Zancada",
+      "Golpe dragón",
+      "Escalamuros"
+    ],
+    "reserve": "Tormenta de flechas",
+    "ultimate": "Golpe dragón"
+  },
+  "hazard": {
+    "abilities": [
+      "Ráfaga de púas",
+      "Protección de púas",
+      "Salto violento",
+      "Muro de púas",
+      "Diluvio",
+      "Impulso"
+    ],
+    "reserve": "Protección de púas",
+    "ultimate": "Diluvio"
+  },
+  "illari": {
+    "abilities": [
+      "Rifle solar",
+      "Sol cautivo",
+      "Torre de sanación",
+      "Estallido"
+    ],
+    "reserve": "Estallido",
+    "ultimate": "Sol cautivo"
+  },
+  "jetpack-cat": {
+    "abilities": [
+      "Prrroyectiles bióticos",
+      "Miauniobra de vuelo",
+      "Línea vital",
+      "Ronroneo",
+      "Michirrapto"
+    ],
+    "reserve": "Miauniobra de vuelo",
+    "ultimate": "Michirrapto"
+  },
+  "junker-queen": {
+    "abilities": [
+      "Escopeta",
+      "Alarido dominante",
+      "Masacre",
+      "Desenfreno",
+      "Descarga de adrenalina"
+    ],
+    "reserve": "Alarido dominante",
+    "ultimate": "Desenfreno"
+  },
+  "junkrat": {
+    "abilities": [
+      "Lanzagranadas de fragmentación",
+      "Mina de conmoción",
+      "Trampa de acero",
+      "Neumático desgarrador",
+      "Caos total"
+    ],
+    "reserve": "Mina de conmoción",
+    "ultimate": "Neumático desgarrador"
+  },
+  "juno": {
+    "abilities": [
+      "Medibláster",
+      "Torpedos de púlsar",
+      "Rayo orbital",
+      "Hiperanillo",
+      "Potenciamiento de planeo",
+      "Cubrebotas marcianas"
+    ],
+    "reserve": "Hiperanillo",
+    "ultimate": "Rayo orbital"
+  },
+  "kiriko": {
+    "abilities": [
+      "Ofuda de sanación",
+      "Kunai",
+      "Paso ágil",
+      "Suzu de protección",
+      "Arremetida de kitsune"
+    ],
+    "reserve": "Suzu de protección",
+    "ultimate": "Arremetida de kitsune"
+  },
+  "lifeweaver": {
+    "abilities": [
+      "Flor sanadora",
+      "Descarga de espinas",
+      "Plataforma de pétalos",
+      "Carrera revitalizante",
+      "Agarre salvavidas",
+      "Árbol de la vida"
+    ],
+    "reserve": "Agarre salvavidas",
+    "ultimate": "Árbol de la vida"
+  },
+  "lucio": {
+    "abilities": [
+      "Amplificador sónico",
+      "Mezclador",
+      "Sube el volumen",
+      "Onda sonora",
+      "Barrera de sonido",
+      "Caminamuros"
+    ],
+    "reserve": "Sube el volumen",
+    "ultimate": "Barrera de sonido"
+  },
+  "mauga": {
+    "abilities": [
+      "Embestida",
+      "Sobrecarga cardíaca",
+      "Berserker",
+      "Lucha en la jaula"
+    ],
+    "reserve": "Sobrecarga cardíaca",
+    "ultimate": "Lucha en la jaula"
+  },
+  "mei": {
+    "abilities": [
+      "Bláster endotérmico",
+      "Criocongelación",
+      "Muro de hielo",
+      "Ventisca"
+    ],
+    "reserve": "Muro de hielo",
+    "ultimate": "Ventisca"
+  },
+  "mercy": {
+    "abilities": [
+      "Bastón caduceo",
+      "Bláster caduceo",
+      "Ángel guardián",
+      "Resurrección",
+      "Descenso angelical",
+      "Valquiria"
+    ],
+    "reserve": "Ángel guardián",
+    "ultimate": "Valquiria"
+  },
+  "mizuki": {
+    "abilities": [
+      "Guja espiritual",
+      "Kasa sanador",
+      "Vincular alma",
+      "Retorno a katashiro",
+      "Santuario kekkai",
+      "Aura curativa"
+    ],
+    "reserve": "Retorno a katashiro",
+    "ultimate": "Santuario kekkai"
+  },
+  "moira": {
+    "abilities": [
+      "Agarre biótico",
+      "Orbe biótico",
+      "Evanescencia",
+      "Coalescencia"
+    ],
+    "reserve": "Evanescencia",
+    "ultimate": "Coalescencia"
+  },
+  "orisa": {
+    "abilities": [
+      "Controlador de fusión aumentado",
+      "Jabalina de energía",
+      "Fortificar",
+      "Giro de lanza",
+      "Impacto terrestre"
+    ],
+    "reserve": "Fortificar",
+    "ultimate": "Impacto terrestre"
+  },
+  "pharah": {
+    "abilities": [
+      "Lanzacohetes",
+      "Propulsores de impulso",
+      "Propulsor aéreo",
+      "Explosión conmocionante",
+      "Bombardeo",
+      "Propulsores levitantes"
+    ],
+    "reserve": "Explosión conmocionante",
+    "ultimate": "Bombardeo"
+  },
+  "ramattra": {
+    "abilities": [
+      "Acelerador del vacío",
+      "Barrera del vacío",
+      "Puñetazo",
+      "Vórtice voraz",
+      "Aniquilación"
+    ],
+    "reserve": "Barrera del vacío",
+    "ultimate": "Aniquilación"
+  },
+  "reaper": {
+    "abilities": [
+      "Escopetas infernales",
+      "Paso sombrío",
+      "Forma espectral",
+      "Liberación de almas",
+      "La siega"
+    ],
+    "reserve": "Forma espectral",
+    "ultimate": "Liberación de almas"
+  },
+  "reinhardt": {
+    "abilities": [
+      "Martillo propulsado",
+      "Carga",
+      "Ataque ígneo",
+      "Campo de escudo",
+      "Quebrantasuelos"
+    ],
+    "reserve": "Campo de escudo",
+    "ultimate": "Quebrantasuelos"
+  },
+  "roadhog": {
+    "abilities": [
+      "Pistola de chatarra",
+      "Compactador de basura",
+      "Gancho con cadena",
+      "Toma un respiro",
+      "A todo jabalí"
+    ],
+    "reserve": "Gancho con cadena",
+    "ultimate": "A todo jabalí"
+  },
+  "shion": {
+    "abilities": [
+      "Pistolas Kira",
+      "Ejecución",
+      "Paseo",
+      "Evadir",
+      "Matanza desenfrenada"
+    ],
+    "reserve": "Evadir",
+    "ultimate": "Matanza desenfrenada"
+  },
+  "sierra": {
+    "abilities": [
+      "Rifle Helix",
+      "Disparo rastreador",
+      "Carga sísmica",
+      "Dron de anclaje",
+      "Abrecaminos"
+    ],
+    "reserve": "Dron de anclaje",
+    "ultimate": "Abrecaminos"
+  },
+  "sigma": {
+    "abilities": [
+      "Hiperesferas",
+      "Agarre cinético",
+      "Acreción",
+      "Barrera experimental",
+      "Flujo gravitatorio"
+    ],
+    "reserve": "Agarre cinético",
+    "ultimate": "Flujo gravitatorio"
+  },
+  "sojourn": {
+    "abilities": [
+      "Cañón de riel",
+      "Deslizamiento impulsor",
+      "Disparo disruptivo",
+      "Overclock"
+    ],
+    "reserve": "Deslizamiento impulsor",
+    "ultimate": "Overclock"
+  },
+  "soldier-76": {
+    "abilities": [
+      "Rifle de pulso pesado",
+      "Sprint",
+      "Campo biótico",
+      "Cohetes Helix",
+      "Visor táctico"
+    ],
+    "reserve": "Campo biótico",
+    "ultimate": "Visor táctico"
+  },
+  "sombra": {
+    "abilities": [
+      "Metralleta",
+      "Hotfix",
+      "Ciberespacio",
+      "Translocalizador",
+      "PEM"
+    ],
+    "reserve": "Translocalizador",
+    "ultimate": "PEM"
+  },
+  "symmetra": {
+    "abilities": [
+      "Proyector de fotones",
+      "Torreta centinela",
+      "Transportador",
+      "Barrera de fotones"
+    ],
+    "reserve": "Transportador",
+    "ultimate": "Barrera de fotones"
+  },
+  "torbjorn": {
+    "abilities": [
+      "Remachadora",
+      "Martillo forjador",
+      "Desplegar torreta",
+      "Sobrecarga",
+      "Núcleo de magma"
+    ],
+    "reserve": "Sobrecarga",
+    "ultimate": "Núcleo de magma"
+  },
+  "tracer": {
+    "abilities": [
+      "Pistolas de pulso",
+      "Traslación",
+      "Regresión",
+      "Bomba de pulso"
+    ],
+    "reserve": "Regresión",
+    "ultimate": "Bomba de pulso"
+  },
+  "vendetta": {
+    "abilities": [
+      "Colmillo palatino",
+      "Postura defensiva",
+      "Torbellino arrasador",
+      "Corte volador",
+      "Filo proyectado",
+      "Espada desgarradora"
+    ],
+    "reserve": "Postura defensiva",
+    "ultimate": "Espada desgarradora"
+  },
+  "venture": {
+    "abilities": [
+      "Excavadora INTELIGENTE",
+      "Ataque perforante",
+      "Enterrarse",
+      "Choque tectónico"
+    ],
+    "reserve": "Enterrarse",
+    "ultimate": "Choque tectónico"
+  },
+  "widowmaker": {
+    "abilities": [
+      "Beso de viuda",
+      "Arpeo",
+      "Mina venenosa",
+      "Infravisión"
+    ],
+    "reserve": "Arpeo",
+    "ultimate": "Infravisión"
+  },
+  "winston": {
+    "abilities": [
+      "Cañón Tesla",
+      "Propulsores",
+      "Proyector de barrera",
+      "Ira primigenia"
+    ],
+    "reserve": "Proyector de barrera",
+    "ultimate": "Ira primigenia"
+  },
+  "wrecking-ball": {
+    "abilities": [
+      "Cañones cuádruples",
+      "Garra mecánica",
+      "Rodar",
+      "Martinete",
+      "Escudo adaptable",
+      "Campo minado"
+    ],
+    "reserve": "Escudo adaptable",
+    "ultimate": "Campo minado"
+  },
+  "wuyang": {
+    "abilities": [
+      "Bastón de Xuanwu",
+      "Corriente restauradora",
+      "Torrente impetuoso",
+      "Marea detonante",
+      "Ola guardiana"
+    ],
+    "reserve": "Ola guardiana",
+    "ultimate": "Marea detonante"
+  },
+  "zarya": {
+    "abilities": [
+      "Cañón de partículas",
+      "Barrera de partículas",
+      "Barrera proyectada",
+      "Oleada de gravitones",
+      "Energía"
+    ],
+    "reserve": "Barrera proyectada",
+    "ultimate": "Oleada de gravitones"
+  },
+  "zenyatta": {
+    "abilities": [
+      "Orbe de destrucción",
+      "Orbe de discordancia",
+      "Orbe de armonía",
+      "Trascendencia",
+      "Patada repulsora"
+    ],
+    "reserve": "Orbe de discordancia",
+    "ultimate": "Trascendencia"
+  }
+}

@@ -1,0 +1,10 @@
+import { createRoot } from "react-dom/client";
+import "@fontsource-variable/inter/index.css";
+import "@fontsource/barlow-condensed/latin-700-italic.css";
+import "@fontsource/barlow-condensed/latin-700.css";
+import "@fontsource/barlow-condensed/latin-800-italic.css";
+import "./style.css";
+import App from "./App";
+createRoot(document.getElementById("root")!).render(<App />);
+import "./layout.css";
+import "./live.css";

@@ -1,0 +1,7 @@
+tmp/
+dist/
+node_modules/
+.playwright-cli/
+*.zip
+docs/
+scripts/

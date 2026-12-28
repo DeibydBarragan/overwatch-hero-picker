@@ -1,0 +1,18 @@
+{
+ "date":"2026-12-15",
+ "season":"Temporada 6 · 2026",
+ "patch":"https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/12/",
+ "heroes":"https://overwatch.blizzard.com/es-mx/heroes/",
+ "rates":"https://overwatch.blizzard.com/en-us/rates/",
+ "community":"https://www.counterwatch.gg/stats/overwatch/counters",
+ "maps":"https://overfast-api.tekrop.fr/maps",
+ "datasets":{
+  "abilities":{"source":"heroes[id].source","kind":"ficha oficial","confidence":"alta","formats":[5,6],"reason":"Nombres de habilidades base en español de América."},
+  "profiles":{"source":"heroes[id].source","kind":"evaluación táctica","confidence":"media","formats":[5,6],"reason":"Rangos, rasgos y plan interpretados a partir de las habilidades."},
+  "maps":{"source":"maps[id].source y catálogo de Blizzard","kind":"evaluación táctica","confidence":"media","formats":[5,6],"reason":"Valoración relativa de las rutas y distancias típicas. No mide la geometría."},
+  "pairs":{"source":"fichas de ambos héroes, regla de interactions.ts","kind":"evaluación táctica","confidence":"limitada","formats":[5,6],"reason":"Cada regla contiene su justificación. Los valores no provienen de duelos observados."},
+  "tips":{"source":"fichas, mapas y reglas del par","kind":"evaluación táctica","confidence":"media","formats":[5,6],"reason":"Sugerencias condicionales según el equipo y la partida."},
+  "stats5":{"source":"stats5.maps[id].source","kind":"estadística oficial de cola competitiva por roles","confidence":"limitada para inferencia","formats":[5],"reason":"PC, América, todos los rangos. La consulta no expone un selector de tamaño de equipo ni recuentos."},
+  "stats6":{"source":null,"kind":"información insuficiente","confidence":"baja","formats":[6],"reason":"Sin serie exclusiva verificada."}
+ }
+}
