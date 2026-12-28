@@ -119,9 +119,19 @@
   .dashboard.compact.guide-closed {
     grid-template-columns: minmax(430px, 1.2fr) minmax(300px, 1fr) 52px;
   }
-  .dashboard.compact > .panel {
-    max-height: var(--room);
+  /* Las tres columnas llenan la pantalla, sin hueco debajo. */
+  .dashboard.compact > .panel,
+  .dashboard.compact > .ranking {
+    height: var(--room);
     overflow-y: auto;
+  }
+  .compact .match {
+    display: flex;
+    flex-direction: column;
+  }
+  .compact .match-content {
+    flex: 1;
+    grid-template-rows: minmax(0, 1fr);
   }
 
   /* Partida en dos columnas. */
@@ -130,7 +140,7 @@
   }
   .compact .match-content {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    align-items: start;
+    align-items: stretch;
     gap: 12px;
     padding: 10px 12px 12px;
   }
@@ -138,7 +148,7 @@
     display: grid;
     gap: 9px;
     min-width: 0;
-    align-content: start;
+    align-content: space-between;
   }
   .compact .field-label {
     margin-bottom: 4px;
@@ -158,7 +168,7 @@
     display: inline;
   }
   .compact .scan-buttons button {
-    height: 32px;
+    height: clamp(32px, 4.4dvh, 44px);
     padding-inline: 4px;
     font-size: 12px;
     gap: 4px;
@@ -171,13 +181,16 @@
     display: none;
   }
   .compact .segments button {
-    padding-block: 6px;
+    padding-block: clamp(6px, 1dvh, 12px);
   }
   .compact .player-select {
-    height: 40px;
+    height: clamp(40px, 5.6dvh, 58px);
+  }
+  .compact .team-slot > button:first-child {
+    height: clamp(37px, 5.6dvh, 64px);
   }
   .compact .map {
-    height: 56px;
+    height: clamp(56px, 9dvh, 96px);
   }
   .compact .sides {
     margin-top: 6px;
@@ -193,8 +206,8 @@
 
   /* Recomendaciones: la decisión, la mejor opción y la lista caben juntas. */
   .dashboard.compact > .ranking {
-    max-height: var(--room);
-    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
   }
   .compact .ranking > .heading {
     min-height: 34px;
@@ -221,7 +234,7 @@
     overflow: hidden;
   }
   .compact .featured {
-    min-height: 108px;
+    min-height: clamp(108px, 18dvh, 230px);
     padding-block: 8px;
   }
   .compact .winner .metrics {
@@ -236,11 +249,28 @@
     margin: 8px 0 6px;
   }
   .compact .runner {
+    display: flex;
+    flex: 1 1 44px;
+    max-height: 112px;
     margin-bottom: 6px;
   }
   .compact .runner > button {
-    height: 44px;
+    height: auto;
+    min-height: 44px;
+    flex: 1;
   }
+  /* La guía reparte sus bloques por toda la altura. */
+  .dashboard.compact .guide:not(.closed) {
+    display: flex;
+    flex-direction: column;
+  }
+  .dashboard.compact .guide:not(.closed) .guide-body {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
   /* Guía plegada: queda una tira con el icono. */
   .dashboard.compact .guide.closed {
     overflow: hidden;
