@@ -235,8 +235,10 @@ function px(img: Img, x: number, y: number) {
   return [img.data[o], img.data[o + 1], img.data[o + 2]];
 }
 
+/** Aliado: barra azul cian (por defecto) o verde (modo de color del juego). */
 export const isAlly = (r: number, g: number, b: number) =>
-  r < 70 && g > 150 && g < 215 && b > 215;
+  (r < 70 && g > 150 && g < 215 && b > 215) ||
+  (r < 40 && g > 160 && g < 215 && b < 40);
 export const isEnemy = (r: number, g: number, b: number) =>
   r > 190 && g < 90 && b > 40 && b < 125;
 const isText = (r: number, g: number, b: number) =>

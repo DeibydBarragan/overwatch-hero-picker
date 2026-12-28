@@ -22,7 +22,7 @@ const heroPng = (id: string) =>
   decodePng(join(root, "public", "heroes", id + ".png"));
 
 /** Tabla de puntuación sintética: barra de equipo, retratos y filas de fondo. */
-function table(ids: string[], mine = -1): Img {
+function table(ids: string[], mine = -1, stripe = [2, 185, 248]): Img {
   const W = 620;
   const rowH = 72;
   const top = 20;
@@ -36,7 +36,7 @@ function table(ids: string[], mine = -1): Img {
     const body = i === mine ? [6, 127, 171] : [7, 79, 108];
     for (let y = y0; y < y0 + rowH; y++)
       for (let x = 40; x < W - 20; x++) {
-        if (x < 70) put(x, y, [2, 185, 248]);
+        if (x < 70) put(x, y, stripe);
         else put(x, y, body);
       }
     const ref = heroPng(id);
@@ -72,6 +72,16 @@ describe("Captura de la tabla", () => {
     expect(found.mine).toBe(2);
     for (const b of found.groups[0].boxes)
       expect(Math.abs(b.size - 72)).toBeLessThan(8);
+  });
+  it("encuentra a los aliados con barra verde", () => {
+    const found = locate(
+      table(["reinhardt", "echo", "lifeweaver", "mercy", "kiriko"], -1, [
+        0, 185, 0,
+      ]),
+    );
+    expect(found.groups.find((g) => g.team === "allies")?.boxes).toHaveLength(
+      5,
+    );
   });
   it("no encuentra nada en una imagen sin tabla", () => {
     const blank: Img = {
