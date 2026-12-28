@@ -41,12 +41,15 @@ El navegador guarda en `ow-picker-v1` el rol, formato, listas, orden, principale
 
 ## Lectura de capturas
 
-En **Partida**, **Leer captura** acepta una imagen de la tabla de puntuación (Tab) o de la selección de héroe. También puedes pegarla con Ctrl+V o arrastrarla a la página. La aplicación detecta tu héroe y el equipo aliado, y el equipo enemigo si aparece, y rellena la partida. Si hace falta, cambia tu rol y el formato. Los enemigos solo se reemplazan cuando la captura los muestra.
+En **Partida**, **Leer captura** acepta una imagen de la tabla de puntuación (Tab) o de la selección de héroe, también a pantalla completa. También puedes pegarla con Ctrl+V o arrastrarla a la página. La aplicación detecta tu héroe y el equipo aliado, y el equipo enemigo si aparece, y rellena la partida. Si hace falta, cambia tu rol y el formato. Los enemigos solo se reemplazan cuando la captura los muestra.
 
-Todo ocurre en el navegador y la imagen no sale del equipo. La primera lectura descarga unos 24 MB (modelo y motor) y tarda unos segundos.
+También lee el mapa y el lado. La selección de héroe muestra ATAQUE o DEFENSA y el nombre del mapa. En la tabla, el mapa está arriba a la derecha y el lado no aparece, así que se conserva el que ya tenías. Si el nombre no se reconoce, se conserva el mapa actual.
+
+Todo ocurre en el navegador y la imagen no sale del equipo. La primera lectura descarga unos 35 MB (motor, modelo y lector de texto) y tarda unos segundos.
 
 - Una fila sin héroe conocido (silueta con «?»), un retrato apagado con contador de reaparición o un espacio pendiente en la selección se dejan vacíos. Corrígelos a mano.
-- `src/engine/vision.ts` localiza los retratos, `src/engine/recognize.ts` los compara con `public/heroes` usando el modelo MobileNetV2 de `public/models/embed.onnx` (Apache 2.0, sin la capa de clasificación) y el color, y `src/engine/applyScan.ts` pasa el resultado a la partida.
+- `src/engine/vision.ts` localiza los retratos y la etiqueta de lado, `src/engine/recognize.ts` compara cada retrato con `public/heroes` usando el modelo MobileNetV2 de `public/models/embed.onnx` (Apache 2.0, sin la capa de clasificación) y el color, y `src/engine/applyScan.ts` pasa el resultado a la partida.
+- El nombre del mapa se lee con Tesseract (`public/ocr`, Apache 2.0) y se compara con `src/data/maps.json` y `src/data/mapAliases.ts`. Añade ahí los nombres en español de los mapas nuevos.
 - Al añadir héroes o cambiar sus retratos, ejecuta `npm run build:refs` para regenerar `public/models/refs.json` y `refs.bin`.
 ## Estructura
 

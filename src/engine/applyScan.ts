@@ -1,6 +1,7 @@
-import { byId, roleNames } from "../data";
+import { arena, byId, roleNames } from "../data";
 import { positions, reconcile } from "../store/state";
 import type { Scan } from "./recognize.ts";
+import { matchMap } from "./mapText";
 import type { Match, Preferences, Role, Team } from "../types";
 
 function fill(ids: string[], slots: { role: Role; key: string }[]) {
@@ -53,7 +54,7 @@ export function applyScan(
     positions(next.role, next.format, "enemies"),
   );
   const keep = myId && myId === m.current && next.role === p.role;
-  const match = reconcile(
+  const reconciled = reconcile(
     {
       ...m,
       current: myId,
@@ -63,6 +64,13 @@ export function applyScan(
     },
     next,
   );
+  const mapId = matchMap(scan.mapText);
+  const match: Match = {
+    ...reconciled,
+    map: mapId || reconciled.map,
+    section: mapId && mapId !== m.map ? "" : reconciled.section,
+    side: scan.side || reconciled.side,
+  };
   const parts: string[] = [];
   parts.push(
     myId
@@ -76,6 +84,18 @@ export function applyScan(
   if (enemyBlock)
     parts.push(
       "Enemigos " + Object.keys(match.enemies).length + "/" + slots("enemies"),
+    );
+  if (mapId)
+    parts.push(
+      "Mapa: " +
+        (arena(mapId)?.name ?? mapId) +
+        (scan.side ? " (" + scan.side + ")" : ""),
+    );
+  else if (scan.side)
+    parts.push(
+      "Lado: " +
+        scan.side +
+        (scan.mapText ? ". Mapa no reconocido: «" + scan.mapText + "»" : ""),
     );
   const extra = [...allies.left, ...foes.left].map((id) => byId[id].name);
   if (extra.length) parts.push("Sin cupo: " + extra.join(", "));

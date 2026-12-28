@@ -31,9 +31,13 @@ export interface Layout {
   /** Factor con el que se redujo la captura original. */
   scale: number;
   img: Img;
+  /** Etiqueta de ataque o defensa y zona del nombre del mapa. */
+  header: Header | null;
 }
 
 export const LOW = 72;
+/** Todos los retratos pasan por esta resolución para tener la misma nitidez. */
+export const BASE = 56;
 export const INPUT = 96;
 const GRAY = 128;
 
@@ -120,7 +124,8 @@ function toImg(rgb: Float32Array, w: number, h: number): Img {
  * juego. Los retratos de referencia pasan por el mismo camino.
  */
 export function lowPatch(img: Img, x: number, y: number, size: number): Img {
-  return toImg(resample(img, x, y, size, size, LOW, LOW), LOW, LOW);
+  const small = toImg(resample(img, x, y, size, size, BASE, BASE), BASE, BASE);
+  return toImg(resample(small, 0, 0, BASE, BASE, LOW, LOW), LOW, LOW);
 }
 
 /** Tapa la insignia de rango de la selección de héroe, abajo al centro. */
@@ -325,23 +330,32 @@ function findMine(img: Img, strip: Strip): number {
   return lum[top] > Math.max(...others) * 1.12 ? top : -1;
 }
 
-/** Lee el icono blanco de rol (escudo, balas o cruz) de una fila. */
-function readRole(
+/**
+ * Clasifica un icono blanco de rol (escudo, balas o cruz) dentro de un
+ * rectángulo. Devuelve "" si no hay un icono legible.
+ */
+function classifyIcon(
   img: Img,
-  strip: Strip,
-  row: { y: number; h: number },
+  xa: number,
+  xb: number,
+  ya: number,
+  yb: number,
 ): RoleName | "" {
-  const x0 = strip.x1 - strip.width + 1;
-  const ys: number[] = [];
-  for (let y = Math.round(row.y + row.h * 0.12); y < row.y + row.h * 0.88; y++)
-    ys.push(y);
+  const x0 = Math.max(0, Math.round(xa));
+  const x1 = Math.min(img.width - 1, Math.round(xb));
+  const y0 = Math.max(0, Math.round(ya));
+  const y1 = Math.min(img.height - 1, Math.round(yb));
+  if (x1 - x0 < 6 || y1 - y0 < 6) return "";
   const white = (x: number, y: number) => {
-    const [r, g, b] = px(img, x, Math.min(img.height - 1, y));
+    const [r, g, b] = px(img, x, y);
     return r > 195 && g > 195 && b > 195;
   };
   const colCount: number[] = [];
-  for (let x = x0; x <= strip.x1; x++)
-    colCount.push(ys.filter((y) => white(x, y)).length);
+  for (let x = x0; x <= x1; x++) {
+    let n = 0;
+    for (let y = y0; y <= y1; y++) if (white(x, y)) n++;
+    colCount.push(n);
+  }
   const lit = colCount.map((n) => n >= 2);
   const first = lit.indexOf(true);
   const last = lit.lastIndexOf(true);
@@ -350,11 +364,12 @@ function readRole(
   for (let i = first; i <= last; i++)
     if (lit[i] && (i === first || !lit[i - 1])) groups++;
   if (groups >= 3) return "damage";
-  const rowsWhite = ys.map((y) => {
+  const rowsWhite: number[] = [];
+  for (let y = y0; y <= y1; y++) {
     let n = 0;
-    for (let x = x0; x <= strip.x1; x++) if (white(x, y)) n++;
-    return n;
-  });
+    for (let x = x0; x <= x1; x++) if (white(x, y)) n++;
+    rowsWhite.push(n);
+  }
   const used = rowsWhite.map((n) => n > 0);
   const top = used.indexOf(true);
   const bottom = used.lastIndexOf(true);
@@ -364,6 +379,21 @@ function readRole(
   // Cruz: estrecha arriba y abajo. Escudo: ancho arriba y punta abajo.
   return at(0.1) < width * 0.6 && at(0.9) < width * 0.6 ? "support" : "tank";
 }
+
+function readRole(
+  img: Img,
+  strip: Strip,
+  row: { y: number; h: number },
+): RoleName | "" {
+  return classifyIcon(
+    img,
+    strip.x1 - strip.width + 1,
+    strip.x1,
+    row.y + row.h * 0.12,
+    row.y + row.h * 0.88,
+  );
+}
+
 function tableBoxes(strip: Strip): Box[] {
   return strip.rows.map((row) => {
     const inset = row.h * 0.04;
@@ -375,8 +405,16 @@ function tableBoxes(strip: Strip): Box[] {
   });
 }
 
-/** Busca los nombres en azul de la selección de héroe y de ahí los retratos. */
-function findLineup(img: Img): Box[] {
+interface Lineup {
+  boxes: Box[];
+  roles: (RoleName | "")[];
+}
+
+/**
+ * Busca los nombres en azul de la selección de héroe. Los nombres están
+ * a la misma distancia, así que un nombre que no se lea se deduce.
+ */
+function findLineup(img: Img): Lineup | null {
   const { width: W, height: H } = img;
   const y0 = Math.floor(H * 0.5);
   const rows = new Int32Array(H);
@@ -385,14 +423,14 @@ function findLineup(img: Img): Box[] {
       const [r, g, b] = px(img, x, y);
       if (isText(r, g, b)) rows[y]++;
     }
-  const groups: [number, number][] = [];
+  const bands: [number, number][] = [];
   for (let y = y0; y < H; y++) {
     if (rows[y] <= 4) continue;
-    const last = groups[groups.length - 1];
+    const last = bands[bands.length - 1];
     if (last && y - last[1] <= 3) last[1] = y;
-    else groups.push([y, y]);
+    else bands.push([y, y]);
   }
-  for (const [a, z] of groups.reverse()) {
+  for (const [a, z] of bands.reverse()) {
     const th = z - a + 1;
     if (th < 8 || th > H * 0.1) continue;
     const cols = new Int32Array(W);
@@ -408,18 +446,126 @@ function findLineup(img: Img): Box[] {
       if (last && x - last[1] <= W * 0.05) last[1] = x;
       else clusters.push([x, x]);
     }
-    const names = clusters.filter(
-      ([l, r]) => r - l >= W * 0.02 && r - l <= W * 0.14,
-    );
-    if (names.length < 2 || names.length > 6) continue;
-    const size = th * 4;
-    return names.map(([l, r]) => ({
-      x: (l + r) / 2 - size / 2,
-      y: a - th * 4.9 - size / 2,
-      size,
-    }));
+    const centers = clusters
+      .filter(([l, r]) => r - l >= W * 0.012 && r - l <= W * 0.14)
+      .map(([l, r]) => (l + r) / 2);
+    if (centers.length < 2) continue;
+    const gaps = centers.slice(1).map((c, i) => c - centers[i]);
+    const unit = Math.min(...gaps);
+    if (unit < W * 0.06) continue;
+    const steps = gaps.map((d) => Math.max(1, Math.round(d / unit)));
+    const pitch = median(gaps.map((d, i) => d / steps[i]));
+    const index = [0];
+    steps.forEach((s, i) => index.push(index[i] + s));
+    const count = index[index.length - 1] + 1;
+    if (count > 6) continue;
+    const start = median(centers.map((c, i) => c - index[i] * pitch));
+    const size = pitch * 0.31;
+    const boxes: Box[] = [];
+    const roles: (RoleName | "")[] = [];
+    for (let i = 0; i < count; i++) {
+      const cx = start + i * pitch;
+      boxes.push({ x: cx - size / 2, y: a - pitch * 0.37 - size / 2, size });
+      roles.push("");
+    }
+    return { boxes, roles };
   }
-  return [];
+  return null;
+}
+
+const isRed = (r: number, g: number, b: number) =>
+  r > 200 && g < 110 && b < 130;
+const isBlue = (r: number, g: number, b: number) =>
+  r < 100 && g > 90 && g < 190 && b > 200;
+
+export interface Header {
+  side: "" | "Ataque" | "Defensa";
+  /** Zona bajo la etiqueta donde el juego escribe el nombre del mapa. */
+  map: { x: number; y: number; w: number; h: number };
+}
+
+/** Lee la etiqueta ATAQUE (rojo) o DEFENSA (azul) de la esquina superior. */
+export function findHeader(img: Img): Header | null {
+  const { width: W, height: H } = img;
+  const xe = Math.floor(W * 0.45);
+  const ye = Math.floor(H * 0.4);
+  const best = { side: "" as "" | "Ataque" | "Defensa", n: 0 };
+  let box = { x0: W, x1: 0, y0: H, y1: 0 };
+  for (const [side, test] of [
+    ["Ataque", isRed],
+    ["Defensa", isBlue],
+  ] as const) {
+    const cols = new Int32Array(xe);
+    const rows = new Int32Array(ye);
+    let n = 0;
+    for (let y = 0; y < ye; y++)
+      for (let x = 0; x < xe; x++) {
+        const [r, g, b] = px(img, x, y);
+        if (test(r, g, b)) {
+          cols[x]++;
+          rows[y]++;
+          n++;
+        }
+      }
+    if (n <= best.n) continue;
+    const xs = [...cols.keys()].filter((x) => cols[x] >= 2);
+    const ys = [...rows.keys()].filter((y) => rows[y] >= 3);
+    if (!xs.length || !ys.length) continue;
+    best.side = side;
+    best.n = n;
+    box = {
+      x0: xs[0],
+      x1: xs[xs.length - 1],
+      y0: ys[0],
+      y1: ys[ys.length - 1],
+    };
+  }
+  const w = box.x1 - box.x0 + 1;
+  const h = box.y1 - box.y0 + 1;
+  if (!best.side || best.n < W * H * 0.0008 || h < H * 0.025 || w < W * 0.04)
+    return null;
+  const y = box.y1 + 1;
+  return {
+    side: best.side,
+    map: {
+      x: Math.max(0, box.x0 - W * 0.012),
+      y,
+      w: Math.min(W - box.x0, Math.max(w * 3, W * 0.26)),
+      h: h * 0.85,
+    },
+  };
+}
+
+/**
+ * Deja solo el texto blanco de una zona, en negro sobre blanco y ampliado,
+ * para pasarlo al lector de texto.
+ */
+export function textImage(
+  img: Img,
+  rect: { x: number; y: number; w: number; h: number },
+  scale = 4,
+): Img {
+  const w = Math.max(1, Math.round(rect.w));
+  const h = Math.max(1, Math.round(rect.h));
+  const mask = new Uint8ClampedArray(w * h * 4);
+  for (let j = 0; j < h; j++)
+    for (let i = 0; i < w; i++) {
+      const x = Math.min(img.width - 1, Math.round(rect.x) + i);
+      const y = Math.min(img.height - 1, Math.round(rect.y) + j);
+      const [r, g, b] = px(img, x, y);
+      const lum = 0.3 * r + 0.59 * g + 0.11 * b;
+      const text = lum > 185 && Math.max(r, g, b) - Math.min(r, g, b) < 80;
+      mask.set(
+        [text ? 0 : 255, text ? 0 : 255, text ? 0 : 255, 255],
+        (j * w + i) * 4,
+      );
+    }
+  const small: Img = { width: w, height: h, data: mask };
+  return toImg(
+    resample(small, 0, 0, w, h, w * scale, h * scale),
+    w * scale,
+    h * scale,
+  );
 }
 
 export function locate(source: Img): Layout {
@@ -445,23 +591,34 @@ export function locate(source: Img): Layout {
       mine: a ? findMine(img, a) : -1,
       scale: k,
       img,
+      // En la tabla, el modo y el mapa están arriba a la derecha.
+      header: {
+        side: "",
+        map: {
+          x: img.width * 0.62,
+          y: 0,
+          w: img.width * 0.38,
+          h: img.height * 0.075,
+        },
+      },
     };
   }
-  const boxes = findLineup(img);
-  if (boxes.length)
+  const lineup = findLineup(img);
+  if (lineup)
     return {
       layout: "seleccion",
-      groups: [
-        {
-          team: "allies",
-          kind: "seleccion",
-          boxes,
-          roles: boxes.map(() => ""),
-        },
-      ],
+      groups: [{ team: "allies", kind: "seleccion", ...lineup }],
       mine: 0,
       scale: k,
       img,
+      header: findHeader(img),
     };
-  return { layout: "ninguno", groups: [], mine: -1, scale: k, img };
+  return {
+    layout: "ninguno",
+    groups: [],
+    mine: -1,
+    scale: k,
+    img,
+    header: null,
+  };
 }

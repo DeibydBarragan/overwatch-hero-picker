@@ -9,6 +9,7 @@ import {
   type Box,
   type Img,
   type Kind,
+  textImage,
   type RoleName,
 } from "./vision.ts";
 
@@ -40,10 +41,16 @@ export interface Scan {
   enemies: Slot[];
   /** Índice de tu retrato en `allies`, o -1. */
   mine: number;
+  /** Ataque o defensa, si la captura lo muestra. */
+  side: "" | "Ataque" | "Defensa";
+  /** Texto leído del nombre del mapa, sin interpretar. */
+  mapText: string;
 }
 
 /** Puntuación mínima para dar un héroe por reconocido. */
 export const THRESHOLD = 0.22;
+/** En la selección de héroe los espacios pendientes puntúan más alto. */
+const THRESHOLD_LINEUP = 0.3;
 /** Por debajo de esto nunca se acepta un héroe. */
 const FLOOR = 0.12;
 /** Diferencia con el segundo candidato que permite aceptar una puntuación baja. */
@@ -174,7 +181,12 @@ async function scoreBox(
 }
 
 /** Asigna héroes sin repetir dentro del mismo equipo, de mayor a menor puntuación. */
-function assign(all: Float32Array[], boxes: Box[], refs: RefData): Slot[] {
+function assign(
+  all: Float32Array[],
+  boxes: Box[],
+  refs: RefData,
+  threshold: number,
+): Slot[] {
   const pairs: { s: number; slot: number; hero: number }[] = [];
   all.forEach((row, slot) =>
     row.forEach((s, hero) => pairs.push({ s, slot, hero })),
@@ -189,7 +201,7 @@ function assign(all: Float32Array[], boxes: Box[], refs: RefData): Slot[] {
   for (const p of pairs) {
     if (p.s < FLOOR) break;
     // Puntuación alta, o algo menor pero muy por encima del segundo.
-    if (p.s < THRESHOLD && gap[p.slot] < MARGIN) continue;
+    if (p.s < threshold && gap[p.slot] < MARGIN) continue;
     if (chosen.has(p.slot) || used.has(p.hero)) continue;
     chosen.set(p.slot, p.hero);
     used.add(p.hero);
@@ -215,6 +227,7 @@ export async function recognize(
   refs: RefData,
   embed: Embedder,
   roleOf: (id: string) => string | undefined = () => undefined,
+  readText?: (image: Img) => Promise<string>,
 ): Promise<Scan> {
   const found = locate(source);
   const scan: Scan = {
@@ -222,14 +235,25 @@ export async function recognize(
     allies: [],
     enemies: [],
     mine: found.mine,
+    side: found.header?.side ?? "",
+    mapText: "",
   };
+  if (found.header && readText)
+    scan.mapText = (
+      await readText(textImage(found.img, found.header.map))
+    ).trim();
   for (const g of found.groups) {
     const all: Float32Array[] = [];
     for (const [i, box] of g.boxes.entries())
       all.push(
         await scoreBox(found.img, box, g.kind, g.roles[i], refs, embed, roleOf),
       );
-    scan[g.team] = assign(all, g.boxes, refs);
+    scan[g.team] = assign(
+      all,
+      g.boxes,
+      refs,
+      g.kind === "seleccion" ? THRESHOLD_LINEUP : THRESHOLD,
+    );
   }
   return scan;
 }

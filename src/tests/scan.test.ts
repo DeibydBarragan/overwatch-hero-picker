@@ -4,6 +4,7 @@ import { join } from "node:path";
 import * as ort from "onnxruntime-web";
 import { byId } from "../data";
 import { applyScan } from "../engine/applyScan";
+import { matchMap } from "../engine/mapText";
 import { createEmbedder } from "../engine/embedder";
 import {
   parseRefs,
@@ -12,7 +13,7 @@ import {
   type Scan,
   type Slot,
 } from "../engine/recognize";
-import { locate, resample, type Img } from "../engine/vision";
+import { findHeader, locate, resample, type Img } from "../engine/vision";
 import { empty, initial, positions } from "../store/state";
 import { decodePng } from "./png";
 
@@ -115,6 +116,8 @@ const scan = (allies: string[], enemies: string[], mine = 0): Scan => ({
   allies: allies.map(slot),
   enemies: enemies.map(slot),
   mine,
+  side: "",
+  mapText: "",
 });
 
 describe("Aplicar la captura a la partida", () => {
@@ -182,11 +185,75 @@ describe("Aplicar la captura a la partida", () => {
   });
   it("avisa si no hay retratos", () => {
     const r = applyScan(
-      { layout: "ninguno", allies: [], enemies: [], mine: -1 },
+      {
+        layout: "ninguno",
+        allies: [],
+        enemies: [],
+        mine: -1,
+        side: "",
+        mapText: "",
+      },
       initial,
       empty,
     );
     expect(r.m).toBe(empty);
     expect(r.message).toMatch(/No encontré/);
+  });
+});
+
+describe("Nombre del mapa", () => {
+  it("reconoce el mapa aunque el lector añada ruido", () => {
+    expect(matchMap("RUTA 66")).toBe("route-66");
+    expect(matchMap("—- > RUTA 66\n")).toBe("route-66");
+    expect(matchMap("ESCOLTA RUTA 66 TIEMPO 0 38")).toBe("route-66");
+    expect(matchMap("Torre de Lijiang")).toBe("lijiang-tower");
+    expect(matchMap("Puesto de vigilancia: Gibraltar")).toBe(
+      "watchpoint-gibraltar",
+    );
+    expect(matchMap("Kings Row")).toBe("kings-row");
+  });
+  it("no inventa un mapa", () => {
+    expect(matchMap("")).toBe("");
+    expect(matchMap("XQZ")).toBe("");
+    expect(matchMap("PREPARATE PARA ATACAR")).toBe("");
+  });
+  it("lee ataque o defensa por el color de la etiqueta", () => {
+    const W = 800;
+    const H = 450;
+    const paint = (rgb: number[]) => {
+      const data = new Uint8ClampedArray(W * H * 4);
+      for (let i = 0; i < W * H; i++) data.set([20, 24, 30, 255], i * 4);
+      for (let y = 50; y < 75; y++)
+        for (let x = 70; x < 140; x++) data.set([...rgb, 255], (y * W + x) * 4);
+      return { width: W, height: H, data };
+    };
+    const atk = findHeader(paint([235, 46, 84]));
+    expect(atk?.side).toBe("Ataque");
+    expect(atk?.map.y).toBeGreaterThanOrEqual(75);
+    expect(findHeader(paint([40, 130, 255]))?.side).toBe("Defensa");
+    expect(findHeader(paint([20, 24, 30]))).toBeNull();
+  });
+  it("pone el mapa y el lado en la partida", () => {
+    const s: Scan = {
+      ...scan(["domina", "shion", "sierra", "mercy", "kiriko"], []),
+      side: "Defensa",
+      mapText: "— RUTA 66",
+    };
+    const r = applyScan(s, initial, {
+      ...empty,
+      map: "kings-row",
+      section: "Punto A",
+    });
+    expect(r.m.map).toBe("route-66");
+    expect(r.m.side).toBe("Defensa");
+    expect(r.m.section).toBe("");
+    expect(r.message).toMatch(/Route 66/);
+  });
+  it("conserva el mapa si no se reconoce el texto", () => {
+    const s: Scan = {
+      ...scan(["domina", "shion", "sierra", "mercy", "kiriko"], []),
+      mapText: "???",
+    };
+    expect(applyScan(s, initial, empty).m.map).toBe(empty.map);
   });
 });

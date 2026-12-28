@@ -48,8 +48,60 @@ async function pixels(file: Blob): Promise<Img> {
   return ctx.getImageData(0, 0, canvas.width, canvas.height);
 }
 
+type Worker = Awaited<
+  ReturnType<(typeof import("tesseract.js"))["createWorker"]>
+>;
+let ocr: Promise<Worker> | null = null;
+
+/** Lector de texto local. Los archivos están en `public/ocr`. */
+function reader(): Promise<Worker> {
+  ocr ??= import("tesseract.js")
+    .then(({ createWorker }) =>
+      createWorker("eng", 1, {
+        workerPath: "/ocr/worker.min.js",
+        corePath: "/ocr/tesseract-core-simd-lstm.wasm.js",
+        langPath: "/ocr",
+        gzip: true,
+      }),
+    )
+    .then(async (worker) => {
+      // Una sola línea de texto.
+      await worker.setParameters({ tessedit_pageseg_mode: "7" as never });
+      return worker;
+    })
+    .catch((error) => {
+      ocr = null;
+      throw error;
+    });
+  return ocr;
+}
+
+async function readText(image: Img): Promise<string> {
+  const canvas = document.createElement("canvas");
+  canvas.width = image.width;
+  canvas.height = image.height;
+  canvas
+    .getContext("2d")
+    ?.putImageData(
+      new ImageData(
+        new Uint8ClampedArray(image.data),
+        image.width,
+        image.height,
+      ),
+      0,
+      0,
+    );
+  try {
+    const worker = await reader();
+    return (await worker.recognize(canvas)).data.text;
+  } catch {
+    // Sin lector no se lee el mapa, pero los héroes siguen funcionando.
+    return "";
+  }
+}
+
 /** Lee una captura y devuelve los héroes que reconoce. */
 export async function scanImage(file: Blob): Promise<Scan> {
   const [img, { refs, embed }] = await Promise.all([pixels(file), load()]);
-  return recognize(img, refs, embed, (id) => byId[id]?.role);
+  return recognize(img, refs, embed, (id) => byId[id]?.role, readText);
 }
