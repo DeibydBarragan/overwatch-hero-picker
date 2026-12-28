@@ -111,7 +111,7 @@
     --room: calc(100dvh - 52px - 22px);
     /* Las medidas crecen con la altura de la pantalla, sin pasarse. */
     --gap: clamp(9px, 2dvh, 20px);
-    --row: clamp(44px, 6.2dvh, 66px);
+    --row: clamp(60px, 11dvh, 96px);
     grid-template-columns:
       minmax(430px, 1.2fr)
       minmax(300px, 1fr)
@@ -244,9 +244,13 @@
   .compact .runner > button {
     height: var(--row);
   }
-  /* El retrato crece con la fila para que no se recorte a los lados. */
+  /* El retrato es casi cuadrado y muestra la cara completa, sin recortes. */
   .compact .runner-img {
-    width: calc(var(--row) * 1.5);
+    width: calc(var(--row) * 1.12);
+    clip-path: polygon(6% 0, 100% 0, 94% 100%, 0 100%);
+  }
+  .compact .runner-img img {
+    object-position: center 18%;
   }
   .compact .guide section {
     padding-block: clamp(10px, 1.6dvh, 18px);
@@ -276,7 +280,7 @@
 @media (min-width: 1000px) and (max-height: 720px) {
   .dashboard.compact {
     --gap: 6px;
-    --row: 42px;
+    --row: 56px;
   }
   .compact .match-content {
     padding-block: 8px;
