@@ -43,6 +43,8 @@ El navegador guarda en `ow-picker-v1` el rol, formato, listas, orden, principale
 
 En **Partida**, **Leer captura** acepta una imagen de la tabla de puntuación (Tab) o de la selección de héroe, también a pantalla completa. También puedes pegarla con Ctrl+V o arrastrarla a la página. La aplicación detecta tu héroe y el equipo aliado, y el equipo enemigo si aparece, y rellena la partida. Si hace falta, cambia tu rol y el formato. Los enemigos solo se reemplazan cuando la captura los muestra.
 
+**Capturar pantalla** pide la ventana del juego y lee un cuadro. **Vigilar la pantalla** la revisa cada 4 segundos y rellena la partida cuando aparece la tabla o la selección de héroe. No vuelve a escribir si la pantalla no cambia, así que tus correcciones se respetan. Necesita Chrome o Edge y el juego en ventana o en pantalla completa sin bordes.
+
 También lee el mapa y el lado. La selección de héroe muestra ATAQUE o DEFENSA y el nombre del mapa. En la tabla, el mapa está arriba a la derecha y el lado no aparece, así que se conserva el que ya tenías. Si el nombre no se reconoce, se conserva el mapa actual.
 
 Todo ocurre en el navegador y la imagen no sale del equipo. La primera lectura descarga unos 35 MB (motor, modelo y lector de texto) y tarda unos segundos.

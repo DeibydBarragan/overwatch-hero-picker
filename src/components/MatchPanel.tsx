@@ -34,7 +34,7 @@ type Props = {
   m: Match;
   edit: (v: Partial<Match>) => void;
   update: (v: Partial<Preferences>) => void;
-  scan: (file: Blob) => Promise<string>;
+  scan: (file: Blob, auto?: boolean) => Promise<string>;
 };
 function MapPicker({ edit }: { edit: Props["edit"] }) {
   const [query, search] = useState(""),

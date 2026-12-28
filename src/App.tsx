@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useRef, useState } from "react";
 import * as Tooltip from "@radix-ui/react-tooltip";
 import {
   Crosshair,
@@ -42,8 +42,26 @@ export default function App() {
     change(reconcile({ ...m, ...next }, p));
     pick("");
   }
-  async function scan(file: Blob) {
-    const result = applyScan(await scanImage(file), p, m);
+  const lastScan = useRef("");
+  async function scan(file: Blob, auto = false) {
+    const found = await scanImage(file);
+    // Al vigilar la pantalla, solo cuenta una partida nueva o distinta.
+    const key = JSON.stringify([
+      found.layout,
+      found.allies.map((s) => s.id),
+      found.enemies.map((s) => s.id),
+      found.side,
+      found.mapText,
+    ]);
+    // Si reiniciaste la partida, la misma pantalla se vuelve a leer.
+    const empty = !m.current && !Object.keys(m.allies).length;
+    if (
+      auto &&
+      (found.layout === "ninguno" || (key === lastScan.current && !empty))
+    )
+      return "";
+    lastScan.current = key;
+    const result = applyScan(found, p, m);
     set(result.p);
     change(result.m);
     pick("");
